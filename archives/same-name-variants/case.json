@@ -1,0 +1,73 @@
+{
+  "schema": "deadlock-mod-specimens.case/1",
+  "id": "archives/same-name-variants",
+  "group": "archives",
+  "title": "Two versions of a mod with the same pak name",
+  "about": "A folder for each version. Both hold a pak84_dir.vpk.",
+  "truth": {
+    "effect": "as-made",
+    "game": "Either pak is a normal one.",
+    "player": "01 or 02 on Mirage's ability, whichever was picked.",
+    "manager": "install-with-warning",
+    "why": "Ask which one. A tool that unpacks both into one folder keeps the last and never says so"
+  },
+  "evidence": {
+    "kind": "game",
+    "build": 6916,
+    "how": "The first version showed 01. The second is the same kind of file and has not been installed."
+  },
+  "builds": {
+    "since": null,
+    "checked_on": 6916,
+    "note": ""
+  },
+  "hazard": null,
+  "magician": {
+    "version": "0.9.1",
+    "build": 6916,
+    "installs": [
+      {
+        "name": "Version One",
+        "paks": ["pak84_dir.vpk"],
+        "stops_with": null,
+        "codes": []
+      },
+      {
+        "name": "Version Two",
+        "paks": ["pak84_dir.vpk"],
+        "stops_with": null,
+        "codes": []
+      }
+    ],
+    "agrees": true,
+    "gap": null
+  },
+  "provenance": {
+    "command": "magician specimens --out DIR",
+    "version": "0.9.1",
+    "seed": "a compiled ability icon of our own, showing the pak's number",
+    "changed": "Two different paks have one name, in two folders."
+  },
+  "zips": [
+    {
+      "name": "same-name-variants.zip",
+      "bytes": 3700,
+      "sha256": "4c5b0a89df0499c7cbbf0400fc74bb2e8d997f0515c3c30a829aec5a6dedd836",
+      "members": ["Version One/pak84_dir.vpk", "Version Two/pak84_dir.vpk"],
+      "magician_takes": [],
+      "magician_refuses": "two paks named pak84_dir.vpk"
+    }
+  ],
+  "paks": [
+    {
+      "name": "pak84_dir.vpk",
+      "sha256": "5c32ed8650fb91911c2b1f2cd7b15d5ad1547e8b2fbf60547d948881cd95f404",
+      "files": ["panorama/images/hud/abilities/mirage/mirage_tornado_psd.vtex_c"]
+    },
+    {
+      "name": "pak84_dir.vpk",
+      "sha256": "5918d911f5fa232eba8596d0f0091410342e0744ad85f35e433eeac560751e2c",
+      "files": ["panorama/images/hud/abilities/mirage/mirage_tornado_psd.vtex_c"]
+    }
+  ]
+}

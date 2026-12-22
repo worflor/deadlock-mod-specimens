@@ -1,0 +1,73 @@
+{
+  "schema": "deadlock-mod-specimens.case/1",
+  "id": "archives/names-that-differ-by-case",
+  "group": "archives",
+  "title": "Two names that differ only in case",
+  "about": "pak87_dir.vpk and PAK87_DIR.VPK, side by side, with different icons.",
+  "truth": {
+    "effect": "as-made",
+    "game": "Either pak is a normal one.",
+    "player": "87 or 03 on Infernus's ability, whichever was kept.",
+    "manager": "install-with-warning",
+    "why": "Compare names without case before writing, and ask which one. On Windows the second replaces the first"
+  },
+  "evidence": {
+    "kind": "format",
+    "build": null,
+    "how": "Windows file names ignore case, and a zip's names do not."
+  },
+  "builds": {
+    "since": null,
+    "checked_on": 6916,
+    "note": ""
+  },
+  "hazard": null,
+  "magician": {
+    "version": "0.9.1",
+    "build": 6916,
+    "installs": [
+      {
+        "name": "pak87_dir.vpk",
+        "paks": ["pak87_dir.vpk"],
+        "stops_with": null,
+        "codes": []
+      },
+      {
+        "name": "PAK87_DIR.VPK",
+        "paks": ["pak87_dir.vpk"],
+        "stops_with": null,
+        "codes": []
+      }
+    ],
+    "agrees": true,
+    "gap": null
+  },
+  "provenance": {
+    "command": "magician specimens --out DIR",
+    "version": "0.9.1",
+    "seed": "a compiled ability icon of our own, showing the pak's number",
+    "changed": "Two entries are one file on Windows and two on Linux."
+  },
+  "zips": [
+    {
+      "name": "names-that-differ-by-case.zip",
+      "bytes": 3571,
+      "sha256": "32f9acb408fece71f50fd42d2b20499ac3cbc323dd8e51386b30e1eab64dc214",
+      "members": ["pak87_dir.vpk", "PAK87_DIR.VPK"],
+      "magician_takes": [],
+      "magician_refuses": "two paks named PAK87_DIR.VPK"
+    }
+  ],
+  "paks": [
+    {
+      "name": "pak87_dir.vpk",
+      "sha256": "2dd1504d1602567af821cdce9ae9c6bc65e819d78f9ed6ee75ca53b7f381f93c",
+      "files": ["panorama/images/hud/abilities/inferno_dash_psd.vtex_c"]
+    },
+    {
+      "name": "pak87_dir.vpk",
+      "sha256": "7a98730bb03825afe5aa51d102f86882bf280d3f9a4ec257c0dccdafd5ab874c",
+      "files": ["panorama/images/hud/abilities/inferno_dash_psd.vtex_c"]
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "schema": "deadlock-mod-specimens.case/1",
+  "id": "broken/capital-letters",
+  "group": "broken",
+  "title": "Capital letters in a path",
+  "about": "A good icon at the right path, spelt with capitals.",
+  "truth": {
+    "effect": "no-change",
+    "game": "The game looks paths up in lowercase and never finds this one.",
+    "player": "Valve's own icon.",
+    "manager": "clean-up-and-install",
+    "why": "Lowercase every path in the pak and it works"
+  },
+  "evidence": {
+    "kind": "game",
+    "build": 6916,
+    "how": "Haze's second ability kept Valve's icon."
+  },
+  "builds": {
+    "since": null,
+    "checked_on": 6916,
+    "note": ""
+  },
+  "hazard": null,
+  "magician": {
+    "version": "0.9.1",
+    "build": 6916,
+    "installs": [
+      {
+        "name": "",
+        "paks": ["pak47_dir.vpk"],
+        "stops_with": null,
+        "codes": [
+          {
+            "code": "M001",
+            "name": "path-case",
+            "severity": "error"
+          },
+          {
+            "code": "M031",
+            "name": "orphan-new-file",
+            "severity": "warn"
+          },
+          {
+            "code": "M073",
+            "name": "texture-not-pow2",
+            "severity": "warn"
+          }
+        ]
+      }
+    ],
+    "agrees": true,
+    "gap": null
+  },
+  "provenance": {
+    "command": "magician specimens --out DIR",
+    "version": "0.9.1",
+    "seed": "a compiled ability icon of our own, showing the pak's number",
+    "changed": "The path has capital letters."
+  },
+  "zips": [
+    {
+      "name": "capital-letters.zip",
+      "bytes": 1722,
+      "sha256": "dbafefc5e8194c94416b12fa774850454ff8fe1764da2b9ee48e57aed4ba25ca",
+      "members": ["pak47_dir.vpk"],
+      "magician_takes": ["pak47_dir.vpk"],
+      "magician_refuses": null
+    }
+  ],
+  "paks": [
+    {
+      "name": "pak47_dir.vpk",
+      "sha256": "09ed8ceb80210f4e83a5ffdba4f9f0d330f6cbf7de4bb29b7342c73177c03e2d",
+      "files": ["Panorama/Images/HUD/Abilities/Haze/Haze_Smoke_Bomb_psd.vtex_c"]
+    }
+  ]
+}

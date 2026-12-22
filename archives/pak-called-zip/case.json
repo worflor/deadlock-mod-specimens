@@ -1,0 +1,62 @@
+{
+  "schema": "deadlock-mod-specimens.case/1",
+  "id": "archives/pak-called-zip",
+  "group": "archives",
+  "title": "A pak renamed to .zip",
+  "about": "The file ends in .zip and is a VPK.",
+  "truth": {
+    "effect": "as-made",
+    "game": "The pak is a normal one once it has its name back.",
+    "player": "92 on Shiv's ability.",
+    "manager": "clean-up-and-install",
+    "why": "Read the first four bytes. A VPK starts 34 12 AA 55 and a zip starts PK"
+  },
+  "evidence": {
+    "kind": "game",
+    "build": 6916,
+    "how": "The same pak, named pak92_dir.vpk, showed its icon."
+  },
+  "builds": {
+    "since": null,
+    "checked_on": 6916,
+    "note": ""
+  },
+  "hazard": null,
+  "magician": {
+    "version": "0.9.1",
+    "build": 6916,
+    "installs": [
+      {
+        "name": "",
+        "paks": ["pak92_dir.vpk"],
+        "stops_with": null,
+        "codes": []
+      }
+    ],
+    "agrees": false,
+    "gap": "`magician init` says it is not a zip. It could say that it is a pak."
+  },
+  "provenance": {
+    "command": "magician specimens --out DIR",
+    "version": "0.9.1",
+    "seed": "a compiled ability icon of our own, showing the pak's number",
+    "changed": "The file's extension."
+  },
+  "zips": [
+    {
+      "name": "pak-called-zip.zip",
+      "bytes": 77289,
+      "sha256": "d4764f2e29bcc9ceac3c2041ec2628699cf837f6fc963a8099db25d0ab193f1a",
+      "members": [],
+      "magician_takes": [],
+      "magician_refuses": "not a zip"
+    }
+  ],
+  "paks": [
+    {
+      "name": "pak92_dir.vpk",
+      "sha256": "d4764f2e29bcc9ceac3c2041ec2628699cf837f6fc963a8099db25d0ab193f1a",
+      "files": ["panorama/images/hud/abilities/shiv/shiv_bloodletting_psd.vtex_c"]
+    }
+  ]
+}

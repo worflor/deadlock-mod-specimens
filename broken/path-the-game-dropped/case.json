@@ -1,0 +1,68 @@
+{
+  "schema": "deadlock-mod-specimens.case/1",
+  "id": "broken/path-the-game-dropped",
+  "group": "broken",
+  "title": "A replacement for a file Valve removed",
+  "about": "A shop picture at a path that was in the game until build 6897.",
+  "truth": {
+    "effect": "no-change",
+    "game": "Nothing asks for the file any more.",
+    "player": "Nothing new.",
+    "manager": "install-with-warning",
+    "why": "It does no harm and nothing else. The player will wonder why, and the maker has to find the new path"
+  },
+  "evidence": {
+    "kind": "format",
+    "build": null,
+    "how": "The path is in the file lists of builds 6861, 6880 and 6897, and missing from 6909 and 6916."
+  },
+  "builds": {
+    "since": 6909,
+    "checked_on": 6916,
+    "note": "Up to 6897 the game had this file and a replacement showed."
+  },
+  "hazard": null,
+  "magician": {
+    "version": "0.9.1",
+    "build": 6916,
+    "installs": [
+      {
+        "name": "",
+        "paks": ["pak53_dir.vpk"],
+        "stops_with": null,
+        "codes": [
+          {
+            "code": "M031",
+            "name": "orphan-new-file",
+            "severity": "warn"
+          }
+        ]
+      }
+    ],
+    "agrees": true,
+    "gap": null
+  },
+  "provenance": {
+    "command": "magician specimens --out DIR",
+    "version": "0.9.1",
+    "seed": "a compiled ability icon of our own, showing the pak's number",
+    "changed": "The path is one Valve has removed."
+  },
+  "zips": [
+    {
+      "name": "path-the-game-dropped.zip",
+      "bytes": 1709,
+      "sha256": "ab4d59523283019de2be9925ed52be3c3947d12d51ca50939949a3e6a31865b3",
+      "members": ["pak53_dir.vpk"],
+      "magician_takes": ["pak53_dir.vpk"],
+      "magician_refuses": null
+    }
+  ],
+  "paks": [
+    {
+      "name": "pak53_dir.vpk",
+      "sha256": "95884a71053602252db9998cb4681d657d24aa7210641d61af6db7c9ea582973",
+      "files": ["panorama/images/shop/catalog/catalog_tooltip_header_weapon_corrupted_psd.vtex_c"]
+    }
+  ]
+}

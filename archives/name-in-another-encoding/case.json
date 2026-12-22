@@ -1,0 +1,62 @@
+{
+  "schema": "deadlock-mod-specimens.case/1",
+  "id": "archives/name-in-another-encoding",
+  "group": "archives",
+  "title": "A folder name in Shift-JIS",
+  "about": "A good pak in a folder with a Japanese name, written in Shift-JIS as Japanese Windows tools do. One of its bytes is also a backslash.",
+  "truth": {
+    "effect": "as-made",
+    "game": "The pak is a normal one.",
+    "player": "90 on Infernus's third ability.",
+    "manager": "install",
+    "why": "The folder's name does not matter. Take the pak by the last part of its name, and never stop on a letter you can't read"
+  },
+  "evidence": {
+    "kind": "game-alike",
+    "build": 6916,
+    "how": "The pak is a plain icon mod, and those show their icons. This one has not been seen."
+  },
+  "builds": {
+    "since": null,
+    "checked_on": 6916,
+    "note": ""
+  },
+  "hazard": null,
+  "magician": {
+    "version": "0.9.1",
+    "build": 6916,
+    "installs": [
+      {
+        "name": "",
+        "paks": ["pak90_dir.vpk"],
+        "stops_with": null,
+        "codes": []
+      }
+    ],
+    "agrees": true,
+    "gap": null
+  },
+  "provenance": {
+    "command": "magician specimens --out DIR",
+    "version": "0.9.1",
+    "seed": "a compiled ability icon of our own, showing the pak's number",
+    "changed": "The folder's name is not UTF-8, and the zip does not say it is."
+  },
+  "zips": [
+    {
+      "name": "name-in-another-encoding.zip",
+      "bytes": 1900,
+      "sha256": "76370ead4fa99196411e4dd47e89d9a01af9e25017efea30c95625a87d31986f",
+      "members": ["�\\�[�h/pak90_dir.vpk"],
+      "magician_takes": ["pak90_dir.vpk"],
+      "magician_refuses": null
+    }
+  ],
+  "paks": [
+    {
+      "name": "pak90_dir.vpk",
+      "sha256": "43be5193e88ced19e0ea792a30c13d7923e83cc47411bc2957d5840095e9da2b",
+      "files": ["panorama/images/hud/abilities/inferno_deflect_psd.vtex_c"]
+    }
+  ]
+}

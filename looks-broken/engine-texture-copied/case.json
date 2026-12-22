@@ -1,0 +1,73 @@
+{
+  "schema": "deadlock-mod-specimens.case/1",
+  "id": "looks-broken/engine-texture-copied",
+  "group": "looks-broken",
+  "title": "An engine default texture, the same as Valve's",
+  "about": "The compiler's own copy of a default texture, left in the pak. It is white, and so is Valve's.",
+  "truth": {
+    "effect": "no-change",
+    "game": "The game reads the copy and draws what it always drew.",
+    "player": "Nothing new.",
+    "manager": "install",
+    "why": "Compare the pixels before raising the alarm. broken/engine-texture-replaced is the same path with other pixels"
+  },
+  "evidence": {
+    "kind": "format",
+    "build": null,
+    "how": "Not seen in game yet. Every pixel, at every size, is the one in Valve's file, so there is nothing to see."
+  },
+  "builds": {
+    "since": null,
+    "checked_on": 6916,
+    "note": ""
+  },
+  "hazard": null,
+  "magician": {
+    "version": "0.9.1",
+    "build": 6916,
+    "installs": [
+      {
+        "name": "",
+        "paks": ["pak69_dir.vpk"],
+        "stops_with": null,
+        "codes": [
+          {
+            "code": "M071",
+            "name": "replaces-engine-default",
+            "severity": "warn"
+          },
+          {
+            "code": "M090",
+            "name": "shared-file",
+            "severity": "warn"
+          }
+        ]
+      }
+    ],
+    "agrees": false,
+    "gap": "M090 warns that installing it changes the file for 259 heroes, abilities and items. M071 says in the same breath that the pixels are Valve's, and nothing changes."
+  },
+  "provenance": {
+    "command": "magician specimens --out DIR",
+    "version": "0.9.1",
+    "seed": "a compiled texture of our own, 4 x 4 and white",
+    "changed": "It sits at an engine default's path, and its pixels are the same."
+  },
+  "zips": [
+    {
+      "name": "engine-texture-copied.zip",
+      "bytes": 1035,
+      "sha256": "ef6cddabb77ff864ca3e0b871def1732a08cc61c9d88e430c04b77e13aa9db45",
+      "members": ["pak69_dir.vpk"],
+      "magician_takes": ["pak69_dir.vpk"],
+      "magician_refuses": null
+    }
+  ],
+  "paks": [
+    {
+      "name": "pak69_dir.vpk",
+      "sha256": "e67fb46c3f1076c2dc3fe0a5426ab2846fdef5ab12027d3f85abab429fd93864",
+      "files": ["materials/default/default_ao_tga_559f1ac6.vtex_c"]
+    }
+  ]
+}

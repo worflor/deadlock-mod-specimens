@@ -1,0 +1,62 @@
+{
+  "schema": "deadlock-mod-specimens.case/1",
+  "id": "archives/absolute-paths",
+  "group": "archives",
+  "title": "Entries with absolute paths",
+  "about": "A good pak, and two text files whose names start at the root of a disk.",
+  "truth": {
+    "effect": "as-made",
+    "game": "The game only ever sees the pak, which is a normal one.",
+    "player": "86 on Mirage's ability, if the pak is taken out by itself.",
+    "manager": "refuse",
+    "why": "Joining a folder and an absolute path gives the absolute path in most languages, so checking for ../ alone misses it"
+  },
+  "evidence": {
+    "kind": "format",
+    "build": null,
+    "how": "The names are in the zip as written here."
+  },
+  "builds": {
+    "since": null,
+    "checked_on": 6916,
+    "note": ""
+  },
+  "hazard": null,
+  "magician": {
+    "version": "0.9.1",
+    "build": 6916,
+    "installs": [
+      {
+        "name": "",
+        "paks": ["pak86_dir.vpk"],
+        "stops_with": null,
+        "codes": []
+      }
+    ],
+    "agrees": false,
+    "gap": "`magician init` takes the pak by its file name, writes nothing else, and does not mention the other entry."
+  },
+  "provenance": {
+    "command": "magician specimens --out DIR",
+    "version": "0.9.1",
+    "seed": "a compiled ability icon of our own, showing the pak's number",
+    "changed": "Two entries' names are absolute, one the Unix way and one the Windows way."
+  },
+  "zips": [
+    {
+      "name": "absolute-paths.zip",
+      "bytes": 2347,
+      "sha256": "8e12aa896ddb3a776cdcb70caa877d0cecf28aacb38194ffa2acb4ad38c6e649",
+      "members": ["pak86_dir.vpk", "/specimen/outside.txt", "C:/specimen/outside.txt"],
+      "magician_takes": ["pak86_dir.vpk"],
+      "magician_refuses": null
+    }
+  ],
+  "paks": [
+    {
+      "name": "pak86_dir.vpk",
+      "sha256": "dce3573349d3adf2ed679148a118b71b85ed019807a8c550f0cce99aa6bbf33c",
+      "files": ["panorama/images/hud/abilities/mirage/mirage_fire_beetles_psd.vtex_c"]
+    }
+  ]
+}

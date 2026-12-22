@@ -1,0 +1,62 @@
+{
+  "schema": "deadlock-mod-specimens.case/1",
+  "id": "works/particle-effect",
+  "group": "works",
+  "title": "A replaced particle effect",
+  "about": "One small part of the effect of Haze's fourth ability, drawn as a single star.",
+  "truth": {
+    "effect": "as-made",
+    "game": "The effect runs in place of Valve's.",
+    "player": "An amber star above Haze when she starts her fourth ability.",
+    "manager": "install",
+    "why": "Nothing is wrong with it"
+  },
+  "evidence": {
+    "kind": "game",
+    "build": 6916,
+    "how": "Filmed at a quarter of normal speed, the star was there from the first frame of the ability and faded."
+  },
+  "builds": {
+    "since": null,
+    "checked_on": 6916,
+    "note": ""
+  },
+  "hazard": null,
+  "magician": {
+    "version": "0.9.1",
+    "build": 6916,
+    "installs": [
+      {
+        "name": "",
+        "paks": ["pak44_dir.vpk"],
+        "stops_with": null,
+        "codes": []
+      }
+    ],
+    "agrees": true,
+    "gap": null
+  },
+  "provenance": {
+    "command": "magician specimens --out DIR",
+    "version": "0.9.1",
+    "seed": "a compiled particle effect and its sprite, our own",
+    "changed": "Nothing is wrong."
+  },
+  "zips": [
+    {
+      "name": "particle-effect.zip",
+      "bytes": 2830,
+      "sha256": "2807358771c9047d1bc732c311b8ee6f111ffbe86b6d483d554044a88da6d79f",
+      "members": ["pak44_dir.vpk"],
+      "magician_takes": ["pak44_dir.vpk"],
+      "magician_refuses": null
+    }
+  ],
+  "paks": [
+    {
+      "name": "pak44_dir.vpk",
+      "sha256": "27d6a783bf25ba94d4fb0da81f8248128dee1abf2f7ebef2c2494986a663daa0",
+      "files": ["materials/specimens/star.vtex_c", "particles/abilities/haze/haze_bullet_flurry_cast_rings.vpcf_c"]
+    }
+  ]
+}

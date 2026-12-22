@@ -1,0 +1,73 @@
+{
+  "schema": "deadlock-mod-specimens.case/1",
+  "id": "broken/inside-out-model",
+  "group": "broken",
+  "title": "A model that is inside out",
+  "about": "The gem of works/prop-model with every face turned the other way.",
+  "truth": {
+    "effect": "looks-wrong",
+    "game": "The game draws only the front of a face, and every front points inwards.",
+    "player": "The far inside of the gem, seen through its near side.",
+    "manager": "refuse",
+    "why": "Only the maker can turn the faces round"
+  },
+  "evidence": {
+    "kind": "game",
+    "build": 6916,
+    "how": "Placed in the sandbox and enlarged, the gem showed the far inside through its near side."
+  },
+  "builds": {
+    "since": null,
+    "checked_on": 6916,
+    "note": ""
+  },
+  "hazard": null,
+  "magician": {
+    "version": "0.9.1",
+    "build": 6916,
+    "installs": [
+      {
+        "name": "",
+        "paks": ["pak59_dir.vpk"],
+        "stops_with": null,
+        "codes": [
+          {
+            "code": "M060",
+            "name": "model-document-replaced",
+            "severity": "info"
+          },
+          {
+            "code": "M145",
+            "name": "inside-out-shell",
+            "severity": "warn"
+          }
+        ]
+      }
+    ],
+    "agrees": true,
+    "gap": null
+  },
+  "provenance": {
+    "command": "magician specimens --out DIR",
+    "version": "0.9.1",
+    "seed": "the gem of works/prop-model",
+    "changed": "The corners of each triangle are listed in the opposite order."
+  },
+  "zips": [
+    {
+      "name": "inside-out-model.zip",
+      "bytes": 7283,
+      "sha256": "04fc5de4734fab86d85a516752a412e692bb0f21a46a0c8ae50507c2ebb4f0cc",
+      "members": ["pak59_dir.vpk"],
+      "magician_takes": ["pak59_dir.vpk"],
+      "magician_refuses": null
+    }
+  ],
+  "paks": [
+    {
+      "name": "pak59_dir.vpk",
+      "sha256": "f222a82ea3f12aabd6e287432c4037526f55a036e72fc45c2cecf90bf5492ac0",
+      "files": ["models/abilities/unicorn_star_dagger.vmdl_c", "materials/specimens/gem.vmat_c", "materials/specimens/gem_color_png_1a0b1ac0.vtex_c", "materials/specimens/gem_vmat_g_tnormalroughness_ca7c5992.vtex_c"]
+    }
+  ]
+}

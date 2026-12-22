@@ -1,0 +1,68 @@
+{
+  "schema": "deadlock-mod-specimens.case/1",
+  "id": "works/shared-icon",
+  "group": "works",
+  "title": "An icon two heroes share",
+  "about": "One replaced ability icon that the game uses for Haze and for Silver.",
+  "truth": {
+    "effect": "as-made",
+    "game": "The icon shows wherever the game uses the file.",
+    "player": "46 on Haze's third ability, and on the other hero that uses the same picture.",
+    "manager": "install-with-warning",
+    "why": "It works. The player may like to know that a second hero changes too"
+  },
+  "evidence": {
+    "kind": "game",
+    "build": 6916,
+    "how": "Haze's third ability showed 46. That another hero uses the same file is in the game's own data."
+  },
+  "builds": {
+    "since": null,
+    "checked_on": 6916,
+    "note": "Which heroes share a file can change with any update."
+  },
+  "hazard": null,
+  "magician": {
+    "version": "0.9.1",
+    "build": 6916,
+    "installs": [
+      {
+        "name": "",
+        "paks": ["pak46_dir.vpk"],
+        "stops_with": null,
+        "codes": [
+          {
+            "code": "M090",
+            "name": "shared-file",
+            "severity": "warn"
+          }
+        ]
+      }
+    ],
+    "agrees": true,
+    "gap": null
+  },
+  "provenance": {
+    "command": "magician specimens --out DIR",
+    "version": "0.9.1",
+    "seed": "a compiled ability icon of our own, showing the pak's number",
+    "changed": "Nothing is wrong. The file belongs to two heroes."
+  },
+  "zips": [
+    {
+      "name": "shared-icon.zip",
+      "bytes": 1740,
+      "sha256": "41f38df5a7e98d1579831a689bcb8295f431d9aeecdc58cef276fe00b20fbfd3",
+      "members": ["pak46_dir.vpk"],
+      "magician_takes": ["pak46_dir.vpk"],
+      "magician_refuses": null
+    }
+  ],
+  "paks": [
+    {
+      "name": "pak46_dir.vpk",
+      "sha256": "5bd036eed7afd810c4030fae67da036424ecbc8bedcf21b84d83d2cbc49038fd",
+      "files": ["panorama/images/hud/abilities/haze/haze_fixation_psd.vtex_c"]
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "schema": "deadlock-mod-specimens.case/1",
+  "id": "archives/symbolic-link",
+  "group": "archives",
+  "title": "An entry that is a symbolic link",
+  "about": "A good pak, and a link called latest that points out of the folder, at a file that does not exist.",
+  "truth": {
+    "effect": "as-made",
+    "game": "The game only ever sees the pak, which is a normal one.",
+    "player": "88 on Mirage's ability, if the pak is taken out by itself.",
+    "manager": "refuse",
+    "why": "A mod has no use for a link. A tool that makes it and then writes through it leaves the folder"
+  },
+  "evidence": {
+    "kind": "format",
+    "build": null,
+    "how": "The upper half of the entry's external attributes is 0o120777, the mode of a link."
+  },
+  "builds": {
+    "since": null,
+    "checked_on": 6916,
+    "note": ""
+  },
+  "hazard": null,
+  "magician": {
+    "version": "0.9.1",
+    "build": 6916,
+    "installs": [
+      {
+        "name": "",
+        "paks": ["pak88_dir.vpk"],
+        "stops_with": null,
+        "codes": []
+      }
+    ],
+    "agrees": false,
+    "gap": "`magician init` takes the pak by its file name, writes nothing else, and does not mention the other entry."
+  },
+  "provenance": {
+    "command": "magician specimens --out DIR",
+    "version": "0.9.1",
+    "seed": "a compiled ability icon of our own, showing the pak's number",
+    "changed": "One entry's Unix mode says it is a link."
+  },
+  "zips": [
+    {
+      "name": "symbolic-link.zip",
+      "bytes": 1982,
+      "sha256": "8c6473b31a699e22b62c703aecc721002e8de9d396098e10d511b3906cdc0c59",
+      "members": ["pak88_dir.vpk", "latest"],
+      "magician_takes": ["pak88_dir.vpk"],
+      "magician_refuses": null
+    }
+  ],
+  "paks": [
+    {
+      "name": "pak88_dir.vpk",
+      "sha256": "b57a4024dbd3efbfeb83fe164bf002260ae89e5d652357a3071727622569524f",
+      "files": ["panorama/images/hud/abilities/mirage/mirage_teleport_psd.vtex_c"]
+    }
+  ]
+}

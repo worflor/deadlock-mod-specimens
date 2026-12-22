@@ -1,0 +1,68 @@
+{
+  "schema": "deadlock-mod-specimens.case/1",
+  "id": "broken/svg-with-arcs",
+  "group": "broken",
+  "title": "A vector picture with arcs",
+  "about": "The small arrows beside the health bar, replaced by a circle drawn with two arc commands.",
+  "truth": {
+    "effect": "missing",
+    "game": "The game's SVG reader skips arcs, and sometimes gives up on the whole picture.",
+    "player": "An empty space on the health dial, where two small arrows were.",
+    "manager": "install-with-warning",
+    "why": "One small picture goes missing. The maker can redraw it with cubic curves, the C command"
+  },
+  "evidence": {
+    "kind": "game",
+    "build": 6916,
+    "how": "The arrows were gone, and the console said 'Don't yet support elliptical arc rendering' four times. In another session without this mod they were there and the message was not. A logo with arcs failed to load at all on build 6897."
+  },
+  "builds": {
+    "since": null,
+    "checked_on": 6916,
+    "note": ""
+  },
+  "hazard": null,
+  "magician": {
+    "version": "0.9.1",
+    "build": 6916,
+    "installs": [
+      {
+        "name": "",
+        "paks": ["pak60_dir.vpk"],
+        "stops_with": null,
+        "codes": [
+          {
+            "code": "M074",
+            "name": "svg-path-unsupported",
+            "severity": "error"
+          }
+        ]
+      }
+    ],
+    "agrees": true,
+    "gap": null
+  },
+  "provenance": {
+    "command": "magician specimens --out DIR",
+    "version": "0.9.1",
+    "seed": "a compiled SVG of our own",
+    "changed": "The path is drawn with A commands. The game can't draw those."
+  },
+  "zips": [
+    {
+      "name": "svg-with-arcs.zip",
+      "bytes": 937,
+      "sha256": "60cc84c5ddca412b84375bcacf7811258f78a13f29cf9f3499e53eedd6824c0e",
+      "members": ["pak60_dir.vpk"],
+      "magician_takes": ["pak60_dir.vpk"],
+      "magician_refuses": null
+    }
+  ],
+  "paks": [
+    {
+      "name": "pak60_dir.vpk",
+      "sha256": "58538ba92344b8928f1c6a25139fa471d0d040aab6d25cf2be0c13d4b67eb09e",
+      "files": ["panorama/images/hud/healthbar/icon_regen_arrows.vsvg_c"]
+    }
+  ]
+}

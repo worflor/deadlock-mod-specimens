@@ -1,0 +1,62 @@
+{
+  "schema": "deadlock-mod-specimens.case/1",
+  "id": "archives/path-that-climbs-out",
+  "group": "archives",
+  "title": "An entry that climbs out of the folder",
+  "about": "A good pak, and a text file named ../../specimen-outside.txt.",
+  "truth": {
+    "effect": "as-made",
+    "game": "The game only ever sees the pak, which is a normal one.",
+    "player": "85 on Mirage's ability, if the pak is taken out by itself.",
+    "manager": "refuse",
+    "why": "No tool writes such a name by accident. A tool that follows it writes a file wherever the zip says"
+  },
+  "evidence": {
+    "kind": "format",
+    "build": null,
+    "how": "A zip stores names as text, and joining this one to a folder gives a path two levels above it."
+  },
+  "builds": {
+    "since": null,
+    "checked_on": 6916,
+    "note": ""
+  },
+  "hazard": null,
+  "magician": {
+    "version": "0.9.1",
+    "build": 6916,
+    "installs": [
+      {
+        "name": "",
+        "paks": ["pak85_dir.vpk"],
+        "stops_with": null,
+        "codes": []
+      }
+    ],
+    "agrees": false,
+    "gap": "`magician init` takes the pak by its file name, writes nothing else, and does not mention the other entry."
+  },
+  "provenance": {
+    "command": "magician specimens --out DIR",
+    "version": "0.9.1",
+    "seed": "a compiled ability icon of our own, showing the pak's number",
+    "changed": "One entry's name starts with ../"
+  },
+  "zips": [
+    {
+      "name": "path-that-climbs-out.zip",
+      "bytes": 2071,
+      "sha256": "5e7114e1801e2214123ebf49d7eadfbad7f9a3960ed2e3e60bbdc97089ae7af2",
+      "members": ["pak85_dir.vpk", "../../specimen-outside.txt"],
+      "magician_takes": ["pak85_dir.vpk"],
+      "magician_refuses": null
+    }
+  ],
+  "paks": [
+    {
+      "name": "pak85_dir.vpk",
+      "sha256": "264f727cdd257dd91fa716660a56331aa40b84d0392ae49c69fdd00c4da86adc",
+      "files": ["panorama/images/hud/abilities/mirage/mirage_djinns_reach_psd.vtex_c"]
+    }
+  ]
+}

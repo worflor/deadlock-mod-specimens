@@ -1,0 +1,62 @@
+{
+  "schema": "deadlock-mod-specimens.case/1",
+  "id": "works/recoloured-material",
+  "group": "works",
+  "title": "A recoloured material",
+  "about": "Haze's body material with a striped texture of its own. The new texture sits at a path only this mod's material names.",
+  "truth": {
+    "effect": "as-made",
+    "game": "The material is read in place of Valve's, and it brings its texture with it.",
+    "player": "Haze's clothes in teal and sand stripes with a pink outline.",
+    "manager": "install",
+    "why": "Nothing is wrong with it"
+  },
+  "evidence": {
+    "kind": "game",
+    "build": 6916,
+    "how": "Haze wore the teal and sand stripes with a pink outline. The same four files were installed under another number, as part of conflicts/shared-texture-path."
+  },
+  "builds": {
+    "since": null,
+    "checked_on": 6916,
+    "note": ""
+  },
+  "hazard": null,
+  "magician": {
+    "version": "0.9.1",
+    "build": 6916,
+    "installs": [
+      {
+        "name": "",
+        "paks": ["pak42_dir.vpk"],
+        "stops_with": null,
+        "codes": []
+      }
+    ],
+    "agrees": true,
+    "gap": null
+  },
+  "provenance": {
+    "command": "magician specimens --out DIR",
+    "version": "0.9.1",
+    "seed": "a compiled material and texture of our own",
+    "changed": "Nothing is wrong."
+  },
+  "zips": [
+    {
+      "name": "recoloured-material.zip",
+      "bytes": 4809,
+      "sha256": "109f3e1f93a9cc6136da2b88b5a719c2d6dac7e459245e1b5a8f546a88c7bc5b",
+      "members": ["pak42_dir.vpk"],
+      "magician_takes": ["pak42_dir.vpk"],
+      "magician_refuses": null
+    }
+  ],
+  "paks": [
+    {
+      "name": "pak42_dir.vpk",
+      "sha256": "b8910d84d119cd9781ac31be05742a4b3caa0334aab244f903e59196d9f2cb94",
+      "files": ["materials/specimens/stripes_color_png_c77f66cc.vtex_c", "models/heroes_staging/haze/materials/hazev2.vmat_c", "models/heroes_staging/haze/materials/hazev2_vmat_g_tnormalroughness_ca7c5992.vtex_c", "models/heroes_staging/haze/materials/hazev2_vmat_g_tnproutlinemask_2b2ebb3f.vtex_c"]
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "schema": "deadlock-mod-specimens.case/1",
+  "id": "broken/particle-crash",
+  "group": "broken",
+  "title": "A particle effect that crashes the game",
+  "about": "One part of the effect of Haze's fourth ability, with one of its functions in the wrong list.",
+  "truth": {
+    "effect": "game-stops",
+    "game": "It loads. The moment the effect runs, the game crashes in particles.dll.",
+    "player": "A crash to the desktop when a Haze uses her fourth ability.",
+    "manager": "refuse",
+    "why": "It ends the match for the player, and any Haze in the match can set it off"
+  },
+  "evidence": {
+    "kind": "game-alike",
+    "build": null,
+    "how": "Thirteen effects of another mod had this same function in the wrong list. The console said it was not found while loading, and particles.dll crashed the first time the ability played. The build was not noted. These files have not been run, on purpose."
+  },
+  "builds": {
+    "since": null,
+    "checked_on": 6916,
+    "note": ""
+  },
+  "hazard": "Crashes the game when a Haze in the match uses her fourth ability.",
+  "magician": {
+    "version": "0.9.1",
+    "build": 6916,
+    "installs": [
+      {
+        "name": "",
+        "paks": ["pak54_dir.vpk"],
+        "stops_with": null,
+        "codes": [
+          {
+            "code": "M083",
+            "name": "particle-class-list",
+            "severity": "error"
+          }
+        ]
+      }
+    ],
+    "agrees": true,
+    "gap": null
+  },
+  "provenance": {
+    "command": "magician specimens --out DIR",
+    "version": "0.9.1",
+    "seed": "a compiled particle effect of our own",
+    "changed": "C_OP_WorldTraceConstraint is listed under m_Operators. It belongs under m_Constraints."
+  },
+  "zips": [
+    {
+      "name": "particle-crash.zip",
+      "bytes": 2804,
+      "sha256": "f51aa87d01a57452800af8505814ee2e147f9b9e66747d9c083503815ea54746",
+      "members": ["pak54_dir.vpk"],
+      "magician_takes": ["pak54_dir.vpk"],
+      "magician_refuses": null
+    }
+  ],
+  "paks": [
+    {
+      "name": "pak54_dir.vpk",
+      "sha256": "bb38e6c7fb366a239088cbda7dadfef6b792f75ce23049c71e684d029c59094c",
+      "files": ["materials/specimens/star.vtex_c", "particles/abilities/haze/haze_bullet_flurry_cast_streak.vpcf_c"]
+    }
+  ]
+}

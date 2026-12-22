@@ -1,0 +1,75 @@
+{
+  "schema": "deadlock-mod-specimens.case/1",
+  "id": "conflicts/shared-texture-path",
+  "group": "conflicts",
+  "title": "Two mods whose textures got the same name",
+  "about": "One mod for Haze's body and one for her guns. They replace different files of the game, and each brings a texture that its maker called stripes_color.png in the same folder.",
+  "truth": {
+    "effect": "partly",
+    "game": "Both materials load, and both get the texture of the lower-numbered pak.",
+    "player": "The guns wear the body's teal and sand. Their maker chose plum and blue.",
+    "manager": "install-with-warning",
+    "why": "The mods only collide on a file neither page mentions. Name it, and say which mod will look wrong"
+  },
+  "evidence": {
+    "kind": "game",
+    "build": 6916,
+    "how": "With both in, the guns were teal and sand, like the body."
+  },
+  "builds": {
+    "since": null,
+    "checked_on": 6916,
+    "note": ""
+  },
+  "hazard": null,
+  "magician": {
+    "version": "0.9.1",
+    "build": 6916,
+    "installs": [
+      {
+        "name": "",
+        "paks": ["pak78_dir.vpk", "pak79_dir.vpk"],
+        "stops_with": null,
+        "codes": []
+      }
+    ],
+    "agrees": false,
+    "gap": "No rule fires, as in conflicts/same-file."
+  },
+  "provenance": {
+    "command": "magician specimens --out DIR",
+    "version": "0.9.1",
+    "seed": "two compiled materials with a texture each, our own",
+    "changed": "The two textures have one path and different pictures."
+  },
+  "zips": [
+    {
+      "name": "striped-body.zip",
+      "bytes": 4809,
+      "sha256": "76aec7020a7839d48e4f051044eed0945fd0a8ee299270180cf8693915308447",
+      "members": ["pak78_dir.vpk"],
+      "magician_takes": ["pak78_dir.vpk"],
+      "magician_refuses": null
+    },
+    {
+      "name": "striped-guns.zip",
+      "bytes": 4822,
+      "sha256": "af039d16e7212dd663f728bd7b9fb059ec5afc3245753880902fd743d21d9974",
+      "members": ["pak79_dir.vpk"],
+      "magician_takes": ["pak79_dir.vpk"],
+      "magician_refuses": null
+    }
+  ],
+  "paks": [
+    {
+      "name": "pak78_dir.vpk",
+      "sha256": "b8910d84d119cd9781ac31be05742a4b3caa0334aab244f903e59196d9f2cb94",
+      "files": ["materials/specimens/stripes_color_png_c77f66cc.vtex_c", "models/heroes_staging/haze/materials/hazev2.vmat_c", "models/heroes_staging/haze/materials/hazev2_vmat_g_tnormalroughness_ca7c5992.vtex_c", "models/heroes_staging/haze/materials/hazev2_vmat_g_tnproutlinemask_2b2ebb3f.vtex_c"]
+    },
+    {
+      "name": "pak79_dir.vpk",
+      "sha256": "beecaaf84f6eebfd88afddee94d7d8ff70627afd2050414c8bc2212e44acaeb2",
+      "files": ["models/heroes_staging/haze_v2/materials/haze_v2_gun.vmat_c", "models/heroes_staging/haze_v2/materials/haze_v2_gun_vmat_g_tnormalroughness_ca7c5992.vtex_c", "models/heroes_staging/haze_v2/materials/haze_v2_gun_vmat_g_tnproutlinemask_2b2ebb3f.vtex_c", "materials/specimens/stripes_color_png_c77f66cc.vtex_c"]
+    }
+  ]
+}

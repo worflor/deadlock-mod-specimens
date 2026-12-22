@@ -1,0 +1,62 @@
+{
+  "schema": "deadlock-mod-specimens.case/1",
+  "id": "looks-broken/bytes-in-the-directory",
+  "group": "looks-broken",
+  "title": "A file whose first bytes are in the pak's directory",
+  "about": "A good icon with its first 1,000 bytes kept in the pak's list of files and the rest in the usual place. Valve's paks do this. Few mod tools do.",
+  "truth": {
+    "effect": "as-made",
+    "game": "The game puts the two pieces together.",
+    "player": "65 on Bebop's fourth ability.",
+    "manager": "install",
+    "why": "A tool that skips the preload bytes will call the file corrupt. The file is fine"
+  },
+  "evidence": {
+    "kind": "game",
+    "build": 6916,
+    "how": "The icon showed its number."
+  },
+  "builds": {
+    "since": null,
+    "checked_on": 6916,
+    "note": ""
+  },
+  "hazard": null,
+  "magician": {
+    "version": "0.9.1",
+    "build": 6916,
+    "installs": [
+      {
+        "name": "",
+        "paks": ["pak65_dir.vpk"],
+        "stops_with": null,
+        "codes": []
+      }
+    ],
+    "agrees": true,
+    "gap": null
+  },
+  "provenance": {
+    "command": "magician specimens --out DIR",
+    "version": "0.9.1",
+    "seed": "a compiled ability icon of our own, showing the pak's number",
+    "changed": "1,000 bytes of preload data."
+  },
+  "zips": [
+    {
+      "name": "bytes-in-the-directory.zip",
+      "bytes": 1783,
+      "sha256": "e640fbb33b4e92ca4882139b41a5c975cc99bd251704152fcd85225601c71d84",
+      "members": ["pak65_dir.vpk"],
+      "magician_takes": ["pak65_dir.vpk"],
+      "magician_refuses": null
+    }
+  ],
+  "paks": [
+    {
+      "name": "pak65_dir.vpk",
+      "sha256": "db2eed0629ef096f69bd551d1ad0c65f73fc8995234fff22b758aed359af8ffd",
+      "files": ["panorama/images/hud/abilities/bebop/bebop_hyper_beam_psd.vtex_c"]
+    }
+  ]
+}
