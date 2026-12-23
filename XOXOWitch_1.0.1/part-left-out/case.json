@@ -28,7 +28,7 @@
     "version": "0.10.0"
   },
   "magician": {
-    "build": "6947",
+    "build": "6950",
     "new_codes": [],
     "stops_with": "bad vpk: pak14_000.vpk is missing: this pak is only the list, and models/heroes_wip/baba/materials/hotline_chrome.vmat_c is in that part of it",
     "expected": null

@@ -1,0 +1,54 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "VenatorGreySweatpants_1.0.1/capital-letters",
+  "mods": ["VenatorGreySweatpants_1.0.1"],
+  "group": "broken",
+  "title": "Capital letters in a path",
+  "truth": {
+    "effect": "partly",
+    "fault": "path-case",
+    "also_wrong": [],
+    "game": "The game looks paths up in lowercase and never finds this one. It shows its own file there, and the rest of the mod works.",
+    "manager": "clean-up-and-install",
+    "also_fine": ["install-with-warning"],
+    "result": ["VenatorGreySweatpants_1.0.1"],
+    "why": "Lowercase every path in the pak and it works"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "game-alike",
+    "build": "6947",
+    "like": "VenatorGreySweatpants_1.0.0/capital-letters",
+    "how": "Another mod with the same done to it, VenatorGreySweatpants_1.0.0/capital-letters, was looked at on build 6947. Venator is in his own clothes with his own guns. This pak was not looked at."
+  },
+  "made": {
+    "from_sha256": "47b51682815541c64c019494b736639cab10931fcfd7a06a84161b14156e9d5c",
+    "changed": "Renamed models/heroes_wip/priest/priest.vmdl_c to models/heroes_wip/Priest/priest.vmdl_c.",
+    "pak_sha256": "fffadcb25a6d5511b2e6bb813286d7f69b30e7ad1f4c1a75d032371d1daa4dee",
+    "version": "0.10.0"
+  },
+  "magician": {
+    "build": "6950",
+    "new_codes": [
+      {
+        "code": "M001",
+        "severity": "error"
+      },
+      {
+        "code": "M031",
+        "severity": "warn"
+      }
+    ],
+    "stops_with": null,
+    "expected": "M001"
+  },
+  "paths": ["models/heroes_wip/Priest/priest.vmdl_c"],
+  "downloads": [
+    {
+      "file": "VenatorGreySweatpants_1.0.1/capital-letters/VenatorGreySweatpants_1.0.1.zip",
+      "bytes": 67431382,
+      "sha256": "d23d1d29be29ca50c8205e6a4b371a284f9d87291238b0c85356b9e8c7808bd8"
+    }
+  ],
+  "members": ["VenatorGreySweatpants_1.0.1/CHANGELOG.md", "VenatorGreySweatpants_1.0.1/README.md", "VenatorGreySweatpants_1.0.1/README.txt", "VenatorGreySweatpants_1.0.1/pak16_dir.vpk", "VenatorGreySweatpants_1.0.1/previews/01-cover.jpg", "VenatorGreySweatpants_1.0.1/previews/02-ingame-run.jpg", "VenatorGreySweatpants_1.0.1/previews/03-checking-the-ash.jpg", "VenatorGreySweatpants_1.0.1/previews/04-ingame-ghost-gun.jpg", "VenatorGreySweatpants_1.0.1/previews/05-ingame-off-duty.jpg", "VenatorGreySweatpants_1.0.1/previews/06-ingame-knockback.jpg", "VenatorGreySweatpants_1.0.1/previews/07-ingame-crouched.jpg", "VenatorGreySweatpants_1.0.1/previews/08-ingame-weapon-swap.jpg", "VenatorGreySweatpants_1.0.1/previews/09-sacred-heart.jpg", "VenatorGreySweatpants_1.0.1/previews/10-holy-card.jpg", "VenatorGreySweatpants_1.0.1/previews/11-chapel.jpg", "VenatorGreySweatpants_1.0.1/previews/12-ingame-hero-select.jpg", "VenatorGreySweatpants_1.0.1/previews/13-ingame-back.jpg"]
+}

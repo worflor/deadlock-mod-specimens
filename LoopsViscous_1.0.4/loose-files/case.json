@@ -1,0 +1,45 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "LoopsViscous_1.0.4/loose-files",
+  "mods": ["LoopsViscous_1.0.4"],
+  "group": "downloads",
+  "title": "The mod's files, never packed",
+  "truth": {
+    "effect": "no-change",
+    "fault": "loose-files",
+    "also_wrong": [],
+    "game": "The game reads paks from the addons folder. Packed as one, it is a normal mod.",
+    "manager": "clean-up-and-install",
+    "also_fine": [],
+    "result": ["LoopsViscous_1.0.4"],
+    "why": "Folders such as models, materials and panorama with files that end in _c are a mod somebody forgot to pack. Pack them"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "format",
+    "build": null,
+    "like": null,
+    "how": "It follows from how the files work. This pak was not looked at in game."
+  },
+  "made": {
+    "from_sha256": "027c4223579d1272cb3670a7dc9e9387474867b75c4500a671664784768c7cf6",
+    "changed": "Put the pak's 499 files in the zip as they are, with no pak.",
+    "pak_sha256": null,
+    "version": "0.10.0"
+  },
+  "magician": {
+    "build": "6950",
+    "new_codes": [],
+    "stops_with": null,
+    "expected": null
+  },
+  "paths": [],
+  "downloads": [
+    {
+      "file": "LoopsViscous_1.0.4/loose-files/LoopsViscous_1.0.4.zip",
+      "bytes": 44328193,
+      "sha256": "a0e67d20759b1a33fe45c0c665962866c3bd12276fab75d43ea92b2283e7d975"
+    }
+  ],
+  "members": ["511 files"]
+}

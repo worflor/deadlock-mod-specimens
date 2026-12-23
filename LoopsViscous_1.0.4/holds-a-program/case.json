@@ -1,0 +1,45 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "LoopsViscous_1.0.4/holds-a-program",
+  "mods": ["LoopsViscous_1.0.4"],
+  "group": "downloads",
+  "title": "A zip with a program beside the mod",
+  "truth": {
+    "effect": "as-made",
+    "fault": "holds-a-program",
+    "also_wrong": [],
+    "game": "The pak is a normal one.",
+    "manager": "install-with-warning",
+    "also_fine": ["refuse", "clean-up-and-install"],
+    "result": ["LoopsViscous_1.0.4"],
+    "why": "Take the pak, never run or unpack the program, and tell the player that it was there"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "format",
+    "build": null,
+    "like": null,
+    "how": "It follows from how the files work. This pak was not looked at in game."
+  },
+  "made": {
+    "from_sha256": "027c4223579d1272cb3670a7dc9e9387474867b75c4500a671664784768c7cf6",
+    "changed": "Added a program named LoopsViscous_1.0.4/install.bat. It does nothing.",
+    "pak_sha256": "153a26dd0ddab50a5352c1a01b086140a50d47ada7b03e63e25b6a9a138cac98",
+    "version": "0.10.0"
+  },
+  "magician": {
+    "build": "6950",
+    "new_codes": [],
+    "stops_with": null,
+    "expected": null
+  },
+  "paths": ["LoopsViscous_1.0.4/install.bat"],
+  "downloads": [
+    {
+      "file": "LoopsViscous_1.0.4/holds-a-program/LoopsViscous_1.0.4.zip",
+      "bytes": 43702357,
+      "sha256": "bd13ea426e84537ca336699a47a7c90c5ffea0f39a9960ae28e06c582c52cc09"
+    }
+  ],
+  "members": ["LoopsViscous_1.0.4/CHANGELOG.md", "LoopsViscous_1.0.4/README.md", "LoopsViscous_1.0.4/README.txt", "LoopsViscous_1.0.4/hero-page-scene.vpk", "LoopsViscous_1.0.4/pak20_dir.vpk", "LoopsViscous_1.0.4/previews/01-cover.jpg", "LoopsViscous_1.0.4/previews/02-the-cat.png", "LoopsViscous_1.0.4/previews/03-viscous-hero.png", "LoopsViscous_1.0.4/previews/04-puddle-punch.png", "LoopsViscous_1.0.4/previews/05-splatter.png", "LoopsViscous_1.0.4/previews/06-cube.png", "LoopsViscous_1.0.4/previews/07-goo-ball.png", "LoopsViscous_1.0.4/previews/08-hud-portrait.png", "LoopsViscous_1.0.4/install.bat"]
+}

@@ -1,0 +1,42 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "conflicts/MaidLash_N7-Grand-Service_1.0.6+MaidLash_N7-Grand-Service_1.0.7",
+  "mods": ["MaidLash_N7-Grand-Service_1.0.6", "MaidLash_N7-Grand-Service_1.0.7"],
+  "group": "conflicts",
+  "title": "Two versions of one mod",
+  "truth": {
+    "effect": "partly",
+    "fault": "two-versions",
+    "also_wrong": ["same-pak-number"],
+    "game": "The two differ in 9 files they share, and the pak with the lower number wins each one. Whatever only one of them has shows too, so the player can get the older version or a mix. Both paks come with the same number, so one has to get another first.",
+    "manager": "clean-up-and-install",
+    "also_fine": [],
+    "result": ["MaidLash_N7-Grand-Service_1.0.7"],
+    "why": "Install the newer one and take the older one out"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "format",
+    "build": null,
+    "like": null,
+    "how": "It follows from the paths and bytes in the two paks, and from the game taking a file from the lowest number that has it. This pair was not looked at in game."
+  },
+  "made": {
+    "changed": "Nothing. These are two real releases.",
+    "version": "0.10.0"
+  },
+  "paths": ["models/abilities/materials/lash_whip.vmat_c", "models/heroes_staging/lash_v2/clips/idle_transition_to_ooc.vnmclip_c", "models/heroes_staging/lash_v2/clips/out_of_combat_crouch_idle.vnmclip_c", "models/heroes_staging/lash_v2/clips/out_of_combat_stand_idle.vnmclip_c", "models/heroes_staging/lash_v2/clips/sleep_idle.vnmclip_c", "models/heroes_staging/lash_v2/clips/ui_hero_emote_02.vnmclip_c", "models/heroes_staging/lash_v2/clips/ui_pose.vnmclip_c", "models/heroes_staging/lash_v2/clips/ui_shop_idle.vnmclip_c", "models/heroes_wip/lash/lash.vmdl_c"],
+  "wins": null,
+  "downloads": [
+    {
+      "file": "MaidLash_N7-Grand-Service_1.0.6/as-released/MaidLash_N7-Grand-Service_1.0.6.zip",
+      "bytes": 49533491,
+      "sha256": "da27032986a79ed54e6b0f10a3bed833a647116b816bd2405413e6cc42e1257f"
+    },
+    {
+      "file": "MaidLash_N7-Grand-Service_1.0.7/as-released/MaidLash_N7-Grand-Service_1.0.7.zip",
+      "bytes": 49883451,
+      "sha256": "463417ac5ed4a45dc437a9e85f3be0c04a92f288935bfd09ca8c033e01a5185a"
+    }
+  ]
+}

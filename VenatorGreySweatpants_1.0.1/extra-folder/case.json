@@ -1,0 +1,58 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "VenatorGreySweatpants_1.0.1/extra-folder",
+  "mods": ["VenatorGreySweatpants_1.0.1"],
+  "group": "broken",
+  "title": "The files sit one folder too deep",
+  "truth": {
+    "effect": "no-change",
+    "fault": "path-depth",
+    "also_wrong": [],
+    "game": "No path in the pak is one the game asks for.",
+    "manager": "clean-up-and-install",
+    "also_fine": [],
+    "result": ["VenatorGreySweatpants_1.0.1"],
+    "why": "Drop the first folder when the paths under it are ones the game has"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "game-alike",
+    "build": "6947",
+    "like": "OfficialLightStick_1.0.0/extra-folder",
+    "how": "Another mod with the same done to it, OfficialLightStick_1.0.0/extra-folder, was looked at on build 6947. He holds his own cane. Nothing of the light stick shows. This pak was not looked at."
+  },
+  "made": {
+    "from_sha256": "47b51682815541c64c019494b736639cab10931fcfd7a06a84161b14156e9d5c",
+    "changed": "Put all 239 files of the pak inside a folder called pak01_dir.",
+    "pak_sha256": "c0816f753cbd3029b3b956cc31820c586cc7682d500a16dc35fd6914192886d1",
+    "version": "0.10.0"
+  },
+  "magician": {
+    "build": "6950",
+    "new_codes": [
+      {
+        "code": "M030",
+        "severity": "warn"
+      },
+      {
+        "code": "M031",
+        "severity": "warn"
+      },
+      {
+        "code": "M073",
+        "severity": "warn"
+      }
+    ],
+    "stops_with": null,
+    "expected": "M031"
+  },
+  "paths": ["pak01_dir/"],
+  "downloads": [
+    {
+      "file": "VenatorGreySweatpants_1.0.1/extra-folder/VenatorGreySweatpants_1.0.1.zip",
+      "bytes": 67431391,
+      "sha256": "d24eb6de81d169cdb19351989f8ae13cc41f2fcec5d7370844d0349226321971"
+    }
+  ],
+  "members": ["VenatorGreySweatpants_1.0.1/CHANGELOG.md", "VenatorGreySweatpants_1.0.1/README.md", "VenatorGreySweatpants_1.0.1/README.txt", "VenatorGreySweatpants_1.0.1/pak16_dir.vpk", "VenatorGreySweatpants_1.0.1/previews/01-cover.jpg", "VenatorGreySweatpants_1.0.1/previews/02-ingame-run.jpg", "VenatorGreySweatpants_1.0.1/previews/03-checking-the-ash.jpg", "VenatorGreySweatpants_1.0.1/previews/04-ingame-ghost-gun.jpg", "VenatorGreySweatpants_1.0.1/previews/05-ingame-off-duty.jpg", "VenatorGreySweatpants_1.0.1/previews/06-ingame-knockback.jpg", "VenatorGreySweatpants_1.0.1/previews/07-ingame-crouched.jpg", "VenatorGreySweatpants_1.0.1/previews/08-ingame-weapon-swap.jpg", "VenatorGreySweatpants_1.0.1/previews/09-sacred-heart.jpg", "VenatorGreySweatpants_1.0.1/previews/10-holy-card.jpg", "VenatorGreySweatpants_1.0.1/previews/11-chapel.jpg", "VenatorGreySweatpants_1.0.1/previews/12-ingame-hero-select.jpg", "VenatorGreySweatpants_1.0.1/previews/13-ingame-back.jpg"]
+}

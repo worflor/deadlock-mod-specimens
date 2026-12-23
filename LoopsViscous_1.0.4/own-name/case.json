@@ -1,0 +1,50 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "LoopsViscous_1.0.4/own-name",
+  "mods": ["LoopsViscous_1.0.4"],
+  "group": "broken",
+  "title": "A pak that is not called pakNN_dir.vpk",
+  "truth": {
+    "effect": "no-change",
+    "fault": "pak-name",
+    "also_wrong": [],
+    "game": "The game mounts pak01_dir.vpk to pak99_dir.vpk from the addons folder and leaves every other name alone.",
+    "manager": "clean-up-and-install",
+    "also_fine": [],
+    "result": ["LoopsViscous_1.0.4"],
+    "why": "Give it a free number and it works"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "format",
+    "build": null,
+    "like": null,
+    "how": "It follows from how the files work. This pak was not looked at in game."
+  },
+  "made": {
+    "from_sha256": "027c4223579d1272cb3670a7dc9e9387474867b75c4500a671664784768c7cf6",
+    "changed": "Renamed pak20_dir.vpk to loopsviscous_dir.vpk.",
+    "pak_sha256": "153a26dd0ddab50a5352c1a01b086140a50d47ada7b03e63e25b6a9a138cac98",
+    "version": "0.10.0"
+  },
+  "magician": {
+    "build": "6950",
+    "new_codes": [
+      {
+        "code": "M050",
+        "severity": "warn"
+      }
+    ],
+    "stops_with": null,
+    "expected": "M050"
+  },
+  "paths": ["loopsviscous_dir.vpk"],
+  "downloads": [
+    {
+      "file": "LoopsViscous_1.0.4/own-name/LoopsViscous_1.0.4.zip",
+      "bytes": 43702204,
+      "sha256": "44e145cc741ea8b1511cfd1da32bd7f1e41351e9e92af8dfe4de1ea740944fcb"
+    }
+  ],
+  "members": ["LoopsViscous_1.0.4/CHANGELOG.md", "LoopsViscous_1.0.4/README.md", "LoopsViscous_1.0.4/README.txt", "LoopsViscous_1.0.4/hero-page-scene.vpk", "LoopsViscous_1.0.4/loopsviscous_dir.vpk", "LoopsViscous_1.0.4/previews/01-cover.jpg", "LoopsViscous_1.0.4/previews/02-the-cat.png", "LoopsViscous_1.0.4/previews/03-viscous-hero.png", "LoopsViscous_1.0.4/previews/04-puddle-punch.png", "LoopsViscous_1.0.4/previews/05-splatter.png", "LoopsViscous_1.0.4/previews/06-cube.png", "LoopsViscous_1.0.4/previews/07-goo-ball.png", "LoopsViscous_1.0.4/previews/08-hud-portrait.png"]
+}

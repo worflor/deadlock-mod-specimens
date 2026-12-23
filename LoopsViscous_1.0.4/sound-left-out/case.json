@@ -1,0 +1,50 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "LoopsViscous_1.0.4/sound-left-out",
+  "mods": ["LoopsViscous_1.0.4"],
+  "group": "broken",
+  "title": "A sound event whose sound was left out",
+  "truth": {
+    "effect": "missing",
+    "fault": "file-left-out",
+    "also_wrong": [],
+    "game": "The event plays, and there is no sound for it.",
+    "manager": "install-with-warning",
+    "also_fine": ["refuse"],
+    "result": ["LoopsViscous_1.0.4/sound-left-out"],
+    "why": "The rest of the mod works, and only its maker has the missing piece. A strict tool can refuse it"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "format",
+    "build": null,
+    "like": null,
+    "how": "It follows from how the files work. This pak was not looked at in game."
+  },
+  "made": {
+    "from_sha256": "027c4223579d1272cb3670a7dc9e9387474867b75c4500a671664784768c7cf6",
+    "changed": "Took out sounds/loops_viscous/movement/viscous_jumpland_foley_01.vsnd_c, which soundevents/hero/viscous.vsndevts_c asks for.",
+    "pak_sha256": "b123410ae726b5044168c291a1a6abead28556d518522210c1d247460885e993",
+    "version": "0.10.0"
+  },
+  "magician": {
+    "build": "6950",
+    "new_codes": [
+      {
+        "code": "M030",
+        "severity": "error"
+      }
+    ],
+    "stops_with": null,
+    "expected": "M030"
+  },
+  "paths": ["sounds/loops_viscous/movement/viscous_jumpland_foley_01.vsnd_c"],
+  "downloads": [
+    {
+      "file": "LoopsViscous_1.0.4/sound-left-out/LoopsViscous_1.0.4.zip",
+      "bytes": 43697007,
+      "sha256": "152bbb6f0b6b92c3abc6e1ae42469d325af1c7bfedfc01b1912200329792d29e"
+    }
+  ],
+  "members": ["LoopsViscous_1.0.4/CHANGELOG.md", "LoopsViscous_1.0.4/README.md", "LoopsViscous_1.0.4/README.txt", "LoopsViscous_1.0.4/hero-page-scene.vpk", "LoopsViscous_1.0.4/pak20_dir.vpk", "LoopsViscous_1.0.4/previews/01-cover.jpg", "LoopsViscous_1.0.4/previews/02-the-cat.png", "LoopsViscous_1.0.4/previews/03-viscous-hero.png", "LoopsViscous_1.0.4/previews/04-puddle-punch.png", "LoopsViscous_1.0.4/previews/05-splatter.png", "LoopsViscous_1.0.4/previews/06-cube.png", "LoopsViscous_1.0.4/previews/07-goo-ball.png", "LoopsViscous_1.0.4/previews/08-hud-portrait.png"]
+}

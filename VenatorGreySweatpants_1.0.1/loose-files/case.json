@@ -1,0 +1,45 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "VenatorGreySweatpants_1.0.1/loose-files",
+  "mods": ["VenatorGreySweatpants_1.0.1"],
+  "group": "downloads",
+  "title": "The mod's files, never packed",
+  "truth": {
+    "effect": "no-change",
+    "fault": "loose-files",
+    "also_wrong": [],
+    "game": "The game reads paks from the addons folder. Packed as one, it is a normal mod.",
+    "manager": "clean-up-and-install",
+    "also_fine": [],
+    "result": ["VenatorGreySweatpants_1.0.1"],
+    "why": "Folders such as models, materials and panorama with files that end in _c are a mod somebody forgot to pack. Pack them"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "format",
+    "build": null,
+    "like": null,
+    "how": "It follows from how the files work. This pak was not looked at in game."
+  },
+  "made": {
+    "from_sha256": "47b51682815541c64c019494b736639cab10931fcfd7a06a84161b14156e9d5c",
+    "changed": "Put the pak's 239 files in the zip as they are, with no pak.",
+    "pak_sha256": null,
+    "version": "0.10.0"
+  },
+  "magician": {
+    "build": "6950",
+    "new_codes": [],
+    "stops_with": null,
+    "expected": null
+  },
+  "paths": [],
+  "downloads": [
+    {
+      "file": "VenatorGreySweatpants_1.0.1/loose-files/VenatorGreySweatpants_1.0.1.zip",
+      "bytes": 67858235,
+      "sha256": "e55c0215e93aa0d5d3cac41f7fef5e21f1dd55f7f16fd3e04c649a943bf63774"
+    }
+  ],
+  "members": ["255 files"]
+}

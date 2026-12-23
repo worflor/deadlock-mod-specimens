@@ -8,4 +8,4 @@
 
 **How we know:** This pak was put in the game on build 6942. The cat in the milk suit, from four sides, firing and as the Goo Ball. As it was made.
 
-**What Magician's linter says:** It mentions M031, M060, M091, M122, M123, M172, and none of that is a reason to stop.
+**What Magician's linter says:** It mentions M031, M060, M090, M122, M123, M172, and none of that is a reason to stop.

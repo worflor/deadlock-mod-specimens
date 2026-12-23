@@ -28,7 +28,7 @@
     "version": "0.10.0"
   },
   "magician": {
-    "build": "6947",
+    "build": "6950",
     "new_codes": [],
     "stops_with": "bad vpk: pak10_000.vpk is missing: this pak is only the list, and materials/lash_grey_sweatpants/ghost_frame.vmat_c is in that part of it",
     "expected": null

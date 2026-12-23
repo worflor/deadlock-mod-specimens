@@ -1,0 +1,50 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "VenatorGreySweatpants_1.0.1/old-outline-name",
+  "mods": ["VenatorGreySweatpants_1.0.1"],
+  "group": "broken",
+  "title": "A mod that nobody updated for build 6909",
+  "truth": {
+    "effect": "looks-wrong",
+    "fault": "outdated-material",
+    "also_wrong": [],
+    "game": "The game no longer reads the old name, and draws the outlines in its own near-black. The rest of the mod works.",
+    "manager": "install-with-warning",
+    "also_fine": [],
+    "result": ["VenatorGreySweatpants_1.0.1/old-outline-name"],
+    "why": "It is still worth wearing. Say that a game update broke part of its look, and look for a newer version"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "game-alike",
+    "build": "6947",
+    "like": "VenatorGreySweatpants_1.0.0/old-outline-name",
+    "how": "Another mod with the same done to it, VenatorGreySweatpants_1.0.0/old-outline-name, was looked at on build 6947. The skin shows, and at a glance nothing is different. Up close, thin lines on his skin that are dark red in the release, such as the one at his elbow, are near-black. This pak was not looked at."
+  },
+  "made": {
+    "from_sha256": "47b51682815541c64c019494b736639cab10931fcfd7a06a84161b14156e9d5c",
+    "changed": "In 7 materials, materials/venator_grey_sweatpants/sweatpants_hardware.vmat_c the first, gave the outline's colour the name it had before build 6909: g_vSolidOutlineTint, now g_vSolidOutlineTint1.",
+    "pak_sha256": "953868a7dc900ccf5e175f425b0b48cdd83eeb2698d776a6545b0b23d2cdcf0b",
+    "version": "0.10.0"
+  },
+  "magician": {
+    "build": "6950",
+    "new_codes": [
+      {
+        "code": "M150",
+        "severity": "warn"
+      }
+    ],
+    "stops_with": null,
+    "expected": "M150"
+  },
+  "paths": ["materials/venator_grey_sweatpants/sweatpants_hardware.vmat_c", "materials/venator_grey_sweatpants/sweatpants_terry.vmat_c", "materials/venator_grey_sweatpants/sweatpants_velvet.vmat_c", "materials/venator_grey_sweatpants/venator_arm.vmat_c", "materials/venator_grey_sweatpants/venator_cherry.vmat_c", "materials/venator_grey_sweatpants/venator_lighter.vmat_c", "materials/venator_grey_sweatpants/venator_skin.vmat_c"],
+  "downloads": [
+    {
+      "file": "VenatorGreySweatpants_1.0.1/old-outline-name/VenatorGreySweatpants_1.0.1.zip",
+      "bytes": 67431659,
+      "sha256": "7d0ee983a11c7a6732f3c10c7ac92a5e5fa3c168957116732c8923dead1fc941"
+    }
+  ],
+  "members": ["VenatorGreySweatpants_1.0.1/CHANGELOG.md", "VenatorGreySweatpants_1.0.1/README.md", "VenatorGreySweatpants_1.0.1/README.txt", "VenatorGreySweatpants_1.0.1/pak16_dir.vpk", "VenatorGreySweatpants_1.0.1/previews/01-cover.jpg", "VenatorGreySweatpants_1.0.1/previews/02-ingame-run.jpg", "VenatorGreySweatpants_1.0.1/previews/03-checking-the-ash.jpg", "VenatorGreySweatpants_1.0.1/previews/04-ingame-ghost-gun.jpg", "VenatorGreySweatpants_1.0.1/previews/05-ingame-off-duty.jpg", "VenatorGreySweatpants_1.0.1/previews/06-ingame-knockback.jpg", "VenatorGreySweatpants_1.0.1/previews/07-ingame-crouched.jpg", "VenatorGreySweatpants_1.0.1/previews/08-ingame-weapon-swap.jpg", "VenatorGreySweatpants_1.0.1/previews/09-sacred-heart.jpg", "VenatorGreySweatpants_1.0.1/previews/10-holy-card.jpg", "VenatorGreySweatpants_1.0.1/previews/11-chapel.jpg", "VenatorGreySweatpants_1.0.1/previews/12-ingame-hero-select.jpg", "VenatorGreySweatpants_1.0.1/previews/13-ingame-back.jpg"]
+}

@@ -1,0 +1,45 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "MaidLash_N7-Grand-Service_1.0.7/cut-short",
+  "mods": ["MaidLash_N7-Grand-Service_1.0.7"],
+  "group": "broken",
+  "title": "A pak that ends too early",
+  "truth": {
+    "effect": "no-change",
+    "fault": "cut-short",
+    "also_wrong": [],
+    "game": "The pak's list says that files run past its end, so the game can't read them.",
+    "manager": "refuse",
+    "also_fine": [],
+    "result": null,
+    "why": "The download is damaged. Fetch it again"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "format",
+    "build": null,
+    "like": null,
+    "how": "It follows from how the files work. This pak was not looked at in game."
+  },
+  "made": {
+    "from_sha256": "463417ac5ed4a45dc437a9e85f3be0c04a92f288935bfd09ca8c033e01a5185a",
+    "changed": "Kept the first 70722828 of the pak's 117871380 bytes.",
+    "pak_sha256": "4ba0c34b3a2150439ec4ed338c4fe939789c9d637e59040098ca1189244202a4",
+    "version": "0.10.0"
+  },
+  "magician": {
+    "build": "6950",
+    "new_codes": [],
+    "stops_with": "bad vpk: materials/maid_lash/outfit/maid_gauntlet_rouge_color_png_d610945e.vtex_c: 5594532 bytes at offset 70581236 run past the end of the 70722828-byte archive",
+    "expected": null
+  },
+  "paths": ["pak10_dir.vpk"],
+  "downloads": [
+    {
+      "file": "MaidLash_N7-Grand-Service_1.0.7/cut-short/MaidLash_N7-Grand-Service_1.0.7.zip",
+      "bytes": 40890724,
+      "sha256": "80805daa3c44e7557d84210104a6ec47cead2f9e748d8a5047e89ba5b9438b42"
+    }
+  ],
+  "members": ["MaidLash_N7-Grand-Service_1.0.7/CHANGELOG.md", "MaidLash_N7-Grand-Service_1.0.7/README.md", "MaidLash_N7-Grand-Service_1.0.7/README.txt", "MaidLash_N7-Grand-Service_1.0.7/hero-page-scene.vpk", "MaidLash_N7-Grand-Service_1.0.7/pak10_dir.vpk", "MaidLash_N7-Grand-Service_1.0.7/previews/01-cover.jpg", "MaidLash_N7-Grand-Service_1.0.7/previews/02-hero-closeup.jpg", "MaidLash_N7-Grand-Service_1.0.7/previews/03-lash-front.png", "MaidLash_N7-Grand-Service_1.0.7/previews/04-lash-back.png", "MaidLash_N7-Grand-Service_1.0.7/previews/05-lash-side.png", "MaidLash_N7-Grand-Service_1.0.7/previews/06-lash-apron.png"]
+}

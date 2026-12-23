@@ -1,0 +1,45 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "MaidLash_N7-Grand-Service_1.0.7/zip-cut-short",
+  "mods": ["MaidLash_N7-Grand-Service_1.0.7"],
+  "group": "downloads",
+  "title": "A download that stopped too early",
+  "truth": {
+    "effect": "no-change",
+    "fault": "cut-short",
+    "also_wrong": [],
+    "game": "There is nothing to install. The zip ends in the middle of the pak, and its list of files, which comes last, is not there.",
+    "manager": "refuse",
+    "also_fine": [],
+    "result": null,
+    "why": "The download is damaged. Fetch it again"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "format",
+    "build": null,
+    "like": null,
+    "how": "It follows from how the files work. This pak was not looked at in game."
+  },
+  "made": {
+    "from_sha256": "463417ac5ed4a45dc437a9e85f3be0c04a92f288935bfd09ca8c033e01a5185a",
+    "changed": "Kept the first 23893655 of the zip's 49883451 bytes. It ends in the middle of pak10_dir.vpk.",
+    "pak_sha256": null,
+    "version": "0.10.0"
+  },
+  "magician": {
+    "build": "6950",
+    "new_codes": [],
+    "stops_with": null,
+    "expected": null
+  },
+  "paths": [],
+  "downloads": [
+    {
+      "file": "MaidLash_N7-Grand-Service_1.0.7/zip-cut-short/MaidLash_N7-Grand-Service_1.0.7.zip",
+      "bytes": 23893655,
+      "sha256": "074af2bed11019049fef8e21bf950e5e73fe111974af110c3cb8981ced337576"
+    }
+  ],
+  "members": []
+}

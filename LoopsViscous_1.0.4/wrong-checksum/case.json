@@ -1,0 +1,50 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "LoopsViscous_1.0.4/wrong-checksum",
+  "mods": ["LoopsViscous_1.0.4"],
+  "group": "harmless",
+  "title": "A checksum that does not match",
+  "truth": {
+    "effect": "as-made",
+    "fault": "checksum",
+    "also_wrong": [],
+    "game": "The game does not check it.",
+    "manager": "install-with-warning",
+    "also_fine": ["install"],
+    "result": ["LoopsViscous_1.0.4"],
+    "why": "It works as it is. A checksum that is off can also mean a damaged download, so compare it with the source when you can"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "game-alike",
+    "build": "6942",
+    "like": "LoopsViscous_1.0.3/wrong-checksum",
+    "how": "Another mod with the same done to it, LoopsViscous_1.0.3/wrong-checksum, was looked at on build 6942. The skin shows and plays exactly as the released one does. This pak was not looked at."
+  },
+  "made": {
+    "from_sha256": "027c4223579d1272cb3670a7dc9e9387474867b75c4500a671664784768c7cf6",
+    "changed": "Changed the checksum that the pak's list gives for models/abilities/viscous_cube.vmdl_c. The file is untouched.",
+    "pak_sha256": "153fda0404cfdc71a0a01115d8e327973743297514d6f8cdfaefcd68115fc902",
+    "version": "0.10.0"
+  },
+  "magician": {
+    "build": "6950",
+    "new_codes": [
+      {
+        "code": "M020",
+        "severity": "warn"
+      }
+    ],
+    "stops_with": null,
+    "expected": "M020"
+  },
+  "paths": ["models/abilities/viscous_cube.vmdl_c"],
+  "downloads": [
+    {
+      "file": "LoopsViscous_1.0.4/wrong-checksum/LoopsViscous_1.0.4.zip",
+      "bytes": 43702190,
+      "sha256": "5d9c44ddfbe1f50ec233effd9791a317374802bcd0230e74798affbb755705a2"
+    }
+  ],
+  "members": ["LoopsViscous_1.0.4/CHANGELOG.md", "LoopsViscous_1.0.4/README.md", "LoopsViscous_1.0.4/README.txt", "LoopsViscous_1.0.4/hero-page-scene.vpk", "LoopsViscous_1.0.4/pak20_dir.vpk", "LoopsViscous_1.0.4/previews/01-cover.jpg", "LoopsViscous_1.0.4/previews/02-the-cat.png", "LoopsViscous_1.0.4/previews/03-viscous-hero.png", "LoopsViscous_1.0.4/previews/04-puddle-punch.png", "LoopsViscous_1.0.4/previews/05-splatter.png", "LoopsViscous_1.0.4/previews/06-cube.png", "LoopsViscous_1.0.4/previews/07-goo-ball.png", "LoopsViscous_1.0.4/previews/08-hud-portrait.png"]
+}

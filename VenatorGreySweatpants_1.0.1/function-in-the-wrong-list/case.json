@@ -1,0 +1,50 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "VenatorGreySweatpants_1.0.1/function-in-the-wrong-list",
+  "mods": ["VenatorGreySweatpants_1.0.1"],
+  "group": "broken",
+  "title": "A particle effect that crashes the game",
+  "truth": {
+    "effect": "game-stops",
+    "fault": "misplaced-function",
+    "also_wrong": [],
+    "game": "The mod loads, and the game stops in particles.dll the moment the effect plays.",
+    "manager": "refuse",
+    "also_fine": [],
+    "result": null,
+    "why": "It ends the match for the player"
+  },
+  "hazard": "It is expected to crash the game the first time the effect plays. Do not install it",
+  "evidence": {
+    "kind": "game-alike",
+    "build": "6947",
+    "like": "MaidLash_N7-Grand-Service_1.0.6/function-in-the-wrong-list",
+    "how": "Another mod with the same done to it, MaidLash_N7-Grand-Service_1.0.6/function-in-the-wrong-list, was looked at on build 6947. The skin loads, and the game closed on his ultimate. Its log says \"Function \"C_OP_RopeSpringConstraint\" not found while loading particle system\", and the crash is in particles.dll. This pak was not looked at."
+  },
+  "made": {
+    "from_sha256": "47b51682815541c64c019494b736639cab10931fcfd7a06a84161b14156e9d5c",
+    "changed": "In particles/abilities/priest/priest_flashbang_burnaura.vpcf_c, moved C_OP_ConstrainDistance from m_Constraints to m_Operators.",
+    "pak_sha256": "74e1dc03fa8acbbc4ea95190ec106f5c6e78c5016631e5371d549a4a0b97731a",
+    "version": "0.10.0"
+  },
+  "magician": {
+    "build": "6950",
+    "new_codes": [
+      {
+        "code": "M083",
+        "severity": "error"
+      }
+    ],
+    "stops_with": null,
+    "expected": "M083"
+  },
+  "paths": ["particles/abilities/priest/priest_flashbang_burnaura.vpcf_c"],
+  "downloads": [
+    {
+      "file": "VenatorGreySweatpants_1.0.1/function-in-the-wrong-list/VenatorGreySweatpants_1.0.1.zip",
+      "bytes": 67431940,
+      "sha256": "a28af6a4422710ac93c7080489dfdf3bf7e9b515fa4c704767d02248f2ed2ba5"
+    }
+  ],
+  "members": ["VenatorGreySweatpants_1.0.1/CHANGELOG.md", "VenatorGreySweatpants_1.0.1/README.md", "VenatorGreySweatpants_1.0.1/README.txt", "VenatorGreySweatpants_1.0.1/pak16_dir.vpk", "VenatorGreySweatpants_1.0.1/previews/01-cover.jpg", "VenatorGreySweatpants_1.0.1/previews/02-ingame-run.jpg", "VenatorGreySweatpants_1.0.1/previews/03-checking-the-ash.jpg", "VenatorGreySweatpants_1.0.1/previews/04-ingame-ghost-gun.jpg", "VenatorGreySweatpants_1.0.1/previews/05-ingame-off-duty.jpg", "VenatorGreySweatpants_1.0.1/previews/06-ingame-knockback.jpg", "VenatorGreySweatpants_1.0.1/previews/07-ingame-crouched.jpg", "VenatorGreySweatpants_1.0.1/previews/08-ingame-weapon-swap.jpg", "VenatorGreySweatpants_1.0.1/previews/09-sacred-heart.jpg", "VenatorGreySweatpants_1.0.1/previews/10-holy-card.jpg", "VenatorGreySweatpants_1.0.1/previews/11-chapel.jpg", "VenatorGreySweatpants_1.0.1/previews/12-ingame-hero-select.jpg", "VenatorGreySweatpants_1.0.1/previews/13-ingame-back.jpg"]
+}

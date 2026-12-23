@@ -1,0 +1,45 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "LoopsViscous_1.0.4/pak-called-zip",
+  "mods": ["LoopsViscous_1.0.4"],
+  "group": "downloads",
+  "title": "A pak with .zip for its extension",
+  "truth": {
+    "effect": "as-made",
+    "fault": "wrong-extension",
+    "also_wrong": [],
+    "game": "The pak is a normal one once it has its name back.",
+    "manager": "clean-up-and-install",
+    "also_fine": ["install-with-warning"],
+    "result": ["LoopsViscous_1.0.4"],
+    "why": "Read the first four bytes. A VPK starts 34 12 AA 55 and a zip starts PK"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "format",
+    "build": null,
+    "like": null,
+    "how": "It follows from how the files work. This pak was not looked at in game."
+  },
+  "made": {
+    "from_sha256": "027c4223579d1272cb3670a7dc9e9387474867b75c4500a671664784768c7cf6",
+    "changed": "Gave pak20_dir.vpk the name of a zip. There is no zip around it.",
+    "pak_sha256": "153a26dd0ddab50a5352c1a01b086140a50d47ada7b03e63e25b6a9a138cac98",
+    "version": "0.10.0"
+  },
+  "magician": {
+    "build": "6950",
+    "new_codes": [],
+    "stops_with": null,
+    "expected": null
+  },
+  "paths": [],
+  "downloads": [
+    {
+      "file": "LoopsViscous_1.0.4/pak-called-zip/LoopsViscous_1.0.4.zip",
+      "bytes": 68229908,
+      "sha256": "153a26dd0ddab50a5352c1a01b086140a50d47ada7b03e63e25b6a9a138cac98"
+    }
+  ],
+  "members": []
+}

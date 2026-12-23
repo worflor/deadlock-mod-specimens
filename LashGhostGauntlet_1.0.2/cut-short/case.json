@@ -28,7 +28,7 @@
     "version": "0.10.0"
   },
   "magician": {
-    "build": "6947",
+    "build": "6950",
     "new_codes": [],
     "stops_with": "bad vpk: materials/lash_ghost_gauntlet/ghost_glove_color_png_50c75f96.vtex_c: 5594548 bytes at offset 5667 run past the end of the 3362708-byte archive",
     "expected": null

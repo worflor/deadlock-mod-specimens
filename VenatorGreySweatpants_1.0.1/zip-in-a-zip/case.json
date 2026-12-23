@@ -1,0 +1,45 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "VenatorGreySweatpants_1.0.1/zip-in-a-zip",
+  "mods": ["VenatorGreySweatpants_1.0.1"],
+  "group": "downloads",
+  "title": "The mod in a zip inside the zip",
+  "truth": {
+    "effect": "as-made",
+    "fault": "zip-in-a-zip",
+    "also_wrong": [],
+    "game": "The pak is a normal one.",
+    "manager": "clean-up-and-install",
+    "also_fine": ["install-with-warning"],
+    "result": ["VenatorGreySweatpants_1.0.1"],
+    "why": "Open one zip further and no more, with the same limits on size as the first"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "format",
+    "build": null,
+    "like": null,
+    "how": "It follows from how the files work. This pak was not looked at in game."
+  },
+  "made": {
+    "from_sha256": "47b51682815541c64c019494b736639cab10931fcfd7a06a84161b14156e9d5c",
+    "changed": "Put the whole download in a second zip.",
+    "pak_sha256": "7bdf3fe62417667497b1284d5818f961e05d652fe9520db6a543f3d1310f37d0",
+    "version": "0.10.0"
+  },
+  "magician": {
+    "build": "6950",
+    "new_codes": [],
+    "stops_with": null,
+    "expected": null
+  },
+  "paths": ["VenatorGreySweatpants_1.0.1.zip"],
+  "downloads": [
+    {
+      "file": "VenatorGreySweatpants_1.0.1/zip-in-a-zip/VenatorGreySweatpants_1.0.1.zip",
+      "bytes": 67431535,
+      "sha256": "0544e3de690a779413894a00a0db7d4d1a3804790f9a490ec6048f8025647f0e"
+    }
+  ],
+  "members": ["VenatorGreySweatpants_1.0.1.zip"]
+}

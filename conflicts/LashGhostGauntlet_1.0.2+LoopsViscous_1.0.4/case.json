@@ -1,0 +1,42 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "conflicts/LashGhostGauntlet_1.0.2+LoopsViscous_1.0.4",
+  "mods": ["LashGhostGauntlet_1.0.2", "LoopsViscous_1.0.4"],
+  "group": "conflicts",
+  "title": "Two mods that have nothing to do with each other",
+  "truth": {
+    "effect": "as-made",
+    "fault": null,
+    "also_wrong": [],
+    "game": "Neither gets in the way of the other.",
+    "manager": "install",
+    "also_fine": [],
+    "result": ["LashGhostGauntlet_1.0.2", "LoopsViscous_1.0.4"],
+    "why": "No path is in both, and neither changes a file of the game's that the other uses"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "format",
+    "build": null,
+    "like": null,
+    "how": "It follows from the paths in the two paks and what their files ask for. This pair was not looked at in game."
+  },
+  "made": {
+    "changed": "Nothing. These are two real releases.",
+    "version": "0.10.0"
+  },
+  "paths": [],
+  "wins": null,
+  "downloads": [
+    {
+      "file": "LashGhostGauntlet_1.0.2/as-released/LashGhostGauntlet_1.0.2.zip",
+      "bytes": 3693944,
+      "sha256": "106aaa7ca18601fd682e5dc3c23643cd417875d61dc294dd325d8297d35e4bf5"
+    },
+    {
+      "file": "LoopsViscous_1.0.4/as-released/LoopsViscous_1.0.4.zip",
+      "bytes": 43498301,
+      "sha256": "027c4223579d1272cb3670a7dc9e9387474867b75c4500a671664784768c7cf6"
+    }
+  ]
+}

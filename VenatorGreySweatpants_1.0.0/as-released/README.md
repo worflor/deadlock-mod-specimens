@@ -8,4 +8,4 @@
 
 **How we know:** This pak was put in the game on build 6942. Venator in his sweatpants with both see-through guns, from four sides and firing. As it was made.
 
-**What Magician's linter says:** It mentions M060, M062, M091, M152, and none of that is a reason to stop.
+**What Magician's linter says:** It mentions M060, M062, M152, and none of that is a reason to stop.

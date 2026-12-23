@@ -1,0 +1,54 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "MaidLash_N7-Grand-Service_1.0.7/not-compiled",
+  "mods": ["MaidLash_N7-Grand-Service_1.0.7"],
+  "group": "broken",
+  "title": "A file without the _c at the end of its name",
+  "truth": {
+    "effect": "partly",
+    "fault": "not-compiled",
+    "also_wrong": [],
+    "game": "The game asks for the name with _c and never looks at this one. It shows its own file there, and the rest of the mod works.",
+    "manager": "clean-up-and-install",
+    "also_fine": ["install-with-warning"],
+    "result": ["MaidLash_N7-Grand-Service_1.0.7"],
+    "why": "Its bytes are a compiled file, so the _c is all it lacks. Had they been a source file, only its maker could compile it"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "game-alike",
+    "build": "6942",
+    "like": "XOXOWitch_1.0.1/not-compiled",
+    "how": "Another mod with the same done to it, XOXOWitch_1.0.1/not-compiled, was looked at on build 6942. The witch is the game's own, with her cup of coffee where the phone should be. Her shots are still the skin's pink ones. This pak was not looked at."
+  },
+  "made": {
+    "from_sha256": "463417ac5ed4a45dc437a9e85f3be0c04a92f288935bfd09ca8c033e01a5185a",
+    "changed": "Renamed models/heroes_wip/lash/lash.vmdl_c to models/heroes_wip/lash/lash.vmdl.",
+    "pak_sha256": "1d2667915c29674e57a8a3053d42cd3cd6b5bfaa03714fa2127b6488483c11e0",
+    "version": "0.10.0"
+  },
+  "magician": {
+    "build": "6950",
+    "new_codes": [
+      {
+        "code": "M010",
+        "severity": "error"
+      },
+      {
+        "code": "M031",
+        "severity": "warn"
+      }
+    ],
+    "stops_with": null,
+    "expected": "M010"
+  },
+  "paths": ["models/heroes_wip/lash/lash.vmdl"],
+  "downloads": [
+    {
+      "file": "MaidLash_N7-Grand-Service_1.0.7/not-compiled/MaidLash_N7-Grand-Service_1.0.7.zip",
+      "bytes": 50166207,
+      "sha256": "603216d626da21de751e7a79025ec47df9c3e8f45ab31971e056da1b65760e1e"
+    }
+  ],
+  "members": ["MaidLash_N7-Grand-Service_1.0.7/CHANGELOG.md", "MaidLash_N7-Grand-Service_1.0.7/README.md", "MaidLash_N7-Grand-Service_1.0.7/README.txt", "MaidLash_N7-Grand-Service_1.0.7/hero-page-scene.vpk", "MaidLash_N7-Grand-Service_1.0.7/pak10_dir.vpk", "MaidLash_N7-Grand-Service_1.0.7/previews/01-cover.jpg", "MaidLash_N7-Grand-Service_1.0.7/previews/02-hero-closeup.jpg", "MaidLash_N7-Grand-Service_1.0.7/previews/03-lash-front.png", "MaidLash_N7-Grand-Service_1.0.7/previews/04-lash-back.png", "MaidLash_N7-Grand-Service_1.0.7/previews/05-lash-side.png", "MaidLash_N7-Grand-Service_1.0.7/previews/06-lash-apron.png"]
+}

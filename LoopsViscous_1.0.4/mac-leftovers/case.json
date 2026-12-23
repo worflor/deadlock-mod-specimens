@@ -1,0 +1,45 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "LoopsViscous_1.0.4/mac-leftovers",
+  "mods": ["LoopsViscous_1.0.4"],
+  "group": "harmless",
+  "title": "The extra files that a Mac puts in a zip",
+  "truth": {
+    "effect": "as-made",
+    "fault": null,
+    "also_wrong": [],
+    "game": "The pak is a normal one.",
+    "manager": "install",
+    "also_fine": ["clean-up-and-install"],
+    "result": ["LoopsViscous_1.0.4"],
+    "why": "Leave out __MACOSX and every name that starts with ._ before looking for paks. A tool that doesn't finds two, and one of them is no pak"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "format",
+    "build": null,
+    "like": null,
+    "how": "It follows from how the files work. This pak was not looked at in game."
+  },
+  "made": {
+    "from_sha256": "027c4223579d1272cb3670a7dc9e9387474867b75c4500a671664784768c7cf6",
+    "changed": "Added __MACOSX/LoopsViscous_1.0.4/._pak20_dir.vpk, as Finder does.",
+    "pak_sha256": "153a26dd0ddab50a5352c1a01b086140a50d47ada7b03e63e25b6a9a138cac98",
+    "version": "0.10.0"
+  },
+  "magician": {
+    "build": "6950",
+    "new_codes": [],
+    "stops_with": null,
+    "expected": null
+  },
+  "paths": ["__MACOSX/LoopsViscous_1.0.4/._pak20_dir.vpk"],
+  "downloads": [
+    {
+      "file": "LoopsViscous_1.0.4/mac-leftovers/LoopsViscous_1.0.4.zip",
+      "bytes": 43702360,
+      "sha256": "6dace80b5edb02a6b4360ff28c42cd78f9d7266c83b8ccb77543002fb1f39a5c"
+    }
+  ],
+  "members": ["LoopsViscous_1.0.4/CHANGELOG.md", "LoopsViscous_1.0.4/README.md", "LoopsViscous_1.0.4/README.txt", "LoopsViscous_1.0.4/hero-page-scene.vpk", "LoopsViscous_1.0.4/pak20_dir.vpk", "LoopsViscous_1.0.4/previews/01-cover.jpg", "LoopsViscous_1.0.4/previews/02-the-cat.png", "LoopsViscous_1.0.4/previews/03-viscous-hero.png", "LoopsViscous_1.0.4/previews/04-puddle-punch.png", "LoopsViscous_1.0.4/previews/05-splatter.png", "LoopsViscous_1.0.4/previews/06-cube.png", "LoopsViscous_1.0.4/previews/07-goo-ball.png", "LoopsViscous_1.0.4/previews/08-hud-portrait.png", "__MACOSX/LoopsViscous_1.0.4/._pak20_dir.vpk"]
+}

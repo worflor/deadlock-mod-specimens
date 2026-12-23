@@ -1,0 +1,45 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "LoopsViscous_1.0.4/zip-cut-short",
+  "mods": ["LoopsViscous_1.0.4"],
+  "group": "downloads",
+  "title": "A download that stopped too early",
+  "truth": {
+    "effect": "no-change",
+    "fault": "cut-short",
+    "also_wrong": [],
+    "game": "There is nothing to install. The zip ends in the middle of the pak, and its list of files, which comes last, is not there.",
+    "manager": "refuse",
+    "also_fine": [],
+    "result": null,
+    "why": "The download is damaged. Fetch it again"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "format",
+    "build": null,
+    "like": null,
+    "how": "It follows from how the files work. This pak was not looked at in game."
+  },
+  "made": {
+    "from_sha256": "027c4223579d1272cb3670a7dc9e9387474867b75c4500a671664784768c7cf6",
+    "changed": "Kept the first 25083752 of the zip's 43498301 bytes. It ends in the middle of pak20_dir.vpk.",
+    "pak_sha256": null,
+    "version": "0.10.0"
+  },
+  "magician": {
+    "build": "6950",
+    "new_codes": [],
+    "stops_with": null,
+    "expected": null
+  },
+  "paths": [],
+  "downloads": [
+    {
+      "file": "LoopsViscous_1.0.4/zip-cut-short/LoopsViscous_1.0.4.zip",
+      "bytes": 25083752,
+      "sha256": "d348f12312442e1680ebdd0d77027eb8dc6d1683f62066973f757dd64a93c248"
+    }
+  ],
+  "members": []
+}

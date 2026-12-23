@@ -127,8 +127,22 @@ def make(magician, paths, out, more, quiet=False):
     return done.returncode
 
 
-def labels(magician, paths):
-    with tempfile.TemporaryDirectory(dir=ROOT.parent) as tmp:
+def forget_looks():
+    """A newer release of a skin takes over its broken cases. Looks at the older ones go, unless a label leans on them."""
+    seen = ROOT / "seen.tsv"
+    leant = {label(c)["evidence"]["like"] for c in index()["cases"]}
+    kept = []
+    for line in seen.read_bytes().splitlines(keepends=True):
+        case = line.split(b"\t")[0].decode()
+        if line.startswith(b"#") or not line.strip() or case in leant or (ROOT / case).is_dir():
+            kept.append(line)
+        else:
+            print("seen.tsv: %s is no longer made, so its line is gone" % case)
+    seen.write_bytes(b"".join(kept))
+
+
+def labels(magician, paths, scratch):
+    with tempfile.TemporaryDirectory(dir=scratch) as tmp:
         new = pathlib.Path(tmp) / "set"
         if make(magician, paths, new, ["--labels"]):
             sys.exit("Magician missed a fault it has a rule for, and nothing here was changed")
@@ -138,6 +152,7 @@ def labels(magician, paths):
                 shutil.rmtree(old) if old.is_dir() else old.unlink()
         for made in new.iterdir():
             shutil.move(str(made), str(ROOT / made.name))
+    forget_looks()
     return subprocess.run([sys.executable, str(ROOT / ".github" / "check.py")]).returncode
 
 
@@ -211,8 +226,8 @@ def run(*words):
     return done.stdout.strip()
 
 
-def publish(magician, paths, changes):
-    if labels(magician, paths):
+def publish(magician, paths, changes, scratch):
+    if labels(magician, paths, scratch):
         return 1
     if not run("git", "status", "--porcelain"):
         print("nothing changed")
@@ -223,7 +238,7 @@ def publish(magician, paths, changes):
     while "refs/tags/" + tag in tags:
         n += 1
         tag = "build-%s.%d" % (build, n)
-    with tempfile.TemporaryDirectory(dir=ROOT.parent) as tmp:
+    with tempfile.TemporaryDirectory(dir=scratch) as tmp:
         pack = pathlib.Path(tmp) / "starter-pack.zip"
         starter(magician, paths, pack)
         note = "Deadlock build %s, %d cases.\n\n%s" % (build, index()["count"], "\n".join("- %s" % c for c in changes) or "- The labels or the ways to break a mod changed.")
@@ -241,6 +256,7 @@ def main():
     p.add_argument("--zips", type=pathlib.Path, metavar="DIR")
     p.add_argument("--starter", type=pathlib.Path, metavar="FILE")
     p.add_argument("--publish", action="store_true")
+    p.add_argument("--scratch", type=pathlib.Path, metavar="DIR", default=ROOT.parent, help="where the whole set is built before the labels are kept, about 5 GB (default: beside this folder)")
     p.add_argument("--magician", default="magician", help="where Magician is, when it is not on the PATH")
     a = p.parse_args()
     magician = shutil.which(a.magician)
@@ -257,11 +273,11 @@ def main():
     with ThreadPoolExecutor(4) as pool:
         paths = list(pool.map(lambda n: cached(n, *released[n]), sorted(released)))
     if a.publish:
-        return publish(magician, paths, out)
+        return publish(magician, paths, out, a.scratch)
     if a.starter:
         return starter(magician, paths, a.starter)
     if not a.zips:
-        return labels(magician, paths)
+        return labels(magician, paths, a.scratch)
     if out:
         print("The labels in this folder are older than what is about to be made:\n  " + "\n  ".join(out))
     differs = make(magician, paths, a.zips, ["--verify", str(ROOT / "index.json")])

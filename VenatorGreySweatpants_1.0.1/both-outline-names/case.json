@@ -1,0 +1,50 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "VenatorGreySweatpants_1.0.1/both-outline-names",
+  "mods": ["VenatorGreySweatpants_1.0.1"],
+  "group": "harmless",
+  "title": "An old name that something newer stands in for",
+  "truth": {
+    "effect": "as-made",
+    "fault": null,
+    "also_wrong": [],
+    "game": "The game reads the new name and ignores the old one.",
+    "manager": "install",
+    "also_fine": [],
+    "result": ["VenatorGreySweatpants_1.0.1/both-outline-names"],
+    "why": "An old name is only a fault when the new one is missing. Makers leave both in so that a mod works on two builds"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "game-alike",
+    "build": "6947",
+    "like": "XOXOWitch_1.0.1/both-outline-names",
+    "how": "Another mod with the same done to it, XOXOWitch_1.0.1/both-outline-names, was looked at on build 6947. The witch on her bench, from four sides, with the hearts when she fires. The same as the release. This pak was not looked at."
+  },
+  "made": {
+    "from_sha256": "47b51682815541c64c019494b736639cab10931fcfd7a06a84161b14156e9d5c",
+    "changed": "In 7 materials, materials/venator_grey_sweatpants/sweatpants_hardware.vmat_c the first, added the outline's colour a second time under the name it had before build 6909, g_vSolidOutlineTint, beside g_vSolidOutlineTint1.",
+    "pak_sha256": "260d97e74dcada01b11ae660781d070beb0de8483ffe2c2c2b253f9aca9bf8ce",
+    "version": "0.10.0"
+  },
+  "magician": {
+    "build": "6950",
+    "new_codes": [
+      {
+        "code": "M150",
+        "severity": "warn"
+      }
+    ],
+    "stops_with": null,
+    "expected": null
+  },
+  "paths": ["materials/venator_grey_sweatpants/sweatpants_hardware.vmat_c", "materials/venator_grey_sweatpants/sweatpants_terry.vmat_c", "materials/venator_grey_sweatpants/sweatpants_velvet.vmat_c", "materials/venator_grey_sweatpants/venator_arm.vmat_c", "materials/venator_grey_sweatpants/venator_cherry.vmat_c", "materials/venator_grey_sweatpants/venator_lighter.vmat_c", "materials/venator_grey_sweatpants/venator_skin.vmat_c"],
+  "downloads": [
+    {
+      "file": "VenatorGreySweatpants_1.0.1/both-outline-names/VenatorGreySweatpants_1.0.1.zip",
+      "bytes": 67431729,
+      "sha256": "37d95e1f7c43ffbb52a426d36493b73f931a35386005a03f2dea60cf5b702e90"
+    }
+  ],
+  "members": ["VenatorGreySweatpants_1.0.1/CHANGELOG.md", "VenatorGreySweatpants_1.0.1/README.md", "VenatorGreySweatpants_1.0.1/README.txt", "VenatorGreySweatpants_1.0.1/pak16_dir.vpk", "VenatorGreySweatpants_1.0.1/previews/01-cover.jpg", "VenatorGreySweatpants_1.0.1/previews/02-ingame-run.jpg", "VenatorGreySweatpants_1.0.1/previews/03-checking-the-ash.jpg", "VenatorGreySweatpants_1.0.1/previews/04-ingame-ghost-gun.jpg", "VenatorGreySweatpants_1.0.1/previews/05-ingame-off-duty.jpg", "VenatorGreySweatpants_1.0.1/previews/06-ingame-knockback.jpg", "VenatorGreySweatpants_1.0.1/previews/07-ingame-crouched.jpg", "VenatorGreySweatpants_1.0.1/previews/08-ingame-weapon-swap.jpg", "VenatorGreySweatpants_1.0.1/previews/09-sacred-heart.jpg", "VenatorGreySweatpants_1.0.1/previews/10-holy-card.jpg", "VenatorGreySweatpants_1.0.1/previews/11-chapel.jpg", "VenatorGreySweatpants_1.0.1/previews/12-ingame-hero-select.jpg", "VenatorGreySweatpants_1.0.1/previews/13-ingame-back.jpg"]
+}

@@ -1,0 +1,45 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "MaidLash_N7-Grand-Service_1.0.7/zip-in-a-zip",
+  "mods": ["MaidLash_N7-Grand-Service_1.0.7"],
+  "group": "downloads",
+  "title": "The mod in a zip inside the zip",
+  "truth": {
+    "effect": "as-made",
+    "fault": "zip-in-a-zip",
+    "also_wrong": [],
+    "game": "The pak is a normal one.",
+    "manager": "clean-up-and-install",
+    "also_fine": ["install-with-warning"],
+    "result": ["MaidLash_N7-Grand-Service_1.0.7"],
+    "why": "Open one zip further and no more, with the same limits on size as the first"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "format",
+    "build": null,
+    "like": null,
+    "how": "It follows from how the files work. This pak was not looked at in game."
+  },
+  "made": {
+    "from_sha256": "463417ac5ed4a45dc437a9e85f3be0c04a92f288935bfd09ca8c033e01a5185a",
+    "changed": "Put the whole download in a second zip.",
+    "pak_sha256": "48139aff00ede4fe5b831174b81ec7c14e26ae8eb52afd3b900a8599125228f9",
+    "version": "0.10.0"
+  },
+  "magician": {
+    "build": "6950",
+    "new_codes": [],
+    "stops_with": null,
+    "expected": null
+  },
+  "paths": ["MaidLash_N7-Grand-Service_1.0.7.zip"],
+  "downloads": [
+    {
+      "file": "MaidLash_N7-Grand-Service_1.0.7/zip-in-a-zip/MaidLash_N7-Grand-Service_1.0.7.zip",
+      "bytes": 50168504,
+      "sha256": "e4e6865c117f930dd5b776ecb2589141b7cb8e14ac28f096679207381f53cf5b"
+    }
+  ],
+  "members": ["MaidLash_N7-Grand-Service_1.0.7.zip"]
+}

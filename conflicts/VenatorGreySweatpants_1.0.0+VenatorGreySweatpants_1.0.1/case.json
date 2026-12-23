@@ -1,0 +1,42 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "conflicts/VenatorGreySweatpants_1.0.0+VenatorGreySweatpants_1.0.1",
+  "mods": ["VenatorGreySweatpants_1.0.0", "VenatorGreySweatpants_1.0.1"],
+  "group": "conflicts",
+  "title": "Two versions of one mod",
+  "truth": {
+    "effect": "partly",
+    "fault": "two-versions",
+    "also_wrong": ["same-pak-number"],
+    "game": "The two differ in 0 files they share, and the pak with the lower number wins each one. Whatever only one of them has shows too, so the player can get the older version or a mix. Both paks come with the same number, so one has to get another first.",
+    "manager": "clean-up-and-install",
+    "also_fine": [],
+    "result": ["VenatorGreySweatpants_1.0.1"],
+    "why": "Install the newer one and take the older one out"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "format",
+    "build": null,
+    "like": null,
+    "how": "It follows from the paths and bytes in the two paks, and from the game taking a file from the lowest number that has it. This pair was not looked at in game."
+  },
+  "made": {
+    "changed": "Nothing. These are two real releases.",
+    "version": "0.10.0"
+  },
+  "paths": [],
+  "wins": null,
+  "downloads": [
+    {
+      "file": "VenatorGreySweatpants_1.0.0/as-released/VenatorGreySweatpants_1.0.0.zip",
+      "bytes": 66964869,
+      "sha256": "466dde60c6a6655f95c54c5d149f52fb83d84847a81e0ac3fee67ab07eae5a6f"
+    },
+    {
+      "file": "VenatorGreySweatpants_1.0.1/as-released/VenatorGreySweatpants_1.0.1.zip",
+      "bytes": 67658801,
+      "sha256": "47b51682815541c64c019494b736639cab10931fcfd7a06a84161b14156e9d5c"
+    }
+  ]
+}

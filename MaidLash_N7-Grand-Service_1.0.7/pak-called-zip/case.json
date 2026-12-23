@@ -1,0 +1,45 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "MaidLash_N7-Grand-Service_1.0.7/pak-called-zip",
+  "mods": ["MaidLash_N7-Grand-Service_1.0.7"],
+  "group": "downloads",
+  "title": "A pak with .zip for its extension",
+  "truth": {
+    "effect": "as-made",
+    "fault": "wrong-extension",
+    "also_wrong": [],
+    "game": "The pak is a normal one once it has its name back.",
+    "manager": "clean-up-and-install",
+    "also_fine": ["install-with-warning"],
+    "result": ["MaidLash_N7-Grand-Service_1.0.7"],
+    "why": "Read the first four bytes. A VPK starts 34 12 AA 55 and a zip starts PK"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "format",
+    "build": null,
+    "like": null,
+    "how": "It follows from how the files work. This pak was not looked at in game."
+  },
+  "made": {
+    "from_sha256": "463417ac5ed4a45dc437a9e85f3be0c04a92f288935bfd09ca8c033e01a5185a",
+    "changed": "Gave pak10_dir.vpk the name of a zip. There is no zip around it.",
+    "pak_sha256": "48139aff00ede4fe5b831174b81ec7c14e26ae8eb52afd3b900a8599125228f9",
+    "version": "0.10.0"
+  },
+  "magician": {
+    "build": "6950",
+    "new_codes": [],
+    "stops_with": null,
+    "expected": null
+  },
+  "paths": [],
+  "downloads": [
+    {
+      "file": "MaidLash_N7-Grand-Service_1.0.7/pak-called-zip/MaidLash_N7-Grand-Service_1.0.7.zip",
+      "bytes": 117871380,
+      "sha256": "48139aff00ede4fe5b831174b81ec7c14e26ae8eb52afd3b900a8599125228f9"
+    }
+  ],
+  "members": []
+}

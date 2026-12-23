@@ -1,0 +1,50 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "MaidLash_N7-Grand-Service_1.0.7/wrong-checksum",
+  "mods": ["MaidLash_N7-Grand-Service_1.0.7"],
+  "group": "harmless",
+  "title": "A checksum that does not match",
+  "truth": {
+    "effect": "as-made",
+    "fault": "checksum",
+    "also_wrong": [],
+    "game": "The game does not check it.",
+    "manager": "install-with-warning",
+    "also_fine": ["install"],
+    "result": ["MaidLash_N7-Grand-Service_1.0.7"],
+    "why": "It works as it is. A checksum that is off can also mean a damaged download, so compare it with the source when you can"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "game-alike",
+    "build": "6942",
+    "like": "LoopsViscous_1.0.3/wrong-checksum",
+    "how": "Another mod with the same done to it, LoopsViscous_1.0.3/wrong-checksum, was looked at on build 6942. The skin shows and plays exactly as the released one does. This pak was not looked at."
+  },
+  "made": {
+    "from_sha256": "463417ac5ed4a45dc437a9e85f3be0c04a92f288935bfd09ca8c033e01a5185a",
+    "changed": "Changed the checksum that the pak's list gives for models/heroes_wip/lash/lash.vmdl_c. The file is untouched.",
+    "pak_sha256": "cd1b7b0d4344c325154138302214aceed910d4a32740ec8d9eef78847a66c385",
+    "version": "0.10.0"
+  },
+  "magician": {
+    "build": "6950",
+    "new_codes": [
+      {
+        "code": "M020",
+        "severity": "warn"
+      }
+    ],
+    "stops_with": null,
+    "expected": "M020"
+  },
+  "paths": ["models/heroes_wip/lash/lash.vmdl_c"],
+  "downloads": [
+    {
+      "file": "MaidLash_N7-Grand-Service_1.0.7/wrong-checksum/MaidLash_N7-Grand-Service_1.0.7.zip",
+      "bytes": 50168336,
+      "sha256": "21751f7b2b3eb56445c2a81a065627a5a5579113fa27c34d9bde84a448fef08b"
+    }
+  ],
+  "members": ["MaidLash_N7-Grand-Service_1.0.7/CHANGELOG.md", "MaidLash_N7-Grand-Service_1.0.7/README.md", "MaidLash_N7-Grand-Service_1.0.7/README.txt", "MaidLash_N7-Grand-Service_1.0.7/hero-page-scene.vpk", "MaidLash_N7-Grand-Service_1.0.7/pak10_dir.vpk", "MaidLash_N7-Grand-Service_1.0.7/previews/01-cover.jpg", "MaidLash_N7-Grand-Service_1.0.7/previews/02-hero-closeup.jpg", "MaidLash_N7-Grand-Service_1.0.7/previews/03-lash-front.png", "MaidLash_N7-Grand-Service_1.0.7/previews/04-lash-back.png", "MaidLash_N7-Grand-Service_1.0.7/previews/05-lash-side.png", "MaidLash_N7-Grand-Service_1.0.7/previews/06-lash-apron.png"]
+}

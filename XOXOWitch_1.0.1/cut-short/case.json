@@ -28,7 +28,7 @@
     "version": "0.10.0"
   },
   "magician": {
-    "build": "6947",
+    "build": "6950",
     "new_codes": [],
     "stops_with": "bad vpk: sounds/weapons/baba/baba_wpn_tail_buffed_02.vsnd_c: 248574 bytes at offset 12206087 run past the end of the 12300444-byte archive",
     "expected": null

@@ -1,0 +1,42 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "conflicts/LoopsViscous_1.0.4+MaidLash_N7-Grand-Service_1.0.7+same-number",
+  "mods": ["LoopsViscous_1.0.4", "MaidLash_N7-Grand-Service_1.0.7"],
+  "group": "conflicts",
+  "title": "Two mods whose paks have the same number",
+  "truth": {
+    "effect": "partly",
+    "fault": "same-pak-number",
+    "also_wrong": [],
+    "game": "Copied as they are, MaidLash_N7-Grand-Service_1.0.7 overwrites LoopsViscous_1.0.4 and only one shows. With a number each, both show as their maker meant.",
+    "manager": "clean-up-and-install",
+    "also_fine": [],
+    "result": ["LoopsViscous_1.0.4", "MaidLash_N7-Grand-Service_1.0.7"],
+    "why": "No path is in both, so give one a free number and install the two"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "format",
+    "build": null,
+    "like": null,
+    "how": "Two files in one folder can't have the same name. This pair was not looked at in game."
+  },
+  "made": {
+    "changed": "Nothing to LoopsViscous_1.0.4. In the copy of MaidLash_N7-Grand-Service_1.0.7 here, pak10_dir.vpk is called pak20_dir.vpk, and LoopsViscous_1.0.4 has pak20_dir.vpk.",
+    "version": "0.10.0"
+  },
+  "paths": [],
+  "wins": null,
+  "downloads": [
+    {
+      "file": "LoopsViscous_1.0.4/as-released/LoopsViscous_1.0.4.zip",
+      "bytes": 43498301,
+      "sha256": "027c4223579d1272cb3670a7dc9e9387474867b75c4500a671664784768c7cf6"
+    },
+    {
+      "file": "conflicts/LoopsViscous_1.0.4+MaidLash_N7-Grand-Service_1.0.7+same-number/MaidLash_N7-Grand-Service_1.0.7.zip",
+      "bytes": 50168336,
+      "sha256": "81a99134418da49aa9d9bcd1e7415620f190ae52a475ae696ad72e6eda5df2e6"
+    }
+  ]
+}

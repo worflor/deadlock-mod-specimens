@@ -8,4 +8,4 @@
 
 **How we know:** This pak was put in the game on build 6942. The light stick lit in one of its colours with its badge on the end, from four sides and firing. As it was made.
 
-**What Magician's linter says:** It mentions M060, M073, M091, and none of that is a reason to stop.
+**What Magician's linter says:** It mentions M060, M073, M090, and none of that is a reason to stop.

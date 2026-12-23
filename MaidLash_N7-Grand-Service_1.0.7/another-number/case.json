@@ -1,0 +1,45 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "MaidLash_N7-Grand-Service_1.0.7/another-number",
+  "mods": ["MaidLash_N7-Grand-Service_1.0.7"],
+  "group": "harmless",
+  "title": "The pak under another number",
+  "truth": {
+    "effect": "as-made",
+    "fault": null,
+    "also_wrong": [],
+    "game": "Any number from 01 to 99 is read.",
+    "manager": "install",
+    "also_fine": [],
+    "result": ["MaidLash_N7-Grand-Service_1.0.7"],
+    "why": "Players and managers renumber paks all the time. Know a mod by its files, not by its number"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "format",
+    "build": null,
+    "like": null,
+    "how": "It follows from how the files work. This pak was not looked at in game."
+  },
+  "made": {
+    "from_sha256": "463417ac5ed4a45dc437a9e85f3be0c04a92f288935bfd09ca8c033e01a5185a",
+    "changed": "Renamed pak10_dir.vpk to pak58_dir.vpk.",
+    "pak_sha256": "48139aff00ede4fe5b831174b81ec7c14e26ae8eb52afd3b900a8599125228f9",
+    "version": "0.10.0"
+  },
+  "magician": {
+    "build": "6950",
+    "new_codes": [],
+    "stops_with": null,
+    "expected": null
+  },
+  "paths": ["pak58_dir.vpk"],
+  "downloads": [
+    {
+      "file": "MaidLash_N7-Grand-Service_1.0.7/another-number/MaidLash_N7-Grand-Service_1.0.7.zip",
+      "bytes": 50168336,
+      "sha256": "3c146cb1f8ddc0c0393045d4784de10b5851ed9d3fca4bec72bfc4d12a42b77b"
+    }
+  ],
+  "members": ["MaidLash_N7-Grand-Service_1.0.7/CHANGELOG.md", "MaidLash_N7-Grand-Service_1.0.7/README.md", "MaidLash_N7-Grand-Service_1.0.7/README.txt", "MaidLash_N7-Grand-Service_1.0.7/hero-page-scene.vpk", "MaidLash_N7-Grand-Service_1.0.7/pak58_dir.vpk", "MaidLash_N7-Grand-Service_1.0.7/previews/01-cover.jpg", "MaidLash_N7-Grand-Service_1.0.7/previews/02-hero-closeup.jpg", "MaidLash_N7-Grand-Service_1.0.7/previews/03-lash-front.png", "MaidLash_N7-Grand-Service_1.0.7/previews/04-lash-back.png", "MaidLash_N7-Grand-Service_1.0.7/previews/05-lash-side.png", "MaidLash_N7-Grand-Service_1.0.7/previews/06-lash-apron.png"]
+}

@@ -28,7 +28,7 @@
     "version": "0.10.0"
   },
   "magician": {
-    "build": "6947",
+    "build": "6950",
     "new_codes": [
       {
         "code": "M031",
@@ -39,8 +39,8 @@
         "severity": "info"
       },
       {
-        "code": "M091",
-        "severity": "info"
+        "code": "M090",
+        "severity": "warn"
       },
       {
         "code": "M122",

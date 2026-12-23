@@ -1,0 +1,54 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "LoopsViscous_1.0.4/capital-letters",
+  "mods": ["LoopsViscous_1.0.4"],
+  "group": "broken",
+  "title": "Capital letters in a path",
+  "truth": {
+    "effect": "partly",
+    "fault": "path-case",
+    "also_wrong": [],
+    "game": "The game looks paths up in lowercase and never finds this one. It shows its own file there, and the rest of the mod works.",
+    "manager": "clean-up-and-install",
+    "also_fine": ["install-with-warning"],
+    "result": ["LoopsViscous_1.0.4"],
+    "why": "Lowercase every path in the pak and it works"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "game-alike",
+    "build": "6947",
+    "like": "VenatorGreySweatpants_1.0.0/capital-letters",
+    "how": "Another mod with the same done to it, VenatorGreySweatpants_1.0.0/capital-letters, was looked at on build 6947. Venator is in his own clothes with his own guns. This pak was not looked at."
+  },
+  "made": {
+    "from_sha256": "027c4223579d1272cb3670a7dc9e9387474867b75c4500a671664784768c7cf6",
+    "changed": "Renamed models/abilities/viscous_cube.vmdl_c to models/Abilities/viscous_cube.vmdl_c.",
+    "pak_sha256": "77e297c73afa601622f40551f6b020ec91bdc30b25ce790187734f759ef03c72",
+    "version": "0.10.0"
+  },
+  "magician": {
+    "build": "6950",
+    "new_codes": [
+      {
+        "code": "M001",
+        "severity": "error"
+      },
+      {
+        "code": "M031",
+        "severity": "warn"
+      }
+    ],
+    "stops_with": null,
+    "expected": "M001"
+  },
+  "paths": ["models/Abilities/viscous_cube.vmdl_c"],
+  "downloads": [
+    {
+      "file": "LoopsViscous_1.0.4/capital-letters/LoopsViscous_1.0.4.zip",
+      "bytes": 43702195,
+      "sha256": "e6b16ad11aa5688977863d1edf2720cde5c8eded81817291da6df2ba30d6aa0a"
+    }
+  ],
+  "members": ["LoopsViscous_1.0.4/CHANGELOG.md", "LoopsViscous_1.0.4/README.md", "LoopsViscous_1.0.4/README.txt", "LoopsViscous_1.0.4/hero-page-scene.vpk", "LoopsViscous_1.0.4/pak20_dir.vpk", "LoopsViscous_1.0.4/previews/01-cover.jpg", "LoopsViscous_1.0.4/previews/02-the-cat.png", "LoopsViscous_1.0.4/previews/03-viscous-hero.png", "LoopsViscous_1.0.4/previews/04-puddle-punch.png", "LoopsViscous_1.0.4/previews/05-splatter.png", "LoopsViscous_1.0.4/previews/06-cube.png", "LoopsViscous_1.0.4/previews/07-goo-ball.png", "LoopsViscous_1.0.4/previews/08-hud-portrait.png"]
+}

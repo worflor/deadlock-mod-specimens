@@ -8,4 +8,4 @@
 
 **How we know:** Its own notes say that it was made for build 6897. Nothing in it is missing or out of date on this one. This pak was not looked at again.
 
-**What Magician's linter says:** It mentions M031, M060, M091, M122, M123, M172, and none of that is a reason to stop.
+**What Magician's linter says:** It mentions M031, M060, M090, M122, M123, M172, and none of that is a reason to stop.

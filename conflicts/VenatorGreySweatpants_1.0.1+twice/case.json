@@ -1,0 +1,42 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "conflicts/VenatorGreySweatpants_1.0.1+twice",
+  "mods": ["VenatorGreySweatpants_1.0.1"],
+  "group": "conflicts",
+  "title": "The same mod downloaded twice",
+  "truth": {
+    "effect": "as-made",
+    "fault": null,
+    "also_wrong": [],
+    "game": "The two hold the same files, so it does not matter which one wins.",
+    "manager": "install",
+    "also_fine": ["refuse", "clean-up-and-install"],
+    "result": ["VenatorGreySweatpants_1.0.1"],
+    "why": "Every file they share has the same bytes, so there is nothing to warn about. One copy is enough"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "format",
+    "build": null,
+    "like": null,
+    "how": "It follows from the paths and bytes in the two paks, and from the game taking a file from the lowest number that has it. This pair was not looked at in game."
+  },
+  "made": {
+    "changed": "Nothing to the first. In the second, pak16_dir.vpk is called pak03_dir.vpk.",
+    "version": "0.10.0"
+  },
+  "paths": [],
+  "wins": null,
+  "downloads": [
+    {
+      "file": "VenatorGreySweatpants_1.0.1/as-released/VenatorGreySweatpants_1.0.1.zip",
+      "bytes": 67658801,
+      "sha256": "47b51682815541c64c019494b736639cab10931fcfd7a06a84161b14156e9d5c"
+    },
+    {
+      "file": "VenatorGreySweatpants_1.0.1/another-number/VenatorGreySweatpants_1.0.1.zip",
+      "bytes": 67431375,
+      "sha256": "487f5d7cb212699b54e6bcf23bfa34d418683ab62d7ab4f3217c27e0b684c751"
+    }
+  ]
+}

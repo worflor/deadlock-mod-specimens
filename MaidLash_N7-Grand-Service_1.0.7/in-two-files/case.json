@@ -1,0 +1,50 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "MaidLash_N7-Grand-Service_1.0.7/in-two-files",
+  "mods": ["MaidLash_N7-Grand-Service_1.0.7"],
+  "group": "harmless",
+  "title": "A pak in two files",
+  "truth": {
+    "effect": "as-made",
+    "fault": null,
+    "also_wrong": [],
+    "game": "The game reads the list and finds the files in the numbered part beside it. Its own paks are made this way.",
+    "manager": "install",
+    "also_fine": [],
+    "result": ["MaidLash_N7-Grand-Service_1.0.7"],
+    "why": "Install both files, and give both the same new number if you change it"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "format",
+    "build": null,
+    "like": null,
+    "how": "It follows from how the files work. This pak was not looked at in game."
+  },
+  "made": {
+    "from_sha256": "463417ac5ed4a45dc437a9e85f3be0c04a92f288935bfd09ca8c033e01a5185a",
+    "changed": "Split the pak into its list, pak10_dir.vpk, and its files, pak10_000.vpk.",
+    "pak_sha256": "9ea41fccaee36b522f042f22b33598687c3e866a3126c3b97e922d3ae2664990",
+    "version": "0.10.0"
+  },
+  "magician": {
+    "build": "6950",
+    "new_codes": [
+      {
+        "code": "M051",
+        "severity": "info"
+      }
+    ],
+    "stops_with": null,
+    "expected": null
+  },
+  "paths": ["pak10_dir.vpk", "pak10_000.vpk"],
+  "downloads": [
+    {
+      "file": "MaidLash_N7-Grand-Service_1.0.7/in-two-files/MaidLash_N7-Grand-Service_1.0.7.zip",
+      "bytes": 50172129,
+      "sha256": "d229a5577d880d352b12381f14468a4d6ee4ac16732621feb52ff22ca82fbdaa"
+    }
+  ],
+  "members": ["MaidLash_N7-Grand-Service_1.0.7/CHANGELOG.md", "MaidLash_N7-Grand-Service_1.0.7/README.md", "MaidLash_N7-Grand-Service_1.0.7/README.txt", "MaidLash_N7-Grand-Service_1.0.7/hero-page-scene.vpk", "MaidLash_N7-Grand-Service_1.0.7/pak10_dir.vpk", "MaidLash_N7-Grand-Service_1.0.7/pak10_000.vpk", "MaidLash_N7-Grand-Service_1.0.7/previews/01-cover.jpg", "MaidLash_N7-Grand-Service_1.0.7/previews/02-hero-closeup.jpg", "MaidLash_N7-Grand-Service_1.0.7/previews/03-lash-front.png", "MaidLash_N7-Grand-Service_1.0.7/previews/04-lash-back.png", "MaidLash_N7-Grand-Service_1.0.7/previews/05-lash-side.png", "MaidLash_N7-Grand-Service_1.0.7/previews/06-lash-apron.png"]
+}

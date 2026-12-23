@@ -8,4 +8,4 @@
 
 **How we know:** This pak was put in the game on build 6947. The maid with her gauntlet, from four sides and throwing punches. As it was made.
 
-**What Magician's linter says:** It mentions M031, M060, M081, M091, M122, M123, M146, M148, M172, and none of that is a reason to stop.
+**What Magician's linter says:** It mentions M031, M060, M081, M084, M090, M122, M123, M146, M148, M172, and none of that is a reason to stop.

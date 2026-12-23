@@ -1,0 +1,45 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "LoopsViscous_1.0.4/saved-again",
+  "mods": ["LoopsViscous_1.0.4"],
+  "group": "harmless",
+  "title": "Files saved again with nothing changed",
+  "truth": {
+    "effect": "as-made",
+    "fault": null,
+    "also_wrong": [],
+    "game": "The game reads the same values from them.",
+    "manager": "install",
+    "also_fine": [],
+    "result": ["LoopsViscous_1.0.4/saved-again"],
+    "why": "Other bytes are not another mod. Compare what is in a file before saying that it changed"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "game-alike",
+    "build": "6947",
+    "like": "XOXOWitch_1.0.1/saved-again",
+    "how": "Another mod with the same done to it, XOXOWitch_1.0.1/saved-again, was looked at on build 6947. The witch on her bench, from four sides. The same as the release. This pak was not looked at."
+  },
+  "made": {
+    "from_sha256": "027c4223579d1272cb3670a7dc9e9387474867b75c4500a671664784768c7cf6",
+    "changed": "Saved materials/loops_viscous/fx/fx_cereal.vmat_c, particles/abilities/viscous/goo_grenade_explode.vpcf_c, soundevents/hero/viscous.vsndevts_c again with the same values. The bytes differ and nothing else does.",
+    "pak_sha256": "91686e8d318bb80cd72640695773f142bb4a33493c7cae9d03f8d131e4234a49",
+    "version": "0.10.0"
+  },
+  "magician": {
+    "build": "6950",
+    "new_codes": [],
+    "stops_with": null,
+    "expected": null
+  },
+  "paths": ["materials/loops_viscous/fx/fx_cereal.vmat_c", "particles/abilities/viscous/goo_grenade_explode.vpcf_c", "soundevents/hero/viscous.vsndevts_c"],
+  "downloads": [
+    {
+      "file": "LoopsViscous_1.0.4/saved-again/LoopsViscous_1.0.4.zip",
+      "bytes": 43702799,
+      "sha256": "289d8cce90efc467980c8b88f98442dfa946dfd150ecc8766ebcf76a550d8b11"
+    }
+  ],
+  "members": ["LoopsViscous_1.0.4/CHANGELOG.md", "LoopsViscous_1.0.4/README.md", "LoopsViscous_1.0.4/README.txt", "LoopsViscous_1.0.4/hero-page-scene.vpk", "LoopsViscous_1.0.4/pak20_dir.vpk", "LoopsViscous_1.0.4/previews/01-cover.jpg", "LoopsViscous_1.0.4/previews/02-the-cat.png", "LoopsViscous_1.0.4/previews/03-viscous-hero.png", "LoopsViscous_1.0.4/previews/04-puddle-punch.png", "LoopsViscous_1.0.4/previews/05-splatter.png", "LoopsViscous_1.0.4/previews/06-cube.png", "LoopsViscous_1.0.4/previews/07-goo-ball.png", "LoopsViscous_1.0.4/previews/08-hud-portrait.png"]
+}

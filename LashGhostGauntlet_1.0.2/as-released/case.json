@@ -28,13 +28,8 @@
     "version": "0.10.0"
   },
   "magician": {
-    "build": "6947",
-    "new_codes": [
-      {
-        "code": "M091",
-        "severity": "info"
-      }
-    ],
+    "build": "6950",
+    "new_codes": [],
     "stops_with": null,
     "expected": null
   },

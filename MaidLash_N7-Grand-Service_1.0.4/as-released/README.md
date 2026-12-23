@@ -10,4 +10,4 @@
 
 **How we know:** The scripts are in the zip, and nothing in the pak is missing or out of date on this build.
 
-**What Magician's linter says:** It mentions M031, M060, M081, M091, M122, M123, M148, M172, and none of that is a reason to stop.
+**What Magician's linter says:** It mentions M031, M060, M081, M084, M090, M122, M123, M148, M172, and none of that is a reason to stop.

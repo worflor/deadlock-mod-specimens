@@ -8,4 +8,4 @@
 
 **How we know:** This pak was put in the game on build 6942. Lash in his sweatpants, the glass gauntlet on his fist, from four sides and throwing punches. As it was made.
 
-**What Magician's linter says:** It mentions M060, M091, and none of that is a reason to stop.
+**What Magician's linter says:** It mentions M060, M090, and none of that is a reason to stop.
