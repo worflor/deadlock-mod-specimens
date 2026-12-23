@@ -112,6 +112,9 @@ If you test against this set, use a tag, such as `build-6947`, so that it doesn'
 
 ## Licence
 
-The labels and scripts are [MIT](LICENSE). The skins are mine, and [LICENSE-SKINS.md](LICENSE-SKINS.md) lets you use them to build and test any software, paid or free, and pass them on with it. They aren't to be put up as mods for people to play with, and the ones that are for playing are on my store.
+The labels and scripts are [MIT](LICENSE). The skins are mine, and [LICENSE-SKINS.md](LICENSE-SKINS.md) lets you use them to build and test software that works with mods, paid or free, and pass them on with it.
+
+- **Contact woflo for permission before you train AI on the skins**: **woflo** on Discord, or [an issue](https://github.com/worflor/deadlock-mod-specimens/issues) here.
+- Don't put them up as mods for people to play with. The ones for playing are on [my store](https://woflo.dev/deadlock-skins/).
 
 Made by woflo ([worflor](https://github.com/worflor) on GitHub). Fan-made, not affiliated with Valve.

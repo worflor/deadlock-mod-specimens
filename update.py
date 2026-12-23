@@ -153,6 +153,8 @@ One of every kind of case from the set, for Deadlock build %s, with its download
 
 An answer is "install", "install-with-warning", "clean-up-and-install" or "refuse", or with what is wrong {"manager": "refuse", "fault": "cut-short"}. SCHEMA.md has the words, and `python score.py --help` the rest.
 
+The skins are for building and testing software that works with mods. Contact woflo for permission before you train AI on them: LICENSE-SKINS.md says how.
+
 The whole set and how to make it: https://github.com/worflor/deadlock-mod-specimens
 """
 
