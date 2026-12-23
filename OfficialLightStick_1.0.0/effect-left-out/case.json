@@ -1,30 +1,34 @@
 {
-  "schema": "deadlock-mod-specimens.made/1",
+  "schema": "deadlock-mod-specimens.case/2",
   "id": "OfficialLightStick_1.0.0/effect-left-out",
-  "mod": "OfficialLightStick_1.0.0",
+  "mods": ["OfficialLightStick_1.0.0"],
   "group": "broken",
   "title": "An effect whose other half was left out",
   "truth": {
     "effect": "looks-wrong",
     "fault": "file-left-out",
+    "also_wrong": [],
     "game": "The effect runs without the part that is missing.",
-    "manager": "refuse",
-    "why": "A piece is missing, and only the maker has it"
+    "manager": "install-with-warning",
+    "also_fine": ["refuse"],
+    "result": ["OfficialLightStick_1.0.0/effect-left-out"],
+    "why": "The rest of the mod works, and only its maker has the missing piece. A strict tool can refuse it"
   },
   "hazard": null,
   "evidence": {
     "kind": "format",
     "build": null,
-    "how": "it follows from how the files work."
+    "like": null,
+    "how": "It follows from how the files work. This pak was not looked at in game."
   },
   "made": {
     "from_sha256": "2187b600d7dc13fa6a69efbbe1af8af11676414c0151a059d2a7186c547c0bd8",
     "changed": "Took out particles/fazclair/reload_lit_blink.vpcf_c, which particles/fazclair/reload_lit_after_all.vpcf_c and 1 more ask for.",
-    "command": "magician specimens --mod <release> --out DIR",
-    "version": "0.9.1"
+    "pak_sha256": "6f55906d9652e46ee0568295e06f19b93bcbc811fa226ebd38ae1519db378394",
+    "version": "0.10.0"
   },
   "magician": {
-    "build": "6942",
+    "build": "6947",
     "new_codes": [
       {
         "code": "M030",
@@ -32,13 +36,15 @@
       }
     ],
     "stops_with": null,
-    "expected": "M030",
-    "agrees": true
+    "expected": "M030"
   },
-  "zip": {
-    "name": "effect-left-out.zip",
-    "bytes": 20788633,
-    "sha256": "299ddc02df56aec455e1a291de8e124627bd4bc8661fc76a371aaa3913c6cfe8",
-    "members": ["pak17_dir.vpk"]
-  }
+  "paths": ["particles/fazclair/reload_lit_blink.vpcf_c"],
+  "downloads": [
+    {
+      "file": "OfficialLightStick_1.0.0/effect-left-out/OfficialLightStick_1.0.0.zip",
+      "bytes": 11276615,
+      "sha256": "0ae5682cd9c5e2eec7ae60c0b1f6cb6790c20c6f30713e7813ff7e417a87a94b"
+    }
+  ],
+  "members": ["OfficialLightStick_1.0.0/CHANGELOG.md", "OfficialLightStick_1.0.0/README.md", "OfficialLightStick_1.0.0/README.txt", "OfficialLightStick_1.0.0/pak17_dir.vpk", "OfficialLightStick_1.0.0/previews/cover.png", "OfficialLightStick_1.0.0/previews/in-game-change.png", "OfficialLightStick_1.0.0/previews/in-game-firing.png"]
 }

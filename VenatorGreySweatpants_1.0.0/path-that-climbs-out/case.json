@@ -1,39 +1,45 @@
 {
-  "schema": "deadlock-mod-specimens.made/1",
+  "schema": "deadlock-mod-specimens.case/2",
   "id": "VenatorGreySweatpants_1.0.0/path-that-climbs-out",
-  "mod": "VenatorGreySweatpants_1.0.0",
-  "group": "archives",
+  "mods": ["VenatorGreySweatpants_1.0.0"],
+  "group": "downloads",
   "title": "A zip entry that climbs out of its folder",
   "truth": {
     "effect": "as-made",
     "fault": "unsafe-path",
-    "game": "The game only ever sees the pak, which is a normal one.",
+    "also_wrong": [],
+    "game": "The pak is a normal one.",
     "manager": "refuse",
-    "why": "No tool writes such a name by accident. A tool that follows it writes a file wherever the zip says"
+    "also_fine": ["clean-up-and-install", "install-with-warning"],
+    "result": ["VenatorGreySweatpants_1.0.0"],
+    "why": "No tool writes such a name by accident, and following it writes a file wherever the zip says. Taking the pak alone and saying so is safe too"
   },
   "hazard": null,
   "evidence": {
     "kind": "format",
     "build": null,
-    "how": "it follows from how the files work."
+    "like": null,
+    "how": "It follows from how the files work. This pak was not looked at in game."
   },
   "made": {
     "from_sha256": "466dde60c6a6655f95c54c5d149f52fb83d84847a81e0ac3fee67ab07eae5a6f",
-    "changed": "Added a text file named ../../specimen-outside.txt.",
-    "command": "magician specimens --mod <release> --out DIR",
-    "version": "0.9.1"
+    "changed": "Added a text file named ../../notes.txt.",
+    "pak_sha256": "dd65e505ee1ac37ff23e53f3e25111a93aa6182fe72115424ea181ca20b31ced",
+    "version": "0.10.0"
   },
   "magician": {
-    "build": "6942",
+    "build": "6947",
     "new_codes": [],
     "stops_with": null,
-    "expected": null,
-    "agrees": true
+    "expected": null
   },
-  "zip": {
-    "name": "path-that-climbs-out.zip",
-    "bytes": 115646651,
-    "sha256": "a88d54935d08e3f2bd0c4cc1619cf4297269b5d05e09b06121eccd15cc00a0c7",
-    "members": ["pak16_dir.vpk", "../../specimen-outside.txt"]
-  }
+  "paths": ["../../notes.txt"],
+  "downloads": [
+    {
+      "file": "VenatorGreySweatpants_1.0.0/path-that-climbs-out/VenatorGreySweatpants_1.0.0.zip",
+      "bytes": 66731307,
+      "sha256": "62c6f7f65d2ddc379ffdec226a1e9e9b20ac8007bca1360a8e717ee3666f523e"
+    }
+  ],
+  "members": ["VenatorGreySweatpants_1.0.0/CHANGELOG.md", "VenatorGreySweatpants_1.0.0/README.md", "VenatorGreySweatpants_1.0.0/README.txt", "VenatorGreySweatpants_1.0.0/pak16_dir.vpk", "VenatorGreySweatpants_1.0.0/previews/01-cover.jpg", "VenatorGreySweatpants_1.0.0/previews/02-ingame-run.jpg", "VenatorGreySweatpants_1.0.0/previews/03-checking-the-ash.jpg", "VenatorGreySweatpants_1.0.0/previews/04-ingame-ghost-gun.jpg", "VenatorGreySweatpants_1.0.0/previews/05-ingame-off-duty.jpg", "VenatorGreySweatpants_1.0.0/previews/06-ingame-knockback.jpg", "VenatorGreySweatpants_1.0.0/previews/07-ingame-crouched.jpg", "VenatorGreySweatpants_1.0.0/previews/08-ingame-weapon-swap.jpg", "VenatorGreySweatpants_1.0.0/previews/09-sacred-heart.jpg", "VenatorGreySweatpants_1.0.0/previews/10-holy-card.jpg", "VenatorGreySweatpants_1.0.0/previews/11-chapel.jpg", "VenatorGreySweatpants_1.0.0/previews/12-ingame-hero-select.jpg", "VenatorGreySweatpants_1.0.0/previews/13-ingame-back.jpg", "../../notes.txt"]
 }

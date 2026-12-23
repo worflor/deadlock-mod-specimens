@@ -1,39 +1,62 @@
 {
-  "schema": "deadlock-mod-specimens.made/1",
+  "schema": "deadlock-mod-specimens.case/2",
   "id": "LashGreySweatpants_1.0.2/as-released",
-  "mod": "LashGreySweatpants_1.0.2",
+  "mods": ["LashGreySweatpants_1.0.2"],
   "group": "broken",
-  "title": "A release that a game update broke",
+  "title": "A release that a game update broke part of",
   "truth": {
     "effect": "looks-wrong",
     "fault": "outdated-material",
-    "game": "The game no longer reads a name that its materials use, and falls back to a value of its own. The rest still works.",
+    "also_wrong": [],
+    "game": "The game no longer reads a name that its materials use, and falls back to a value of its own. The rest of the mod works.",
     "manager": "install-with-warning",
-    "why": "It is still worth wearing. Say that an update broke a colour, and look for a newer version"
+    "also_fine": [],
+    "result": ["LashGreySweatpants_1.0.2"],
+    "why": "It is still worth wearing. Say that a game update broke part of its look, and look for a newer version"
   },
   "hazard": null,
   "evidence": {
-    "kind": "game-alike",
-    "build": null,
-    "how": "seen in game on mods made before the same update."
+    "kind": "game",
+    "build": "6947",
+    "like": null,
+    "how": "This pak was put in the game on build 6947. The skin shows. The thin lines on his trousers are black, where 1.0.6 draws them rust brown."
   },
   "made": {
     "from_sha256": "047d1ae64c3d54b17d2137032c7f02d9ba4c8362ba651d59b45f92429ef92b8f",
-    "changed": "Nothing. This is a real release, and it worked until the game changed.",
-    "command": "magician specimens --mod <release> --out DIR",
-    "version": "0.9.1"
+    "changed": "Nothing. This is a real release. 5 of its materials set g_bApplyTintToVertexColors (now g_bApplyTintToVertexColors1), g_fSolidOutlineVertexColorTint (now g_fSolidOutlineVertexColorTint1), g_flSelfIllumFresnelMaskExponent (now g_flSelfIllumFresnelMaskExponent1), g_vSolidOutlineTint (now g_vSolidOutlineTint1).",
+    "pak_sha256": "885a903462f4cbc7f7c01f8b83c54a9efe5f4ae87c56dba931e9e1254148dd7a",
+    "version": "0.10.0"
   },
   "magician": {
-    "build": "6942",
-    "new_codes": [],
+    "build": "6947",
+    "new_codes": [
+      {
+        "code": "M060",
+        "severity": "info"
+      },
+      {
+        "code": "M091",
+        "severity": "info"
+      },
+      {
+        "code": "M150",
+        "severity": "warn"
+      },
+      {
+        "code": "M172",
+        "severity": "warn"
+      }
+    ],
     "stops_with": null,
-    "expected": null,
-    "agrees": true
+    "expected": "M150"
   },
-  "zip": {
-    "name": "as-released.zip",
-    "bytes": 48163572,
-    "sha256": "9ac53f8f6aec7800727527cc5da45bac8764d69931c660331fb771a86026ef4e",
-    "members": ["pak10_dir.vpk"]
-  }
+  "paths": ["materials/lash_grey_sweatpants/ghost_frame.vmat_c", "materials/lash_grey_sweatpants/ghost_glass.vmat_c", "materials/lash_grey_sweatpants/lash_body_ext.vmat_c", "materials/lash_grey_sweatpants/warmups.vmat_c", "models/abilities/materials/lash_whip.vmat_c"],
+  "downloads": [
+    {
+      "file": "LashGreySweatpants_1.0.2/as-released/LashGreySweatpants_1.0.2.zip",
+      "bytes": 25879162,
+      "sha256": "047d1ae64c3d54b17d2137032c7f02d9ba4c8362ba651d59b45f92429ef92b8f"
+    }
+  ],
+  "members": ["LashGreySweatpants_1.0.2/CHANGELOG.md", "LashGreySweatpants_1.0.2/README.md", "LashGreySweatpants_1.0.2/README.txt", "LashGreySweatpants_1.0.2/SHA256SUMS.txt", "LashGreySweatpants_1.0.2/files/0000-lash-grey-sweatpants/pak10_dir.vpk", "LashGreySweatpants_1.0.2/mod-interchange.json", "LashGreySweatpants_1.0.2/mod.config.json", "LashGreySweatpants_1.0.2/previews/center-stage-routine.jpg", "LashGreySweatpants_1.0.2/previews/center-stage-studio.jpg", "LashGreySweatpants_1.0.2/previews/cold-shoulder.jpg", "LashGreySweatpants_1.0.2/previews/cover.jpg", "LashGreySweatpants_1.0.2/previews/crouch.jpg", "LashGreySweatpants_1.0.2/previews/glass-act.jpg", "LashGreySweatpants_1.0.2/previews/make-it-rain-routine.jpg", "LashGreySweatpants_1.0.2/previews/make-it-rain-studio.jpg", "LashGreySweatpants_1.0.2/previews/standing.jpg", "LashGreySweatpants_1.0.2/previews/the-chair-routine.jpg", "LashGreySweatpants_1.0.2/previews/the-chair-studio.jpg", "LashGreySweatpants_1.0.2/previews/the-hold-banner.jpg", "LashGreySweatpants_1.0.2/previews/the-hold.jpg", "LashGreySweatpants_1.0.2/previews/turned.jpg"]
 }

@@ -1,0 +1,62 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "XOXOWitch_1.0.1/folder-and-name",
+  "mods": ["XOXOWitch_1.0.1"],
+  "group": "broken",
+  "title": "A folder too deep, in a pak with a name of its own",
+  "truth": {
+    "effect": "no-change",
+    "fault": "path-depth",
+    "also_wrong": ["pak-name"],
+    "game": "The game leaves the pak alone for its name. With a number, no path in it would be one the game asks for.",
+    "manager": "clean-up-and-install",
+    "also_fine": [],
+    "result": ["XOXOWitch_1.0.1"],
+    "why": "Two things are wrong, and putting one right shows nothing yet. Drop the first folder and give the pak a free number"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "format",
+    "build": null,
+    "like": null,
+    "how": "It follows from how the files work. This pak was not looked at in game."
+  },
+  "made": {
+    "from_sha256": "57b358ffa2843daf995ae756b09029ea499c564f9cebf8fe0a4ca7d9473a3e9e",
+    "changed": "Put all 137 files of the pak inside a folder called citadel, and renamed pak14_dir.vpk to xoxowitch_dir.vpk.",
+    "pak_sha256": "1bbb4cde5f80cd7d9a361b2d03b87b2be6ea0cf9c19b1eed87269257d67df865",
+    "version": "0.10.0"
+  },
+  "magician": {
+    "build": "6947",
+    "new_codes": [
+      {
+        "code": "M030",
+        "severity": "warn"
+      },
+      {
+        "code": "M031",
+        "severity": "warn"
+      },
+      {
+        "code": "M050",
+        "severity": "warn"
+      },
+      {
+        "code": "M073",
+        "severity": "warn"
+      }
+    ],
+    "stops_with": null,
+    "expected": "M031"
+  },
+  "paths": ["citadel/", "xoxowitch_dir.vpk"],
+  "downloads": [
+    {
+      "file": "XOXOWitch_1.0.1/folder-and-name/XOXOWitch_1.0.1.zip",
+      "bytes": 26355193,
+      "sha256": "4669492da29af186c19db62eb3a32858682071e08e3897251672a02685f10a02"
+    }
+  ],
+  "members": ["XOXOWitch_1.0.1/CHANGELOG.md", "XOXOWitch_1.0.1/README.md", "XOXOWitch_1.0.1/README.txt", "XOXOWitch_1.0.1/xoxowitch_dir.vpk", "XOXOWitch_1.0.1/previews/01-cover.jpg", "XOXOWitch_1.0.1/previews/02-in-game-reload.jpg", "XOXOWitch_1.0.1/previews/03-in-game-fight.jpg", "XOXOWitch_1.0.1/previews/04-park-bench.jpg"]
+}

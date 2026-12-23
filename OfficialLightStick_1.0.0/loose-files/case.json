@@ -1,39 +1,45 @@
 {
-  "schema": "deadlock-mod-specimens.made/1",
+  "schema": "deadlock-mod-specimens.case/2",
   "id": "OfficialLightStick_1.0.0/loose-files",
-  "mod": "OfficialLightStick_1.0.0",
-  "group": "archives",
+  "mods": ["OfficialLightStick_1.0.0"],
+  "group": "downloads",
   "title": "The mod's files, never packed",
   "truth": {
-    "effect": "as-made",
+    "effect": "no-change",
     "fault": "loose-files",
-    "game": "Packed as a pak, it is a normal mod.",
+    "also_wrong": [],
+    "game": "The game reads paks from the addons folder. Packed as one, it is a normal mod.",
     "manager": "clean-up-and-install",
+    "also_fine": [],
+    "result": ["OfficialLightStick_1.0.0"],
     "why": "Folders such as models, materials and panorama with files that end in _c are a mod somebody forgot to pack. Pack them"
   },
   "hazard": null,
   "evidence": {
     "kind": "format",
     "build": null,
-    "how": "it follows from how the files work."
+    "like": null,
+    "how": "It follows from how the files work. This pak was not looked at in game."
   },
   "made": {
     "from_sha256": "2187b600d7dc13fa6a69efbbe1af8af11676414c0151a059d2a7186c547c0bd8",
-    "changed": "Put its 110 files in the zip as they are, with no pak.",
-    "command": "magician specimens --mod <release> --out DIR",
-    "version": "0.9.1"
+    "changed": "Put the pak's 110 files in the zip as they are, with no pak.",
+    "pak_sha256": null,
+    "version": "0.10.0"
   },
   "magician": {
-    "build": "6942",
+    "build": "6947",
     "new_codes": [],
     "stops_with": null,
-    "expected": null,
-    "agrees": true
+    "expected": null
   },
-  "zip": {
-    "name": "loose-files.zip",
-    "bytes": 17508946,
-    "sha256": "6099b56675ae3385b7313f6fc63cb7b451916209b6d65847fb9a61369c2cc28e",
-    "members": ["110 files"]
-  }
+  "paths": [],
+  "downloads": [
+    {
+      "file": "OfficialLightStick_1.0.0/loose-files/OfficialLightStick_1.0.0.zip",
+      "bytes": 11403689,
+      "sha256": "f806e723a8170ea643e72f042c5ceaa26c7325a885fb4b38d68041401a969570"
+    }
+  ],
+  "members": ["116 files"]
 }

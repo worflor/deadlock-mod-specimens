@@ -1,11 +1,11 @@
 # LashGhostGauntlet_1.0.2: The mod's files, never packed
 
-**What was done to it:** Put its 7 files in the zip as they are, with no pak.
+**What was done to it:** Put the pak's 7 files in the zip as they are, with no pak.
 
-**In game:** the mod shows as its maker meant. Packed as a pak, it is a normal mod.
+**In game:** The game looks as if the mod were not there. The game reads paks from the addons folder. Packed as one, it is a normal mod.
 
-**A mod manager should:** clean up and install. Folders such as models, materials and panorama with files that end in _c are a mod somebody forgot to pack. Pack them.
+**A mod manager should** clean it up and install it. Folders such as models, materials and panorama with files that end in _c are a mod somebody forgot to pack. Pack them.
 
-**How we know:** it follows from how the files work.
+**How we know:** It follows from how the files work. This pak was not looked at in game.
 
-**What Magician says:** This is not a matter for its linter.
+**What Magician's linter says:** It has nothing to add.

@@ -1,0 +1,42 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "conflicts/MaidLash_N7-Grand-Service_1.0.6+twice",
+  "mods": ["MaidLash_N7-Grand-Service_1.0.6"],
+  "group": "conflicts",
+  "title": "The same mod downloaded twice",
+  "truth": {
+    "effect": "as-made",
+    "fault": null,
+    "also_wrong": [],
+    "game": "The two hold the same files, so it does not matter which one wins.",
+    "manager": "install",
+    "also_fine": ["refuse", "clean-up-and-install"],
+    "result": ["MaidLash_N7-Grand-Service_1.0.6"],
+    "why": "Every file they share has the same bytes, so there is nothing to warn about. One copy is enough"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "format",
+    "build": null,
+    "like": null,
+    "how": "It follows from the paths and bytes in the two paks, and from the game taking a file from the lowest number that has it. This pair was not looked at in game."
+  },
+  "made": {
+    "changed": "Nothing to the first. In the second, pak10_dir.vpk is called pak58_dir.vpk.",
+    "version": "0.10.0"
+  },
+  "paths": [],
+  "wins": null,
+  "downloads": [
+    {
+      "file": "MaidLash_N7-Grand-Service_1.0.6/as-released/MaidLash_N7-Grand-Service_1.0.6.zip",
+      "bytes": 49533491,
+      "sha256": "da27032986a79ed54e6b0f10a3bed833a647116b816bd2405413e6cc42e1257f"
+    },
+    {
+      "file": "MaidLash_N7-Grand-Service_1.0.6/another-number/MaidLash_N7-Grand-Service_1.0.6.zip",
+      "bytes": 49818951,
+      "sha256": "8d1bf2c497a30f24ba7f48086daa8b43c7758c9ef3cb848527dae807ad20b0cb"
+    }
+  ]
+}

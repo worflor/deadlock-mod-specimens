@@ -1,0 +1,42 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "conflicts/LashGhostGauntlet_1.0.2+LashGreySweatpants_1.0.6",
+  "mods": ["LashGhostGauntlet_1.0.2", "LashGreySweatpants_1.0.6"],
+  "group": "conflicts",
+  "title": "A mod that another one hides",
+  "truth": {
+    "effect": "partly",
+    "fault": "unused-file",
+    "also_wrong": [],
+    "game": "LashGhostGauntlet_1.0.2 changes one file that the game's own model uses. LashGreySweatpants_1.0.6 replaces that model with one that doesn't, so what LashGhostGauntlet_1.0.2 does there is not seen.",
+    "manager": "install-with-warning",
+    "also_fine": ["refuse"],
+    "result": null,
+    "why": "No path is in both paks, so comparing paths finds nothing. Compare what the files in each ask for"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "format",
+    "build": null,
+    "like": null,
+    "how": "It follows from what the files in each pak ask for. This pair was not looked at in game."
+  },
+  "made": {
+    "changed": "Nothing. These are two real releases.",
+    "version": "0.10.0"
+  },
+  "paths": ["models/heroes_wip/lash/materials/lash_glove.vmat_c"],
+  "wins": null,
+  "downloads": [
+    {
+      "file": "LashGhostGauntlet_1.0.2/as-released/LashGhostGauntlet_1.0.2.zip",
+      "bytes": 3693944,
+      "sha256": "106aaa7ca18601fd682e5dc3c23643cd417875d61dc294dd325d8297d35e4bf5"
+    },
+    {
+      "file": "LashGreySweatpants_1.0.6/as-released/LashGreySweatpants_1.0.6.zip",
+      "bytes": 31907182,
+      "sha256": "ec1b9e65b3a1ab3d702cbd221f3ee6db36f347afbc5b19e4658df5b3fce60c72"
+    }
+  ]
+}

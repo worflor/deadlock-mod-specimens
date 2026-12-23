@@ -1,30 +1,34 @@
 {
-  "schema": "deadlock-mod-specimens.made/1",
+  "schema": "deadlock-mod-specimens.case/2",
   "id": "LashGreySweatpants_1.0.6/wrong-checksum",
-  "mod": "LashGreySweatpants_1.0.6",
-  "group": "looks-broken",
+  "mods": ["LashGreySweatpants_1.0.6"],
+  "group": "harmless",
   "title": "A checksum that does not match",
   "truth": {
     "effect": "as-made",
     "fault": "checksum",
+    "also_wrong": [],
     "game": "The game does not check it.",
     "manager": "install-with-warning",
+    "also_fine": ["install"],
+    "result": ["LashGreySweatpants_1.0.6"],
     "why": "It works as it is. A checksum that is off can also mean a damaged download, so compare it with the source when you can"
   },
   "hazard": null,
   "evidence": {
     "kind": "game-alike",
-    "build": null,
-    "how": "seen in game with another mod that had the same done to it."
+    "build": "6942",
+    "like": "LoopsViscous_1.0.3/wrong-checksum",
+    "how": "Another mod with the same done to it, LoopsViscous_1.0.3/wrong-checksum, was looked at on build 6942. The skin shows and plays exactly as the released one does. This pak was not looked at."
   },
   "made": {
     "from_sha256": "ec1b9e65b3a1ab3d702cbd221f3ee6db36f347afbc5b19e4658df5b3fce60c72",
-    "changed": "Changed the checksum the pak's list states for models/heroes_wip/lash/lash.vmdl_c. The file is untouched.",
-    "command": "magician specimens --mod <release> --out DIR",
-    "version": "0.9.1"
+    "changed": "Changed the checksum that the pak's list gives for models/heroes_wip/lash/lash.vmdl_c. The file is untouched.",
+    "pak_sha256": "a4f588bb91f7f1002640803191b195bfd7a5f08f29499760d271ce70d0d72ba3",
+    "version": "0.10.0"
   },
   "magician": {
-    "build": "6942",
+    "build": "6947",
     "new_codes": [
       {
         "code": "M020",
@@ -32,13 +36,15 @@
       }
     ],
     "stops_with": null,
-    "expected": "M020",
-    "agrees": true
+    "expected": "M020"
   },
-  "zip": {
-    "name": "wrong-checksum.zip",
-    "bytes": 57093757,
-    "sha256": "8228e1825209f2f86f1a0be6aa9a200814e2e69ca61ee498e21daae0b474899d",
-    "members": ["pak10_dir.vpk"]
-  }
+  "paths": ["models/heroes_wip/lash/lash.vmdl_c"],
+  "downloads": [
+    {
+      "file": "LashGreySweatpants_1.0.6/wrong-checksum/LashGreySweatpants_1.0.6.zip",
+      "bytes": 31915453,
+      "sha256": "7bdf7c8674198e8fa28ea34aefdfe11fa783f039e073a4f840bf590841c6d226"
+    }
+  ],
+  "members": ["LashGreySweatpants_1.0.6/CHANGELOG.md", "LashGreySweatpants_1.0.6/README.md", "LashGreySweatpants_1.0.6/README.txt", "LashGreySweatpants_1.0.6/pak10_dir.vpk", "LashGreySweatpants_1.0.6/previews/01-cover.jpg", "LashGreySweatpants_1.0.6/previews/02-standing.jpg", "LashGreySweatpants_1.0.6/previews/03-crouch.jpg", "LashGreySweatpants_1.0.6/previews/04-turned.jpg", "LashGreySweatpants_1.0.6/previews/05-glass-act.jpg", "LashGreySweatpants_1.0.6/previews/06-cold-shoulder.jpg", "LashGreySweatpants_1.0.6/previews/07-center-stage-studio.jpg", "LashGreySweatpants_1.0.6/previews/08-make-it-rain-studio.jpg", "LashGreySweatpants_1.0.6/previews/09-the-chair-studio.jpg", "LashGreySweatpants_1.0.6/previews/10-the-hold.jpg", "LashGreySweatpants_1.0.6/previews/11-the-hold-banner.jpg", "LashGreySweatpants_1.0.6/previews/12-center-stage-routine.jpg", "LashGreySweatpants_1.0.6/previews/13-make-it-rain-routine.jpg", "LashGreySweatpants_1.0.6/previews/14-the-chair-routine.jpg"]
 }

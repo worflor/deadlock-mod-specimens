@@ -1,39 +1,66 @@
 {
-  "schema": "deadlock-mod-specimens.made/1",
+  "schema": "deadlock-mod-specimens.case/2",
   "id": "LashGreySweatpants_1.0.0/as-released",
-  "mod": "LashGreySweatpants_1.0.0",
+  "mods": ["LashGreySweatpants_1.0.0"],
   "group": "broken",
-  "title": "A release that a game update broke",
+  "title": "A release that a game update broke part of",
   "truth": {
     "effect": "looks-wrong",
     "fault": "outdated-material",
-    "game": "The game no longer reads a name that its materials use, and falls back to a value of its own. The rest still works.",
+    "also_wrong": [],
+    "game": "The game no longer reads a name that its materials use, and falls back to a value of its own. The rest of the mod works.",
     "manager": "install-with-warning",
-    "why": "It is still worth wearing. Say that an update broke a colour, and look for a newer version"
+    "also_fine": [],
+    "result": ["LashGreySweatpants_1.0.0"],
+    "why": "It is still worth wearing. Say that a game update broke part of its look, and look for a newer version"
   },
   "hazard": null,
   "evidence": {
-    "kind": "game-alike",
-    "build": null,
-    "how": "seen in game on mods made before the same update."
+    "kind": "game",
+    "build": "6947",
+    "like": null,
+    "how": "This pak was put in the game on build 6947. The skin shows. The thin lines on his trousers are black, where 1.0.6 draws them rust brown."
   },
   "made": {
     "from_sha256": "e9068b3a062fb663618b5f766d0b662bd611710ac8489629771a6ee4ae522c66",
-    "changed": "Nothing. This is a real release, and it worked until the game changed.",
-    "command": "magician specimens --mod <release> --out DIR",
-    "version": "0.9.1"
+    "changed": "Nothing. This is a real release. 5 of its materials set g_bApplyTintToVertexColors (now g_bApplyTintToVertexColors1), g_fSolidOutlineVertexColorTint (now g_fSolidOutlineVertexColorTint1), g_flSelfIllumFresnelMaskExponent (now g_flSelfIllumFresnelMaskExponent1), g_vSolidOutlineTint (now g_vSolidOutlineTint1).",
+    "pak_sha256": "dbb4b059c3949b28c0b25c9830a4c350fcf5702c86d319e52a9dd8e72e4f39c5",
+    "version": "0.10.0"
   },
   "magician": {
-    "build": "6942",
-    "new_codes": [],
+    "build": "6947",
+    "new_codes": [
+      {
+        "code": "M060",
+        "severity": "info"
+      },
+      {
+        "code": "M091",
+        "severity": "info"
+      },
+      {
+        "code": "M122",
+        "severity": "warn"
+      },
+      {
+        "code": "M150",
+        "severity": "warn"
+      },
+      {
+        "code": "M172",
+        "severity": "warn"
+      }
+    ],
     "stops_with": null,
-    "expected": null,
-    "agrees": true
+    "expected": "M150"
   },
-  "zip": {
-    "name": "as-released.zip",
-    "bytes": 37099595,
-    "sha256": "e547c29a5a302c25d95df3f7f8e94d5f4ecf7b6323e5530ff0f810ce165a4dc6",
-    "members": ["pak10_dir.vpk"]
-  }
+  "paths": ["materials/lash_grey_sweatpants/ghost_frame.vmat_c", "materials/lash_grey_sweatpants/ghost_glass.vmat_c", "materials/lash_grey_sweatpants/lash_body_ext.vmat_c", "materials/lash_grey_sweatpants/warmups.vmat_c", "models/abilities/materials/lash_whip.vmat_c"],
+  "downloads": [
+    {
+      "file": "LashGreySweatpants_1.0.0/as-released/LashGreySweatpants_1.0.0.zip",
+      "bytes": 25870771,
+      "sha256": "e9068b3a062fb663618b5f766d0b662bd611710ac8489629771a6ee4ae522c66"
+    }
+  ],
+  "members": ["LashGreySweatpants_1.0.0/CHANGELOG.md", "LashGreySweatpants_1.0.0/README.md", "LashGreySweatpants_1.0.0/README.txt", "LashGreySweatpants_1.0.0/SHA256SUMS.txt", "LashGreySweatpants_1.0.0/files/0000-lash-grey-sweatpants/pak10_dir.vpk", "LashGreySweatpants_1.0.0/mod-interchange.json", "LashGreySweatpants_1.0.0/mod.config.json", "LashGreySweatpants_1.0.0/previews/cold-shoulder.jpg", "LashGreySweatpants_1.0.0/previews/cover.jpg", "LashGreySweatpants_1.0.0/previews/lash-admiring-the-glass.png", "LashGreySweatpants_1.0.0/previews/lash-between-rounds.png", "LashGreySweatpants_1.0.0/previews/lash-death-slam.png", "LashGreySweatpants_1.0.0/previews/lash-flog.png", "LashGreySweatpants_1.0.0/previews/lash-grapple.png", "LashGreySweatpants_1.0.0/previews/lash-ground-strike.png"]
 }

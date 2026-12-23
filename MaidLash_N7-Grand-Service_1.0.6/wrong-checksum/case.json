@@ -1,30 +1,34 @@
 {
-  "schema": "deadlock-mod-specimens.made/1",
+  "schema": "deadlock-mod-specimens.case/2",
   "id": "MaidLash_N7-Grand-Service_1.0.6/wrong-checksum",
-  "mod": "MaidLash_N7-Grand-Service_1.0.6",
-  "group": "looks-broken",
+  "mods": ["MaidLash_N7-Grand-Service_1.0.6"],
+  "group": "harmless",
   "title": "A checksum that does not match",
   "truth": {
     "effect": "as-made",
     "fault": "checksum",
+    "also_wrong": [],
     "game": "The game does not check it.",
     "manager": "install-with-warning",
+    "also_fine": ["install"],
+    "result": ["MaidLash_N7-Grand-Service_1.0.6"],
     "why": "It works as it is. A checksum that is off can also mean a damaged download, so compare it with the source when you can"
   },
   "hazard": null,
   "evidence": {
     "kind": "game-alike",
-    "build": null,
-    "how": "seen in game with another mod that had the same done to it."
+    "build": "6942",
+    "like": "LoopsViscous_1.0.3/wrong-checksum",
+    "how": "Another mod with the same done to it, LoopsViscous_1.0.3/wrong-checksum, was looked at on build 6942. The skin shows and plays exactly as the released one does. This pak was not looked at."
   },
   "made": {
     "from_sha256": "da27032986a79ed54e6b0f10a3bed833a647116b816bd2405413e6cc42e1257f",
-    "changed": "Changed the checksum the pak's list states for models/heroes_wip/lash/lash.vmdl_c. The file is untouched.",
-    "command": "magician specimens --mod <release> --out DIR",
-    "version": "0.9.1"
+    "changed": "Changed the checksum that the pak's list gives for models/heroes_wip/lash/lash.vmdl_c. The file is untouched.",
+    "pak_sha256": "0468aacb76b6b28c320c9f58f16b66a344b0836e351683f5ea86b4f82ee7ae35",
+    "version": "0.10.0"
   },
   "magician": {
-    "build": "6942",
+    "build": "6947",
     "new_codes": [
       {
         "code": "M020",
@@ -32,13 +36,15 @@
       }
     ],
     "stops_with": null,
-    "expected": "M020",
-    "agrees": true
+    "expected": "M020"
   },
-  "zip": {
-    "name": "wrong-checksum.zip",
-    "bytes": 117851512,
-    "sha256": "298055c7a1fa9b5e847406ce0d09eafaa627a48629d49adf05eb1808e330cd1d",
-    "members": ["pak10_dir.vpk"]
-  }
+  "paths": ["models/heroes_wip/lash/lash.vmdl_c"],
+  "downloads": [
+    {
+      "file": "MaidLash_N7-Grand-Service_1.0.6/wrong-checksum/MaidLash_N7-Grand-Service_1.0.6.zip",
+      "bytes": 49818951,
+      "sha256": "c4a0496cd5a120fc831881032fd1a1ca77d1ad1957eaae69b6fde122eae4d9af"
+    }
+  ],
+  "members": ["MaidLash_N7-Grand-Service_1.0.6/CHANGELOG.md", "MaidLash_N7-Grand-Service_1.0.6/README.md", "MaidLash_N7-Grand-Service_1.0.6/README.txt", "MaidLash_N7-Grand-Service_1.0.6/hero-page-scene.vpk", "MaidLash_N7-Grand-Service_1.0.6/pak10_dir.vpk", "MaidLash_N7-Grand-Service_1.0.6/previews/01-cover.jpg", "MaidLash_N7-Grand-Service_1.0.6/previews/02-hero-closeup.jpg", "MaidLash_N7-Grand-Service_1.0.6/previews/03-lash-front.png", "MaidLash_N7-Grand-Service_1.0.6/previews/04-lash-back.png", "MaidLash_N7-Grand-Service_1.0.6/previews/05-lash-side.png", "MaidLash_N7-Grand-Service_1.0.6/previews/06-lash-apron.png"]
 }

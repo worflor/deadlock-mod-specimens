@@ -1,11 +1,11 @@
 # LoopsViscous_1.0.3: A zip entry with a full path
 
-**What was done to it:** Added a text file named C:/specimen/outside.txt.
+**What was done to it:** Added a text file named C:/Temp/notes.txt.
 
-**In game:** the mod shows as its maker meant. The game only ever sees the pak, which is a normal one.
+**In game:** The mod shows as its maker meant. The pak is a normal one.
 
-**A mod manager should:** refuse. Joining a folder and an absolute path gives the absolute path in most languages, so checking for ../ alone misses it.
+**A mod manager should** refuse it. It can also clean it up and install it, or install it with a warning. Joining a folder and a full path gives the full path in most languages, so checking for ../ alone misses it.
 
-**How we know:** it follows from how the files work.
+**How we know:** It follows from how the files work. This pak was not looked at in game.
 
-**What Magician says:** This is not a matter for its linter.
+**What Magician's linter says:** It has nothing to add.

@@ -1,39 +1,50 @@
 {
-  "schema": "deadlock-mod-specimens.made/1",
+  "schema": "deadlock-mod-specimens.case/2",
   "id": "LashGhostGauntlet_1.0.1/as-released",
-  "mod": "LashGhostGauntlet_1.0.1",
+  "mods": ["LashGhostGauntlet_1.0.1"],
   "group": "works",
   "title": "The mod as it was released",
   "truth": {
     "effect": "as-made",
     "fault": null,
+    "also_wrong": [],
     "game": "It loads and shows as its maker meant.",
     "manager": "install",
-    "why": "It is the working mod that every other case here is made from"
+    "also_fine": [],
+    "result": ["LashGhostGauntlet_1.0.1"],
+    "why": "It is the working mod that the other cases here are made from"
   },
   "hazard": null,
   "evidence": {
-    "kind": "game",
-    "build": null,
-    "how": "this release was worn in game before it went out."
+    "kind": "released",
+    "build": "6909",
+    "like": null,
+    "how": "Its own notes say that it was made for build 6909. Nothing in it is missing or out of date on this one. This pak was not looked at again."
   },
   "made": {
     "from_sha256": "f20b77ecd8b7953a004bd398ca76e8712e84d410c48c59ca092ec750f371d6e8",
     "changed": "Nothing.",
-    "command": "magician specimens --mod <release> --out DIR",
-    "version": "0.9.1"
+    "pak_sha256": "b206c81f0be6a1aaae6bd4d4aa60f8e5393800798728d0cdc0cb89e9802cab24",
+    "version": "0.10.0"
   },
   "magician": {
-    "build": "6942",
-    "new_codes": [],
+    "build": "6947",
+    "new_codes": [
+      {
+        "code": "M091",
+        "severity": "info"
+      }
+    ],
     "stops_with": null,
-    "expected": null,
-    "agrees": true
+    "expected": null
   },
-  "zip": {
-    "name": "as-released.zip",
-    "bytes": 8406911,
-    "sha256": "d1123808cde9be90519cd19c507f3b8632f16c46e3b97b88fc48fe8fd7285a6f",
-    "members": ["pak09_dir.vpk"]
-  }
+  "paths": [],
+  "downloads": [
+    {
+      "file": "LashGhostGauntlet_1.0.1/as-released/LashGhostGauntlet_1.0.1.zip",
+      "bytes": 3479340,
+      "sha256": "f20b77ecd8b7953a004bd398ca76e8712e84d410c48c59ca092ec750f371d6e8"
+    }
+  ],
+  "members": ["LashGhostGauntlet_1.0.1/CHANGELOG.md", "LashGhostGauntlet_1.0.1/README.md", "LashGhostGauntlet_1.0.1/README.txt", "LashGhostGauntlet_1.0.1/pak09_dir.vpk", "LashGhostGauntlet_1.0.1/previews/01-cover.png", "LashGhostGauntlet_1.0.1/previews/02-in-game-close.png", "LashGhostGauntlet_1.0.1/previews/03-in-game-turn.png"]
 }

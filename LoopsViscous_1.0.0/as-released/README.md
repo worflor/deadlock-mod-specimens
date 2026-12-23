@@ -1,11 +1,11 @@
-# LoopsViscous_1.0.0: A release that a game update broke
+# LoopsViscous_1.0.0: A release that a game update broke part of
 
-**What was done to it:** Nothing. This is a real release, and it worked until the game changed.
+**What was done to it:** Nothing. This is a real release. 5 of its materials set TextureJitterMask (now TextureJitterMask1), g_flCloakBlurAmount (now g_flCloakBlurAmount1), g_flCloakBlurFactorMaxRoughness (now g_flCloakBlurFactorMaxRoughness1), g_flCloakBlurFactorMinRoughness (now g_flCloakBlurFactorMinRoughness1), g_flCloakBlurNoiseAmount (now g_flCloakBlurNoiseAmount1), g_flCloakRefractAmount (now g_flCloakRefractAmount1), g_flSelfIllumFresnelMaskExponent (now g_flSelfIllumFresnelMaskExponent1).
 
-**In game:** something is drawn or heard, and it is wrong. The game no longer reads a name that its materials use, and falls back to a value of its own. The rest still works.
+**In game:** Something is drawn, and it is wrong. The game no longer reads a name that its materials use, and falls back to a value of its own. The rest of the mod works.
 
-**A mod manager should:** install with a warning. It is still worth wearing. Say that an update broke a colour, and look for a newer version.
+**A mod manager should** install it with a warning. It is still worth wearing. Say that a game update broke part of its look, and look for a newer version.
 
-**How we know:** seen in game on mods made before the same update.
+**How we know:** This pak was put in the game on build 6947. The skin shows, but the suit no longer blurs what is in it: the cereal is sharp through the milk, where 1.0.3 is cloudy.
 
-**What Magician says:** This is not a matter for its linter.
+**What Magician's linter says:** It reports M150.

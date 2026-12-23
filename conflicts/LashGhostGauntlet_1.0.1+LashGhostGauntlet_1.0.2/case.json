@@ -1,0 +1,42 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "conflicts/LashGhostGauntlet_1.0.1+LashGhostGauntlet_1.0.2",
+  "mods": ["LashGhostGauntlet_1.0.1", "LashGhostGauntlet_1.0.2"],
+  "group": "conflicts",
+  "title": "Two versions of one mod",
+  "truth": {
+    "effect": "partly",
+    "fault": "two-versions",
+    "also_wrong": ["same-pak-number"],
+    "game": "The two differ in 3 files they share, and the pak with the lower number wins each one. Whatever only one of them has shows too, so the player can get the older version or a mix. Both paks come with the same number, so one has to get another first.",
+    "manager": "clean-up-and-install",
+    "also_fine": [],
+    "result": ["LashGhostGauntlet_1.0.2"],
+    "why": "Install the newer one and take the older one out"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "format",
+    "build": null,
+    "like": null,
+    "how": "It follows from the paths and bytes in the two paks, and from the game taking a file from the lowest number that has it. This pair was not looked at in game."
+  },
+  "made": {
+    "changed": "Nothing. These are two real releases.",
+    "version": "0.10.0"
+  },
+  "paths": ["materials/lash_ghost_gauntlet/ghost_glove_color_png_50c75f96.vtex_c", "materials/lash_ghost_gauntlet/ghost_glove_glow_png_c376c2a3.vtex_c", "models/heroes_wip/lash/materials/lash_glove.vmat_c"],
+  "wins": null,
+  "downloads": [
+    {
+      "file": "LashGhostGauntlet_1.0.1/as-released/LashGhostGauntlet_1.0.1.zip",
+      "bytes": 3479340,
+      "sha256": "f20b77ecd8b7953a004bd398ca76e8712e84d410c48c59ca092ec750f371d6e8"
+    },
+    {
+      "file": "LashGhostGauntlet_1.0.2/as-released/LashGhostGauntlet_1.0.2.zip",
+      "bytes": 3693944,
+      "sha256": "106aaa7ca18601fd682e5dc3c23643cd417875d61dc294dd325d8297d35e4bf5"
+    }
+  ]
+}

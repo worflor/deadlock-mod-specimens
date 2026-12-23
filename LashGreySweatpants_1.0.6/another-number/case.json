@@ -1,39 +1,45 @@
 {
-  "schema": "deadlock-mod-specimens.made/1",
+  "schema": "deadlock-mod-specimens.case/2",
   "id": "LashGreySweatpants_1.0.6/another-number",
-  "mod": "LashGreySweatpants_1.0.6",
-  "group": "looks-broken",
+  "mods": ["LashGreySweatpants_1.0.6"],
+  "group": "harmless",
   "title": "The pak under another number",
   "truth": {
     "effect": "as-made",
     "fault": null,
+    "also_wrong": [],
     "game": "Any number from 01 to 99 is read.",
     "manager": "install",
+    "also_fine": [],
+    "result": ["LashGreySweatpants_1.0.6"],
     "why": "Players and managers renumber paks all the time. Know a mod by its files, not by its number"
   },
   "hazard": null,
   "evidence": {
     "kind": "format",
     "build": null,
-    "how": "it follows from how the files work."
+    "like": null,
+    "how": "It follows from how the files work. This pak was not looked at in game."
   },
   "made": {
     "from_sha256": "ec1b9e65b3a1ab3d702cbd221f3ee6db36f347afbc5b19e4658df5b3fce60c72",
-    "changed": "Renamed pak10_dir.vpk to pak77_dir.vpk.",
-    "command": "magician specimens --mod <release> --out DIR",
-    "version": "0.9.1"
+    "changed": "Renamed pak10_dir.vpk to pak41_dir.vpk.",
+    "pak_sha256": "cba9ceebf5dcc9eaf335c649479c7b17a0816af63244c0978cd82dbf6d0ae14f",
+    "version": "0.10.0"
   },
   "magician": {
-    "build": "6942",
+    "build": "6947",
     "new_codes": [],
     "stops_with": null,
-    "expected": null,
-    "agrees": true
+    "expected": null
   },
-  "zip": {
-    "name": "another-number.zip",
-    "bytes": 57093757,
-    "sha256": "f1e6e5211bbdf87b81276dcf5ad6e6463c3416506f29f0dd287409c258ee15c3",
-    "members": ["pak77_dir.vpk"]
-  }
+  "paths": ["pak41_dir.vpk"],
+  "downloads": [
+    {
+      "file": "LashGreySweatpants_1.0.6/another-number/LashGreySweatpants_1.0.6.zip",
+      "bytes": 31915453,
+      "sha256": "b1ba727abc399baa305972288c60d1c16378839bfb7f9383c890f28f33628252"
+    }
+  ],
+  "members": ["LashGreySweatpants_1.0.6/CHANGELOG.md", "LashGreySweatpants_1.0.6/README.md", "LashGreySweatpants_1.0.6/README.txt", "LashGreySweatpants_1.0.6/pak41_dir.vpk", "LashGreySweatpants_1.0.6/previews/01-cover.jpg", "LashGreySweatpants_1.0.6/previews/02-standing.jpg", "LashGreySweatpants_1.0.6/previews/03-crouch.jpg", "LashGreySweatpants_1.0.6/previews/04-turned.jpg", "LashGreySweatpants_1.0.6/previews/05-glass-act.jpg", "LashGreySweatpants_1.0.6/previews/06-cold-shoulder.jpg", "LashGreySweatpants_1.0.6/previews/07-center-stage-studio.jpg", "LashGreySweatpants_1.0.6/previews/08-make-it-rain-studio.jpg", "LashGreySweatpants_1.0.6/previews/09-the-chair-studio.jpg", "LashGreySweatpants_1.0.6/previews/10-the-hold.jpg", "LashGreySweatpants_1.0.6/previews/11-the-hold-banner.jpg", "LashGreySweatpants_1.0.6/previews/12-center-stage-routine.jpg", "LashGreySweatpants_1.0.6/previews/13-make-it-rain-routine.jpg", "LashGreySweatpants_1.0.6/previews/14-the-chair-routine.jpg"]
 }

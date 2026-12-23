@@ -1,30 +1,34 @@
 {
-  "schema": "deadlock-mod-specimens.made/1",
+  "schema": "deadlock-mod-specimens.case/2",
   "id": "OfficialLightStick_1.0.0/material-left-out",
-  "mod": "OfficialLightStick_1.0.0",
+  "mods": ["OfficialLightStick_1.0.0"],
   "group": "broken",
   "title": "A model whose material was left out",
   "truth": {
     "effect": "looks-wrong",
     "fault": "file-left-out",
+    "also_wrong": [],
     "game": "The model loads and one of its materials does not. Everything it covered is bright red.",
-    "manager": "refuse",
-    "why": "A piece is missing, and only the maker has it"
+    "manager": "install-with-warning",
+    "also_fine": ["refuse"],
+    "result": ["OfficialLightStick_1.0.0/material-left-out"],
+    "why": "The rest of the mod works, and only its maker has the missing piece. A strict tool can refuse it"
   },
   "hazard": null,
   "evidence": {
-    "kind": "format",
-    "build": null,
-    "how": "it follows from how the files work."
+    "kind": "game-alike",
+    "build": "6942",
+    "like": "XOXOWitch_1.0.1/material-left-out",
+    "how": "Another mod with the same done to it, XOXOWitch_1.0.1/material-left-out, was looked at on build 6942. The skin shows, and the flip phone beside her is solid bright red. The game's log says the file was not found. This pak was not looked at."
   },
   "made": {
     "from_sha256": "2187b600d7dc13fa6a69efbbe1af8af11676414c0151a059d2a7186c547c0bd8",
     "changed": "Took out materials/fazclair/baton/fz_baton_led.vmat_c, which models/heroes_staging/magician_v2/magician.vmdl_c asks for.",
-    "command": "magician specimens --mod <release> --out DIR",
-    "version": "0.9.1"
+    "pak_sha256": "4cd58e4f1f78e6a09b539c70a96e87bdd5545cdd04c9651f415337ab66f03615",
+    "version": "0.10.0"
   },
   "magician": {
-    "build": "6942",
+    "build": "6947",
     "new_codes": [
       {
         "code": "M030",
@@ -36,13 +40,15 @@
       }
     ],
     "stops_with": null,
-    "expected": "M030",
-    "agrees": true
+    "expected": "M030"
   },
-  "zip": {
-    "name": "material-left-out.zip",
-    "bytes": 20785743,
-    "sha256": "70e59246a1a58559f9816af715dc9ccebe0f24cd1c0a8cb9005e466c8689587c",
-    "members": ["pak17_dir.vpk"]
-  }
+  "paths": ["materials/fazclair/baton/fz_baton_led.vmat_c"],
+  "downloads": [
+    {
+      "file": "OfficialLightStick_1.0.0/material-left-out/OfficialLightStick_1.0.0.zip",
+      "bytes": 11275882,
+      "sha256": "8d18b9c9711c4f7c12569b20a8bb7da1734897818615d8eb66bd9eee889d0a1c"
+    }
+  ],
+  "members": ["OfficialLightStick_1.0.0/CHANGELOG.md", "OfficialLightStick_1.0.0/README.md", "OfficialLightStick_1.0.0/README.txt", "OfficialLightStick_1.0.0/pak17_dir.vpk", "OfficialLightStick_1.0.0/previews/cover.png", "OfficialLightStick_1.0.0/previews/in-game-change.png", "OfficialLightStick_1.0.0/previews/in-game-firing.png"]
 }

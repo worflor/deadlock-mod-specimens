@@ -1,39 +1,70 @@
 {
-  "schema": "deadlock-mod-specimens.made/1",
+  "schema": "deadlock-mod-specimens.case/2",
   "id": "LoopsViscous_1.0.3/as-released",
-  "mod": "LoopsViscous_1.0.3",
+  "mods": ["LoopsViscous_1.0.3"],
   "group": "works",
   "title": "The mod as it was released",
   "truth": {
     "effect": "as-made",
     "fault": null,
+    "also_wrong": [],
     "game": "It loads and shows as its maker meant.",
     "manager": "install",
-    "why": "It is the working mod that every other case here is made from"
+    "also_fine": [],
+    "result": ["LoopsViscous_1.0.3"],
+    "why": "It is the working mod that the other cases here are made from"
   },
   "hazard": null,
   "evidence": {
     "kind": "game",
     "build": "6942",
-    "how": "these files were put in the game on build 6942. The cat in the milk suit, from four sides, firing and as the Goo Ball. As it was made."
+    "like": null,
+    "how": "This pak was put in the game on build 6942. The cat in the milk suit, from four sides, firing and as the Goo Ball. As it was made."
   },
   "made": {
     "from_sha256": "feea88a21de7c09e1dd6ee7c7be2ffee60d0e0de1537317e2622a4404d6f6372",
     "changed": "Nothing.",
-    "command": "magician specimens --mod <release> --out DIR",
-    "version": "0.9.1"
+    "pak_sha256": "06efeb1c0f3b52aec88511a58e33bc4c5de1298b599358e270b8c39046ac695c",
+    "version": "0.10.0"
   },
   "magician": {
-    "build": "6942",
-    "new_codes": [],
+    "build": "6947",
+    "new_codes": [
+      {
+        "code": "M031",
+        "severity": "warn"
+      },
+      {
+        "code": "M060",
+        "severity": "info"
+      },
+      {
+        "code": "M091",
+        "severity": "info"
+      },
+      {
+        "code": "M122",
+        "severity": "warn"
+      },
+      {
+        "code": "M123",
+        "severity": "warn"
+      },
+      {
+        "code": "M172",
+        "severity": "warn"
+      }
+    ],
     "stops_with": null,
-    "expected": null,
-    "agrees": true
+    "expected": null
   },
-  "zip": {
-    "name": "as-released.zip",
-    "bytes": 66851660,
-    "sha256": "3f74a13054d8988018a720797a061b349633e8eec602056ee11dd3e6b54b294d",
-    "members": ["pak20_dir.vpk"]
-  }
+  "paths": [],
+  "downloads": [
+    {
+      "file": "LoopsViscous_1.0.3/as-released/LoopsViscous_1.0.3.zip",
+      "bytes": 55334907,
+      "sha256": "feea88a21de7c09e1dd6ee7c7be2ffee60d0e0de1537317e2622a4404d6f6372"
+    }
+  ],
+  "members": ["LoopsViscous_1.0.3/CHANGELOG.md", "LoopsViscous_1.0.3/README.md", "LoopsViscous_1.0.3/README.txt", "LoopsViscous_1.0.3/hero-page-scene.vpk", "LoopsViscous_1.0.3/pak20_dir.vpk", "LoopsViscous_1.0.3/previews/01-cover.jpg", "LoopsViscous_1.0.3/previews/02-the-cat.png", "LoopsViscous_1.0.3/previews/03-viscous-hero.png", "LoopsViscous_1.0.3/previews/04-puddle-punch.png", "LoopsViscous_1.0.3/previews/05-splatter.png", "LoopsViscous_1.0.3/previews/06-cube.png", "LoopsViscous_1.0.3/previews/07-goo-ball.png", "LoopsViscous_1.0.3/previews/08-hud-portrait.png"]
 }

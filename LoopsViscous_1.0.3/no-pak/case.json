@@ -1,0 +1,45 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "LoopsViscous_1.0.3/no-pak",
+  "mods": ["LoopsViscous_1.0.3"],
+  "group": "downloads",
+  "title": "A download with everything but the mod",
+  "truth": {
+    "effect": "no-change",
+    "fault": "no-pak",
+    "also_wrong": [],
+    "game": "There is nothing for it to read.",
+    "manager": "refuse",
+    "also_fine": [],
+    "result": null,
+    "why": "Say that the download holds no mod, and don't list it as installed"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "format",
+    "build": null,
+    "like": null,
+    "how": "It follows from how the files work. This pak was not looked at in game."
+  },
+  "made": {
+    "from_sha256": "feea88a21de7c09e1dd6ee7c7be2ffee60d0e0de1537317e2622a4404d6f6372",
+    "changed": "Took pak20_dir.vpk out of the zip and left the rest.",
+    "pak_sha256": null,
+    "version": "0.10.0"
+  },
+  "magician": {
+    "build": "6947",
+    "new_codes": [],
+    "stops_with": null,
+    "expected": null
+  },
+  "paths": ["pak20_dir.vpk"],
+  "downloads": [
+    {
+      "file": "LoopsViscous_1.0.3/no-pak/LoopsViscous_1.0.3.zip",
+      "bytes": 20498253,
+      "sha256": "140b84a15587349c92c35928d9735ba0b361fd7d4eed803560666d8409848a31"
+    }
+  ],
+  "members": ["LoopsViscous_1.0.3/CHANGELOG.md", "LoopsViscous_1.0.3/README.md", "LoopsViscous_1.0.3/README.txt", "LoopsViscous_1.0.3/hero-page-scene.vpk", "LoopsViscous_1.0.3/previews/01-cover.jpg", "LoopsViscous_1.0.3/previews/02-the-cat.png", "LoopsViscous_1.0.3/previews/03-viscous-hero.png", "LoopsViscous_1.0.3/previews/04-puddle-punch.png", "LoopsViscous_1.0.3/previews/05-splatter.png", "LoopsViscous_1.0.3/previews/06-cube.png", "LoopsViscous_1.0.3/previews/07-goo-ball.png", "LoopsViscous_1.0.3/previews/08-hud-portrait.png"]
+}

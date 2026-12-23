@@ -1,39 +1,45 @@
 {
-  "schema": "deadlock-mod-specimens.made/1",
+  "schema": "deadlock-mod-specimens.case/2",
   "id": "LashGreySweatpants_1.0.6/zip-in-a-zip",
-  "mod": "LashGreySweatpants_1.0.6",
-  "group": "archives",
+  "mods": ["LashGreySweatpants_1.0.6"],
+  "group": "downloads",
   "title": "The mod in a zip inside the zip",
   "truth": {
     "effect": "as-made",
     "fault": "zip-in-a-zip",
+    "also_wrong": [],
     "game": "The pak is a normal one.",
     "manager": "clean-up-and-install",
+    "also_fine": ["install-with-warning"],
+    "result": ["LashGreySweatpants_1.0.6"],
     "why": "Open one zip further and no more, with the same limits on size as the first"
   },
   "hazard": null,
   "evidence": {
-    "kind": "game-alike",
+    "kind": "format",
     "build": null,
-    "how": "seen in game with another mod that had the same done to it."
+    "like": null,
+    "how": "It follows from how the files work. This pak was not looked at in game."
   },
   "made": {
     "from_sha256": "ec1b9e65b3a1ab3d702cbd221f3ee6db36f347afbc5b19e4658df5b3fce60c72",
-    "changed": "Put the download in a second zip.",
-    "command": "magician specimens --mod <release> --out DIR",
-    "version": "0.9.1"
+    "changed": "Put the whole download in a second zip.",
+    "pak_sha256": "cba9ceebf5dcc9eaf335c649479c7b17a0816af63244c0978cd82dbf6d0ae14f",
+    "version": "0.10.0"
   },
   "magician": {
-    "build": "6942",
+    "build": "6947",
     "new_codes": [],
     "stops_with": null,
-    "expected": null,
-    "agrees": true
+    "expected": null
   },
-  "zip": {
-    "name": "zip-in-a-zip.zip",
-    "bytes": 57093911,
-    "sha256": "aab86b32d5eba8177d6ff51378d6e4b22c3c2626f4fbacda97787e202457821f",
-    "members": ["LashGreySweatpants_1.0.6.zip"]
-  }
+  "paths": ["LashGreySweatpants_1.0.6.zip"],
+  "downloads": [
+    {
+      "file": "LashGreySweatpants_1.0.6/zip-in-a-zip/LashGreySweatpants_1.0.6.zip",
+      "bytes": 31915607,
+      "sha256": "1f72ea63206d8ed1531bee50364e35e1214fc488744f18864053c231ed17de9a"
+    }
+  ],
+  "members": ["LashGreySweatpants_1.0.6.zip"]
 }

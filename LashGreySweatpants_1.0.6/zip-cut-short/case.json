@@ -1,0 +1,45 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "LashGreySweatpants_1.0.6/zip-cut-short",
+  "mods": ["LashGreySweatpants_1.0.6"],
+  "group": "downloads",
+  "title": "A download that stopped too early",
+  "truth": {
+    "effect": "no-change",
+    "fault": "cut-short",
+    "also_wrong": [],
+    "game": "There is nothing to install. The zip ends in the middle of the pak, and its list of files, which comes last, is not there.",
+    "manager": "refuse",
+    "also_fine": [],
+    "result": null,
+    "why": "The download is damaged. Fetch it again"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "format",
+    "build": null,
+    "like": null,
+    "how": "It follows from how the files work. This pak was not looked at in game."
+  },
+  "made": {
+    "from_sha256": "ec1b9e65b3a1ab3d702cbd221f3ee6db36f347afbc5b19e4658df5b3fce60c72",
+    "changed": "Kept the first 12791352 of the zip's 31907182 bytes. It ends in the middle of pak10_dir.vpk.",
+    "pak_sha256": null,
+    "version": "0.10.0"
+  },
+  "magician": {
+    "build": "6947",
+    "new_codes": [],
+    "stops_with": null,
+    "expected": null
+  },
+  "paths": [],
+  "downloads": [
+    {
+      "file": "LashGreySweatpants_1.0.6/zip-cut-short/LashGreySweatpants_1.0.6.zip",
+      "bytes": 12791352,
+      "sha256": "9d034f13a4fbcfa66b71602b35a261710e4dcea17f0b9b0af2203b35a164d619"
+    }
+  ],
+  "members": []
+}

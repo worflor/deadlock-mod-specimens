@@ -1,30 +1,34 @@
 {
-  "schema": "deadlock-mod-specimens.made/1",
+  "schema": "deadlock-mod-specimens.case/2",
   "id": "OfficialLightStick_1.0.0/texture-left-out",
-  "mod": "OfficialLightStick_1.0.0",
+  "mods": ["OfficialLightStick_1.0.0"],
   "group": "broken",
-  "title": "A material whose texture was left out",
+  "title": "A material whose colour texture was left out",
   "truth": {
     "effect": "looks-wrong",
     "fault": "file-left-out",
-    "game": "The material loads and its texture does not.",
-    "manager": "refuse",
-    "why": "A piece is missing, and only the maker has it"
+    "also_wrong": [],
+    "game": "The material loads and its texture does not. What it covers is drawn wrong or not at all.",
+    "manager": "install-with-warning",
+    "also_fine": ["refuse"],
+    "result": ["OfficialLightStick_1.0.0/texture-left-out"],
+    "why": "The rest of the mod works, and only its maker has the missing piece. A strict tool can refuse it"
   },
   "hazard": null,
   "evidence": {
-    "kind": "game-alike",
-    "build": null,
-    "how": "seen in game with another mod that had the same done to it."
+    "kind": "game",
+    "build": "6947",
+    "like": null,
+    "how": "This pak was put in the game on build 6947. Easy to miss: the piece it covers is the end of the handle, inside his fist, and a few bright pink pixels show between his fingers. The game's log says the file was not found."
   },
   "made": {
     "from_sha256": "2187b600d7dc13fa6a69efbbe1af8af11676414c0151a059d2a7186c547c0bd8",
-    "changed": "Took out materials/fazclair/baton/fz_baton_led_vmat_g_tcolor_654750ba.vtex_c, which materials/fazclair/baton/fz_baton_led.vmat_c asks for.",
-    "command": "magician specimens --mod <release> --out DIR",
-    "version": "0.9.1"
+    "changed": "Took out materials/fazclair/baton/shell_color_png_dee8ee36.vtex_c, which materials/fazclair/baton/fz_baton_shell.vmat_c asks for.",
+    "pak_sha256": "5cc68ea04ee5906814cb9657966b1a9eee4c0f3f093f07515f779b4ea533800c",
+    "version": "0.10.0"
   },
   "magician": {
-    "build": "6942",
+    "build": "6947",
     "new_codes": [
       {
         "code": "M030",
@@ -32,13 +36,15 @@
       }
     ],
     "stops_with": null,
-    "expected": "M030",
-    "agrees": true
+    "expected": "M030"
   },
-  "zip": {
-    "name": "texture-left-out.zip",
-    "bytes": 20788407,
-    "sha256": "43bc765deda35ab982d741ad84409807a3d359fe996c0157f740fb8f70eca406",
-    "members": ["pak17_dir.vpk"]
-  }
+  "paths": ["materials/fazclair/baton/shell_color_png_dee8ee36.vtex_c"],
+  "downloads": [
+    {
+      "file": "OfficialLightStick_1.0.0/texture-left-out/OfficialLightStick_1.0.0.zip",
+      "bytes": 10961195,
+      "sha256": "5ef64746c17198dfad28f41822bd7b08af763057dd81c83314b54c562b0f3d44"
+    }
+  ],
+  "members": ["OfficialLightStick_1.0.0/CHANGELOG.md", "OfficialLightStick_1.0.0/README.md", "OfficialLightStick_1.0.0/README.txt", "OfficialLightStick_1.0.0/pak17_dir.vpk", "OfficialLightStick_1.0.0/previews/cover.png", "OfficialLightStick_1.0.0/previews/in-game-change.png", "OfficialLightStick_1.0.0/previews/in-game-firing.png"]
 }

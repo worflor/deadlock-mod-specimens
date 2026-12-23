@@ -1,0 +1,50 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "XOXOWitch_1.0.1/both-outline-names",
+  "mods": ["XOXOWitch_1.0.1"],
+  "group": "harmless",
+  "title": "An old name that something newer stands in for",
+  "truth": {
+    "effect": "as-made",
+    "fault": null,
+    "also_wrong": [],
+    "game": "The game reads the new name and ignores the old one.",
+    "manager": "install",
+    "also_fine": [],
+    "result": ["XOXOWitch_1.0.1/both-outline-names"],
+    "why": "An old name is only a fault when the new one is missing. Makers leave both in so that a mod works on two builds"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "game",
+    "build": "6947",
+    "like": null,
+    "how": "This pak was put in the game on build 6947. The witch on her bench, from four sides, with the hearts when she fires. The same as the release."
+  },
+  "made": {
+    "from_sha256": "57b358ffa2843daf995ae756b09029ea499c564f9cebf8fe0a4ca7d9473a3e9e",
+    "changed": "In 7 materials, models/heroes_wip/baba/materials/hotline_chrome.vmat_c the first, added the outline's colour a second time under the name it had before build 6909, g_vSolidOutlineTint, beside g_vSolidOutlineTint1.",
+    "pak_sha256": "60bbc38987f47061d23dac3d8354785e55df156507b9bedc9c5b233e0adfd757",
+    "version": "0.10.0"
+  },
+  "magician": {
+    "build": "6947",
+    "new_codes": [
+      {
+        "code": "M150",
+        "severity": "warn"
+      }
+    ],
+    "stops_with": null,
+    "expected": null
+  },
+  "paths": ["models/heroes_wip/baba/materials/hotline_chrome.vmat_c", "models/heroes_wip/baba/materials/hotline_cloth.vmat_c", "models/heroes_wip/baba/materials/hotline_display.vmat_c", "models/heroes_wip/baba/materials/hotline_gem.vmat_c", "models/heroes_wip/baba/materials/hotline_keypad.vmat_c", "models/heroes_wip/baba/materials/hotline_pink.vmat_c", "models/heroes_wip/baba/materials/hotline_rubber.vmat_c"],
+  "downloads": [
+    {
+      "file": "XOXOWitch_1.0.1/both-outline-names/XOXOWitch_1.0.1.zip",
+      "bytes": 26355422,
+      "sha256": "08901d426002687d2ca6ae53aae010aee7216eba331791908e51665571e2eec8"
+    }
+  ],
+  "members": ["XOXOWitch_1.0.1/CHANGELOG.md", "XOXOWitch_1.0.1/README.md", "XOXOWitch_1.0.1/README.txt", "XOXOWitch_1.0.1/pak14_dir.vpk", "XOXOWitch_1.0.1/previews/01-cover.jpg", "XOXOWitch_1.0.1/previews/02-in-game-reload.jpg", "XOXOWitch_1.0.1/previews/03-in-game-fight.jpg", "XOXOWitch_1.0.1/previews/04-park-bench.jpg"]
+}

@@ -1,30 +1,34 @@
 {
-  "schema": "deadlock-mod-specimens.made/1",
+  "schema": "deadlock-mod-specimens.case/2",
   "id": "XOXOWitch_1.0.1/function-in-the-wrong-list",
-  "mod": "XOXOWitch_1.0.1",
+  "mods": ["XOXOWitch_1.0.1"],
   "group": "broken",
   "title": "A particle effect that crashes the game",
   "truth": {
     "effect": "game-stops",
     "fault": "misplaced-function",
-    "game": "It loads. Another mod with a function moved this way crashed the game in particles.dll the moment its effect ran.",
+    "also_wrong": [],
+    "game": "The mod loads, and the game stops in particles.dll the moment the effect plays.",
     "manager": "refuse",
+    "also_fine": [],
+    "result": null,
     "why": "It ends the match for the player"
   },
-  "hazard": "Expected to crash the game the first time the effect plays, for a player with the mod. Do not install it",
+  "hazard": "It is expected to crash the game the first time the effect plays. Do not install it",
   "evidence": {
-    "kind": "game-alike",
-    "build": null,
-    "how": "seen in game with another mod that had the same done to it."
+    "kind": "game",
+    "build": "6947",
+    "like": null,
+    "how": "This pak was put in the game on build 6947. The skin loads, and the game closed on her first ability. Its log says \"Function \"C_OP_ConstrainDistance\" not found while loading particle system\", and the crash is in particles.dll."
   },
   "made": {
     "from_sha256": "57b358ffa2843daf995ae756b09029ea499c564f9cebf8fe0a4ca7d9473a3e9e",
     "changed": "In particles/weapon_fx/baba/baba_muzzle_flash_charged_magic.vpcf_c, moved C_OP_ConstrainDistance from m_Constraints to m_Operators.",
-    "command": "magician specimens --mod <release> --out DIR",
-    "version": "0.9.1"
+    "pak_sha256": "fac6f68981d1f6d972354444d571fc60c0bb602092eee0b9f09f0af7c5c77f6f",
+    "version": "0.10.0"
   },
   "magician": {
-    "build": "6942",
+    "build": "6947",
     "new_codes": [
       {
         "code": "M083",
@@ -32,13 +36,15 @@
       }
     ],
     "stops_with": null,
-    "expected": "M083",
-    "agrees": true
+    "expected": "M083"
   },
-  "zip": {
-    "name": "function-in-the-wrong-list.zip",
-    "bytes": 61519878,
-    "sha256": "d624e2a574104cc9050c5594ca15c2156f45c898b3c24ec08add8b27a5138f58",
-    "members": ["pak14_dir.vpk"]
-  }
+  "paths": ["particles/weapon_fx/baba/baba_muzzle_flash_charged_magic.vpcf_c"],
+  "downloads": [
+    {
+      "file": "XOXOWitch_1.0.1/function-in-the-wrong-list/XOXOWitch_1.0.1.zip",
+      "bytes": 26356434,
+      "sha256": "9716c11bd1f6dfc3d456ebcfb0853bad0211a5de8d58df6d6a3e3e17bda7e225"
+    }
+  ],
+  "members": ["XOXOWitch_1.0.1/CHANGELOG.md", "XOXOWitch_1.0.1/README.md", "XOXOWitch_1.0.1/README.txt", "XOXOWitch_1.0.1/pak14_dir.vpk", "XOXOWitch_1.0.1/previews/01-cover.jpg", "XOXOWitch_1.0.1/previews/02-in-game-reload.jpg", "XOXOWitch_1.0.1/previews/03-in-game-fight.jpg", "XOXOWitch_1.0.1/previews/04-park-bench.jpg"]
 }

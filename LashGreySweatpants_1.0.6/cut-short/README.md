@@ -1,11 +1,11 @@
-# LashGreySweatpants_1.0.6: A pak that was not downloaded to the end
+# LashGreySweatpants_1.0.6: A pak that ends too early
 
-**What was done to it:** Kept the first 34256178 of its 57093633 bytes.
+**What was done to it:** Kept the first 34256178 of the pak's 57093633 bytes.
 
-**In game:** the game looks as if the mod were not there. The list says that files run past the end of the pak, so the game can't read them.
+**In game:** The game looks as if the mod were not there. The pak's list says that files run past its end, so the game can't read them.
 
-**A mod manager should:** refuse. The download is damaged. Fetch it again.
+**A mod manager should** refuse it. The download is damaged. Fetch it again.
 
-**How we know:** it follows from how the files work.
+**How we know:** It follows from how the files work. This pak was not looked at in game.
 
-**What Magician says:** It stops: bad vpk: materials/lash_grey_sweatpants/warmups_color_png_8985c381.vtex_c: 11186884 bytes at offset 31042485 run past the end of the 34256178-byte archive.
+**What Magician's linter says:** It can't read the pak: bad vpk: materials/lash_grey_sweatpants/warmups_color_png_8985c381.vtex_c: 11186884 bytes at offset 31042485 run past the end of the 34256178-byte archive.

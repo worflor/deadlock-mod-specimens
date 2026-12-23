@@ -1,39 +1,70 @@
 {
-  "schema": "deadlock-mod-specimens.made/1",
+  "schema": "deadlock-mod-specimens.case/2",
   "id": "LoopsViscous_1.0.2/as-released",
-  "mod": "LoopsViscous_1.0.2",
+  "mods": ["LoopsViscous_1.0.2"],
   "group": "works",
   "title": "The mod as it was released",
   "truth": {
     "effect": "as-made",
     "fault": null,
+    "also_wrong": [],
     "game": "It loads and shows as its maker meant.",
     "manager": "install",
-    "why": "It is the working mod that every other case here is made from"
+    "also_fine": [],
+    "result": ["LoopsViscous_1.0.2"],
+    "why": "It is the working mod that the other cases here are made from"
   },
   "hazard": null,
   "evidence": {
-    "kind": "game",
-    "build": null,
-    "how": "this release was worn in game before it went out."
+    "kind": "released",
+    "build": "6897",
+    "like": null,
+    "how": "Its own notes say that it was made for build 6897. Nothing in it is missing or out of date on this one. This pak was not looked at again."
   },
   "made": {
     "from_sha256": "dc073e84a3a0f60340b7ab8f3da5035654854073fbc9d663807b6f787377c72b",
     "changed": "Nothing.",
-    "command": "magician specimens --mod <release> --out DIR",
-    "version": "0.9.1"
+    "pak_sha256": "ba2411cce4885279d9edcce0caaa7afec58897b0efade7d7e0af9124e70959af",
+    "version": "0.10.0"
   },
   "magician": {
-    "build": "6942",
-    "new_codes": [],
+    "build": "6947",
+    "new_codes": [
+      {
+        "code": "M031",
+        "severity": "warn"
+      },
+      {
+        "code": "M060",
+        "severity": "info"
+      },
+      {
+        "code": "M091",
+        "severity": "info"
+      },
+      {
+        "code": "M122",
+        "severity": "warn"
+      },
+      {
+        "code": "M123",
+        "severity": "warn"
+      },
+      {
+        "code": "M172",
+        "severity": "warn"
+      }
+    ],
     "stops_with": null,
-    "expected": null,
-    "agrees": true
+    "expected": null
   },
-  "zip": {
-    "name": "as-released.zip",
-    "bytes": 62530090,
-    "sha256": "c5ec51d4a36f51735baaf4bb4625abf41542f62a474df85926a625092dd6a020",
-    "members": ["pak20_dir.vpk"]
-  }
+  "paths": [],
+  "downloads": [
+    {
+      "file": "LoopsViscous_1.0.2/as-released/LoopsViscous_1.0.2.zip",
+      "bytes": 54248637,
+      "sha256": "dc073e84a3a0f60340b7ab8f3da5035654854073fbc9d663807b6f787377c72b"
+    }
+  ],
+  "members": ["LoopsViscous_1.0.2/CHANGELOG.md", "LoopsViscous_1.0.2/README.md", "LoopsViscous_1.0.2/README.txt", "LoopsViscous_1.0.2/SHA256SUMS.txt", "LoopsViscous_1.0.2/files/0000-loops-viscous/pak20_dir.vpk", "LoopsViscous_1.0.2/mod-interchange.json", "LoopsViscous_1.0.2/mod.config.json", "LoopsViscous_1.0.2/previews/cover.png", "LoopsViscous_1.0.2/previews/viscous-cube.png", "LoopsViscous_1.0.2/previews/viscous-goo-ball.png", "LoopsViscous_1.0.2/previews/viscous-hero.png", "LoopsViscous_1.0.2/previews/viscous-hud-portrait.png", "LoopsViscous_1.0.2/previews/viscous-puddle-punch.png", "LoopsViscous_1.0.2/previews/viscous-splatter.png"]
 }

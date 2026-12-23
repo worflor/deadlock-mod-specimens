@@ -1,30 +1,34 @@
 {
-  "schema": "deadlock-mod-specimens.made/1",
+  "schema": "deadlock-mod-specimens.case/2",
   "id": "MaidLash_N7-Grand-Service_1.0.6/extra-folder",
-  "mod": "MaidLash_N7-Grand-Service_1.0.6",
+  "mods": ["MaidLash_N7-Grand-Service_1.0.6"],
   "group": "broken",
   "title": "The files sit one folder too deep",
   "truth": {
     "effect": "no-change",
     "fault": "path-depth",
-    "game": "No path matches one the game asks for.",
+    "also_wrong": [],
+    "game": "No path in the pak is one the game asks for.",
     "manager": "clean-up-and-install",
+    "also_fine": [],
+    "result": ["MaidLash_N7-Grand-Service_1.0.6"],
     "why": "Drop the first folder when the paths under it are ones the game has"
   },
   "hazard": null,
   "evidence": {
     "kind": "game-alike",
-    "build": null,
-    "how": "seen in game with another mod that had the same done to it."
+    "build": "6947",
+    "like": "OfficialLightStick_1.0.0/extra-folder",
+    "how": "Another mod with the same done to it, OfficialLightStick_1.0.0/extra-folder, was looked at on build 6947. He holds his own cane. Nothing of the light stick shows. This pak was not looked at."
   },
   "made": {
     "from_sha256": "da27032986a79ed54e6b0f10a3bed833a647116b816bd2405413e6cc42e1257f",
-    "changed": "Put all 770 files inside a folder called addon.",
-    "command": "magician specimens --mod <release> --out DIR",
-    "version": "0.9.1"
+    "changed": "Put all 770 files of the pak inside a folder called addon.",
+    "pak_sha256": "e0b1e12ab8ae02699b24b1603317dd67baaf443ef19fd7d94271639bb681917e",
+    "version": "0.10.0"
   },
   "magician": {
-    "build": "6942",
+    "build": "6947",
     "new_codes": [
       {
         "code": "M030",
@@ -40,13 +44,15 @@
       }
     ],
     "stops_with": null,
-    "expected": "M031",
-    "agrees": true
+    "expected": "M031"
   },
-  "zip": {
-    "name": "extra-folder.zip",
-    "bytes": 117851728,
-    "sha256": "83771cc501a52009e27f9580f9d030f7c6440729e90aa00e993b1bb6f95ac444",
-    "members": ["pak10_dir.vpk"]
-  }
+  "paths": ["addon/"],
+  "downloads": [
+    {
+      "file": "MaidLash_N7-Grand-Service_1.0.6/extra-folder/MaidLash_N7-Grand-Service_1.0.6.zip",
+      "bytes": 49818964,
+      "sha256": "2f872ad6b4d9b3198126b8d244da9139937d7c7099b110c986ca07e385b271ff"
+    }
+  ],
+  "members": ["MaidLash_N7-Grand-Service_1.0.6/CHANGELOG.md", "MaidLash_N7-Grand-Service_1.0.6/README.md", "MaidLash_N7-Grand-Service_1.0.6/README.txt", "MaidLash_N7-Grand-Service_1.0.6/hero-page-scene.vpk", "MaidLash_N7-Grand-Service_1.0.6/pak10_dir.vpk", "MaidLash_N7-Grand-Service_1.0.6/previews/01-cover.jpg", "MaidLash_N7-Grand-Service_1.0.6/previews/02-hero-closeup.jpg", "MaidLash_N7-Grand-Service_1.0.6/previews/03-lash-front.png", "MaidLash_N7-Grand-Service_1.0.6/previews/04-lash-back.png", "MaidLash_N7-Grand-Service_1.0.6/previews/05-lash-side.png", "MaidLash_N7-Grand-Service_1.0.6/previews/06-lash-apron.png"]
 }

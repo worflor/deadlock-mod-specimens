@@ -1,39 +1,45 @@
 {
-  "schema": "deadlock-mod-specimens.made/1",
+  "schema": "deadlock-mod-specimens.case/2",
   "id": "LashGhostGauntlet_1.0.2/path-that-climbs-out",
-  "mod": "LashGhostGauntlet_1.0.2",
-  "group": "archives",
+  "mods": ["LashGhostGauntlet_1.0.2"],
+  "group": "downloads",
   "title": "A zip entry that climbs out of its folder",
   "truth": {
     "effect": "as-made",
     "fault": "unsafe-path",
-    "game": "The game only ever sees the pak, which is a normal one.",
+    "also_wrong": [],
+    "game": "The pak is a normal one.",
     "manager": "refuse",
-    "why": "No tool writes such a name by accident. A tool that follows it writes a file wherever the zip says"
+    "also_fine": ["clean-up-and-install", "install-with-warning"],
+    "result": ["LashGhostGauntlet_1.0.2"],
+    "why": "No tool writes such a name by accident, and following it writes a file wherever the zip says. Taking the pak alone and saying so is safe too"
   },
   "hazard": null,
   "evidence": {
     "kind": "format",
     "build": null,
-    "how": "it follows from how the files work."
+    "like": null,
+    "how": "It follows from how the files work. This pak was not looked at in game."
   },
   "made": {
     "from_sha256": "106aaa7ca18601fd682e5dc3c23643cd417875d61dc294dd325d8297d35e4bf5",
-    "changed": "Added a text file named ../../specimen-outside.txt.",
-    "command": "magician specimens --mod <release> --out DIR",
-    "version": "0.9.1"
+    "changed": "Added a text file named files/../../../info.txt.",
+    "pak_sha256": "03d1b43e9609ff722888d4fecb16fcb5973d83b5860791f3f464a91ae29253a5",
+    "version": "0.10.0"
   },
   "magician": {
-    "build": "6942",
+    "build": "6947",
     "new_codes": [],
     "stops_with": null,
-    "expected": null,
-    "agrees": true
+    "expected": null
   },
-  "zip": {
-    "name": "path-that-climbs-out.zip",
-    "bytes": 8407092,
-    "sha256": "31ef22175837de502b942b6d21e09e36fe0a60a2841586cf0e3069faa76b235f",
-    "members": ["pak09_dir.vpk", "../../specimen-outside.txt"]
-  }
+  "paths": ["files/../../../info.txt"],
+  "downloads": [
+    {
+      "file": "LashGhostGauntlet_1.0.2/path-that-climbs-out/LashGhostGauntlet_1.0.2.zip",
+      "bytes": 3713530,
+      "sha256": "3a8e71c1c365dead726970bf78c56e445e20a28e4f1267f8f335499bd45fc47e"
+    }
+  ],
+  "members": ["LashGhostGauntlet_1.0.2/CHANGELOG.md", "LashGhostGauntlet_1.0.2/README.md", "LashGhostGauntlet_1.0.2/README.txt", "LashGhostGauntlet_1.0.2/pak09_dir.vpk", "LashGhostGauntlet_1.0.2/previews/01-cover.png", "LashGhostGauntlet_1.0.2/previews/02-in-game-close.png", "LashGhostGauntlet_1.0.2/previews/03-in-game-turn.png", "files/../../../info.txt"]
 }

@@ -1,39 +1,62 @@
 {
-  "schema": "deadlock-mod-specimens.made/1",
+  "schema": "deadlock-mod-specimens.case/2",
   "id": "XOXOWitch_1.0.0/as-released",
-  "mod": "XOXOWitch_1.0.0",
+  "mods": ["XOXOWitch_1.0.0"],
   "group": "broken",
-  "title": "A release that a game update broke",
+  "title": "A release that a game update broke part of",
   "truth": {
     "effect": "looks-wrong",
     "fault": "outdated-material",
-    "game": "The game no longer reads a name that its materials use, and falls back to a value of its own. The rest still works.",
+    "also_wrong": [],
+    "game": "The game no longer reads a name that its materials use, and falls back to a value of its own. The rest of the mod works.",
     "manager": "install-with-warning",
-    "why": "It is still worth wearing. Say that an update broke a colour, and look for a newer version"
+    "also_fine": [],
+    "result": ["XOXOWitch_1.0.0"],
+    "why": "It is still worth wearing. Say that a game update broke part of its look, and look for a newer version"
   },
   "hazard": null,
   "evidence": {
-    "kind": "game-alike",
-    "build": null,
-    "how": "seen in game on mods made before the same update."
+    "kind": "game",
+    "build": "6947",
+    "like": null,
+    "how": "This pak was put in the game on build 6947. The witch with her pink flip phone beside her. The line around the phone is black, where 1.0.1 draws it dark red. The change is a pixel or two wide."
   },
   "made": {
     "from_sha256": "be27decc8bbb20316ffae628b8bbd9309e9ecfba02a4d3c48e4068f20aae4288",
-    "changed": "Nothing. This is a real release, and it worked until the game changed.",
-    "command": "magician specimens --mod <release> --out DIR",
-    "version": "0.9.1"
+    "changed": "Nothing. This is a real release. 7 of its materials set g_bApplyTintToVertexColors (now g_bApplyTintToVertexColors1), g_bUseSecondaryUvForAmbientOcclusion (now g_bUseSecondaryUvForAmbientOcclusion1), g_fSolidOutlineVertexColorTint (now g_fSolidOutlineVertexColorTint1), g_vSolidOutlineTint (now g_vSolidOutlineTint1).",
+    "pak_sha256": "e631f7fff977c6bc89916be2e1c119c7d786810d2c35f50c6e8b224b0ddd6806",
+    "version": "0.10.0"
   },
   "magician": {
-    "build": "6942",
-    "new_codes": [],
+    "build": "6947",
+    "new_codes": [
+      {
+        "code": "M060",
+        "severity": "info"
+      },
+      {
+        "code": "M062",
+        "severity": "warn"
+      },
+      {
+        "code": "M091",
+        "severity": "info"
+      },
+      {
+        "code": "M150",
+        "severity": "warn"
+      }
+    ],
     "stops_with": null,
-    "expected": null,
-    "agrees": true
+    "expected": "M150"
   },
-  "zip": {
-    "name": "as-released.zip",
-    "bytes": 61502382,
-    "sha256": "c3cb63b04471f32e73f13891de4bc2f37a2b2a2a4fd2cb1e1feae57e193d67b6",
-    "members": ["pak14_dir.vpk"]
-  }
+  "paths": ["models/heroes_wip/baba/materials/hotline_chrome.vmat_c", "models/heroes_wip/baba/materials/hotline_cloth.vmat_c", "models/heroes_wip/baba/materials/hotline_display.vmat_c", "models/heroes_wip/baba/materials/hotline_gem.vmat_c", "models/heroes_wip/baba/materials/hotline_keypad.vmat_c", "models/heroes_wip/baba/materials/hotline_pink.vmat_c", "models/heroes_wip/baba/materials/hotline_rubber.vmat_c"],
+  "downloads": [
+    {
+      "file": "XOXOWitch_1.0.0/as-released/XOXOWitch_1.0.0.zip",
+      "bytes": 26055456,
+      "sha256": "be27decc8bbb20316ffae628b8bbd9309e9ecfba02a4d3c48e4068f20aae4288"
+    }
+  ],
+  "members": ["XOXOWitch_1.0.0/CHANGELOG.md", "XOXOWitch_1.0.0/README.md", "XOXOWitch_1.0.0/README.txt", "XOXOWitch_1.0.0/SHA256SUMS.txt", "XOXOWitch_1.0.0/files/0000-xoxo-witch/pak14_dir.vpk", "XOXOWitch_1.0.0/mod-interchange.json", "XOXOWitch_1.0.0/mod.config.json", "XOXOWitch_1.0.0/previews/cover.jpg", "XOXOWitch_1.0.0/previews/in-game-fight.jpg", "XOXOWitch_1.0.0/previews/in-game-reload.jpg", "XOXOWitch_1.0.0/previews/park-bench.jpg"]
 }

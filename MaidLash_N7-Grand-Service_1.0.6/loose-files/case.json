@@ -1,39 +1,45 @@
 {
-  "schema": "deadlock-mod-specimens.made/1",
+  "schema": "deadlock-mod-specimens.case/2",
   "id": "MaidLash_N7-Grand-Service_1.0.6/loose-files",
-  "mod": "MaidLash_N7-Grand-Service_1.0.6",
-  "group": "archives",
+  "mods": ["MaidLash_N7-Grand-Service_1.0.6"],
+  "group": "downloads",
   "title": "The mod's files, never packed",
   "truth": {
-    "effect": "as-made",
+    "effect": "no-change",
     "fault": "loose-files",
-    "game": "Packed as a pak, it is a normal mod.",
+    "also_wrong": [],
+    "game": "The game reads paks from the addons folder. Packed as one, it is a normal mod.",
     "manager": "clean-up-and-install",
+    "also_fine": [],
+    "result": ["MaidLash_N7-Grand-Service_1.0.6"],
     "why": "Folders such as models, materials and panorama with files that end in _c are a mod somebody forgot to pack. Pack them"
   },
   "hazard": null,
   "evidence": {
     "kind": "format",
     "build": null,
-    "how": "it follows from how the files work."
+    "like": null,
+    "how": "It follows from how the files work. This pak was not looked at in game."
   },
   "made": {
     "from_sha256": "da27032986a79ed54e6b0f10a3bed833a647116b816bd2405413e6cc42e1257f",
-    "changed": "Put its 770 files in the zip as they are, with no pak.",
-    "command": "magician specimens --mod <release> --out DIR",
-    "version": "0.9.1"
+    "changed": "Put the pak's 770 files in the zip as they are, with no pak.",
+    "pak_sha256": null,
+    "version": "0.10.0"
   },
   "magician": {
-    "build": "6942",
+    "build": "6947",
     "new_codes": [],
     "stops_with": null,
-    "expected": null,
-    "agrees": true
+    "expected": null
   },
-  "zip": {
-    "name": "loose-files.zip",
-    "bytes": 94614432,
-    "sha256": "793d0789338419b20d5e1d9acf70ed1de1ce4788ee0f241e73f3b11d694bd430",
-    "members": ["770 files"]
-  }
+  "paths": [],
+  "downloads": [
+    {
+      "file": "MaidLash_N7-Grand-Service_1.0.6/loose-files/MaidLash_N7-Grand-Service_1.0.6.zip",
+      "bytes": 50747477,
+      "sha256": "dd864513a6e671d8dac4b5c1b362ecf47891c237623b373b5154442afb911975"
+    }
+  ],
+  "members": ["780 files"]
 }

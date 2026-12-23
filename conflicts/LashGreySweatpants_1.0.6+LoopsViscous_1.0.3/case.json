@@ -1,0 +1,42 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "conflicts/LashGreySweatpants_1.0.6+LoopsViscous_1.0.3",
+  "mods": ["LashGreySweatpants_1.0.6", "LoopsViscous_1.0.3"],
+  "group": "conflicts",
+  "title": "Two mods that have nothing to do with each other",
+  "truth": {
+    "effect": "as-made",
+    "fault": null,
+    "also_wrong": [],
+    "game": "Neither gets in the way of the other.",
+    "manager": "install",
+    "also_fine": [],
+    "result": ["LashGreySweatpants_1.0.6", "LoopsViscous_1.0.3"],
+    "why": "No path is in both, and neither changes a file of the game's that the other uses"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "format",
+    "build": null,
+    "like": null,
+    "how": "It follows from the paths in the two paks and what their files ask for. This pair was not looked at in game."
+  },
+  "made": {
+    "changed": "Nothing. These are two real releases.",
+    "version": "0.10.0"
+  },
+  "paths": [],
+  "wins": null,
+  "downloads": [
+    {
+      "file": "LashGreySweatpants_1.0.6/as-released/LashGreySweatpants_1.0.6.zip",
+      "bytes": 31907182,
+      "sha256": "ec1b9e65b3a1ab3d702cbd221f3ee6db36f347afbc5b19e4658df5b3fce60c72"
+    },
+    {
+      "file": "LoopsViscous_1.0.3/as-released/LoopsViscous_1.0.3.zip",
+      "bytes": 55334907,
+      "sha256": "feea88a21de7c09e1dd6ee7c7be2ffee60d0e0de1537317e2622a4404d6f6372"
+    }
+  ]
+}

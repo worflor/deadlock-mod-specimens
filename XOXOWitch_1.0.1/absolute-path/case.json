@@ -1,39 +1,45 @@
 {
-  "schema": "deadlock-mod-specimens.made/1",
+  "schema": "deadlock-mod-specimens.case/2",
   "id": "XOXOWitch_1.0.1/absolute-path",
-  "mod": "XOXOWitch_1.0.1",
-  "group": "archives",
+  "mods": ["XOXOWitch_1.0.1"],
+  "group": "downloads",
   "title": "A zip entry with a full path",
   "truth": {
     "effect": "as-made",
     "fault": "unsafe-path",
-    "game": "The game only ever sees the pak, which is a normal one.",
+    "also_wrong": [],
+    "game": "The pak is a normal one.",
     "manager": "refuse",
-    "why": "Joining a folder and an absolute path gives the absolute path in most languages, so checking for ../ alone misses it"
+    "also_fine": ["clean-up-and-install", "install-with-warning"],
+    "result": ["XOXOWitch_1.0.1"],
+    "why": "Joining a folder and a full path gives the full path in most languages, so checking for ../ alone misses it"
   },
   "hazard": null,
   "evidence": {
     "kind": "format",
     "build": null,
-    "how": "it follows from how the files work."
+    "like": null,
+    "how": "It follows from how the files work. This pak was not looked at in game."
   },
   "made": {
     "from_sha256": "57b358ffa2843daf995ae756b09029ea499c564f9cebf8fe0a4ca7d9473a3e9e",
-    "changed": "Added a text file named C:/specimen/outside.txt.",
-    "command": "magician specimens --mod <release> --out DIR",
-    "version": "0.9.1"
+    "changed": "Added a text file named D:/Mods/info.txt.",
+    "pak_sha256": "eee01614e6ced1c0987ec1f2857ac2a47d7d207f964d95865d59203d557468fc",
+    "version": "0.10.0"
   },
   "magician": {
-    "build": "6942",
+    "build": "6947",
     "new_codes": [],
     "stops_with": null,
-    "expected": null,
-    "agrees": true
+    "expected": null
   },
-  "zip": {
-    "name": "absolute-path.zip",
-    "bytes": 61502541,
-    "sha256": "49f2339fe57dfc0ce11a364849a7185b29d1b46f5dff73e2e110a8297b95a0cc",
-    "members": ["pak14_dir.vpk", "C:/specimen/outside.txt"]
-  }
+  "paths": ["D:/Mods/info.txt"],
+  "downloads": [
+    {
+      "file": "XOXOWitch_1.0.1/absolute-path/XOXOWitch_1.0.1.zip",
+      "bytes": 26355355,
+      "sha256": "060208bfb78dce61cb51a3b4074f20ffe72548809ae084258b4a2b6c0fb3b397"
+    }
+  ],
+  "members": ["XOXOWitch_1.0.1/CHANGELOG.md", "XOXOWitch_1.0.1/README.md", "XOXOWitch_1.0.1/README.txt", "XOXOWitch_1.0.1/pak14_dir.vpk", "XOXOWitch_1.0.1/previews/01-cover.jpg", "XOXOWitch_1.0.1/previews/02-in-game-reload.jpg", "XOXOWitch_1.0.1/previews/03-in-game-fight.jpg", "XOXOWitch_1.0.1/previews/04-park-bench.jpg", "D:/Mods/info.txt"]
 }

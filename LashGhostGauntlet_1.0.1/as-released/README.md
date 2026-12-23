@@ -2,10 +2,10 @@
 
 **What was done to it:** Nothing.
 
-**In game:** the mod shows as its maker meant. It loads and shows as its maker meant.
+**In game:** The mod shows as its maker meant. It loads and shows as its maker meant.
 
-**A mod manager should:** install. It is the working mod that every other case here is made from.
+**A mod manager should** install it. It is the working mod that the other cases here are made from.
 
-**How we know:** this release was worn in game before it went out.
+**How we know:** Its own notes say that it was made for build 6909. Nothing in it is missing or out of date on this one. This pak was not looked at again.
 
-**What Magician says:** This is not a matter for its linter.
+**What Magician's linter says:** It mentions M091, and none of that is a reason to stop.

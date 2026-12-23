@@ -2,10 +2,10 @@
 
 **What was done to it:** Took out models/heroes_wip/baba/materials/hotline_chrome.vmat_c, which models/heroes_wip/baba/baba.vmdl_c asks for.
 
-**In game:** something is drawn or heard, and it is wrong. The model loads and one of its materials does not. Everything it covered is bright red.
+**In game:** Something is drawn, and it is wrong. The model loads and one of its materials does not. Everything it covered is bright red.
 
-**A mod manager should:** refuse. A piece is missing, and only the maker has it.
+**A mod manager should** install it with a warning. It can also refuse it. The rest of the mod works, and only its maker has the missing piece. A strict tool can refuse it.
 
-**How we know:** these files were put in the game on build 6942. The skin shows, and the flip phone beside her is solid bright red. The game's log says the file was not found.
+**How we know:** This pak was put in the game on build 6942. The skin shows, and the flip phone beside her is solid bright red. The game's log says the file was not found.
 
-**What Magician says:** It says M030.
+**What Magician's linter says:** It reports M030.

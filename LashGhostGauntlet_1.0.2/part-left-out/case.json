@@ -1,0 +1,45 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "LashGhostGauntlet_1.0.2/part-left-out",
+  "mods": ["LashGhostGauntlet_1.0.2"],
+  "group": "broken",
+  "title": "Half of a pak in two files",
+  "truth": {
+    "effect": "no-change",
+    "fault": "part-left-out",
+    "also_wrong": [],
+    "game": "The pak's list points into a file that is not there, so the game can't read anything in it.",
+    "manager": "refuse",
+    "also_fine": [],
+    "result": null,
+    "why": "Half of the download is missing, and nothing here puts it back"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "format",
+    "build": null,
+    "like": null,
+    "how": "It follows from how the files work. This pak was not looked at in game."
+  },
+  "made": {
+    "from_sha256": "106aaa7ca18601fd682e5dc3c23643cd417875d61dc294dd325d8297d35e4bf5",
+    "changed": "Split the pak into its list, pak09_dir.vpk, and its files, pak09_000.vpk. Left the second out.",
+    "pak_sha256": "fc3e773051ec613cd7586c00c9105f649ed5586371051fd800e0eac44e2596f9",
+    "version": "0.10.0"
+  },
+  "magician": {
+    "build": "6947",
+    "new_codes": [],
+    "stops_with": "bad vpk: pak09_000.vpk is missing: this pak is only the list, and models/heroes_wip/lash/materials/lash_glove.vmat_c is in that part of it",
+    "expected": null
+  },
+  "paths": ["pak09_000.vpk"],
+  "downloads": [
+    {
+      "file": "LashGhostGauntlet_1.0.2/part-left-out/LashGhostGauntlet_1.0.2.zip",
+      "bytes": 2677604,
+      "sha256": "3809e23cadc010400a5877821b4e8542c15440e230134b708f01344986e78e27"
+    }
+  ],
+  "members": ["LashGhostGauntlet_1.0.2/CHANGELOG.md", "LashGhostGauntlet_1.0.2/README.md", "LashGhostGauntlet_1.0.2/README.txt", "LashGhostGauntlet_1.0.2/pak09_dir.vpk", "LashGhostGauntlet_1.0.2/previews/01-cover.png", "LashGhostGauntlet_1.0.2/previews/02-in-game-close.png", "LashGhostGauntlet_1.0.2/previews/03-in-game-turn.png"]
+}

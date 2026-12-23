@@ -1,13 +1,13 @@
 # MaidLash_N7-Grand-Service_1.0.6: A particle effect that crashes the game
 
-**Careful:** Expected to crash the game the first time the effect plays, for a player with the mod. Do not install it.
+**Careful:** It is expected to crash the game the first time the effect plays. Do not install it.
 
 **What was done to it:** In particles/abilities/lash/lash_final_strike_cast_cable.vpcf_c, moved C_OP_RopeSpringConstraint from m_Constraints to m_Operators.
 
-**In game:** the game stops. It loads. Another mod with a function moved this way crashed the game in particles.dll the moment its effect ran.
+**In game:** The game crashes. The mod loads, and the game stops in particles.dll the moment the effect plays.
 
-**A mod manager should:** refuse. It ends the match for the player.
+**A mod manager should** refuse it. It ends the match for the player.
 
-**How we know:** seen in game with another mod that had the same done to it.
+**How we know:** This pak was put in the game on build 6947. The skin loads, and the game closed on his ultimate. Its log says "Function "C_OP_RopeSpringConstraint" not found while loading particle system", and the crash is in particles.dll.
 
-**What Magician says:** It says M083.
+**What Magician's linter says:** It reports M083.

@@ -1,30 +1,34 @@
 {
-  "schema": "deadlock-mod-specimens.made/1",
+  "schema": "deadlock-mod-specimens.case/2",
   "id": "XOXOWitch_1.0.1/texture-left-out",
-  "mod": "XOXOWitch_1.0.1",
+  "mods": ["XOXOWitch_1.0.1"],
   "group": "broken",
-  "title": "A material whose texture was left out",
+  "title": "A material whose colour texture was left out",
   "truth": {
     "effect": "looks-wrong",
     "fault": "file-left-out",
-    "game": "The material loads and its texture does not.",
-    "manager": "refuse",
-    "why": "A piece is missing, and only the maker has it"
+    "also_wrong": [],
+    "game": "The material loads and its texture does not. What it covers is drawn wrong or not at all.",
+    "manager": "install-with-warning",
+    "also_fine": ["refuse"],
+    "result": ["XOXOWitch_1.0.1/texture-left-out"],
+    "why": "The rest of the mod works, and only its maker has the missing piece. A strict tool can refuse it"
   },
   "hazard": null,
   "evidence": {
     "kind": "game-alike",
-    "build": null,
-    "how": "seen in game with another mod that had the same done to it."
+    "build": "6947",
+    "like": "OfficialLightStick_1.0.0/texture-left-out",
+    "how": "Another mod with the same done to it, OfficialLightStick_1.0.0/texture-left-out, was looked at on build 6947. Easy to miss: the piece it covers is the end of the handle, inside his fist, and a few bright pink pixels show between his fingers. The game's log says the file was not found. This pak was not looked at."
   },
   "made": {
     "from_sha256": "57b358ffa2843daf995ae756b09029ea499c564f9cebf8fe0a4ca7d9473a3e9e",
-    "changed": "Took out models/heroes_wip/baba/materials/hotline_chrome_ao_png_19937b52.vtex_c, which models/heroes_wip/baba/materials/hotline_chrome.vmat_c asks for.",
-    "command": "magician specimens --mod <release> --out DIR",
-    "version": "0.9.1"
+    "changed": "Took out models/heroes_wip/baba/materials/hotline_chrome_color_png_6b21e14d.vtex_c, which models/heroes_wip/baba/materials/hotline_chrome.vmat_c asks for.",
+    "pak_sha256": "79802e0a47a8279e94ee8d6bbfd5ae5e8e3833942925cef22bb0e7cab4bbe2f6",
+    "version": "0.10.0"
   },
   "magician": {
-    "build": "6942",
+    "build": "6947",
     "new_codes": [
       {
         "code": "M030",
@@ -32,13 +36,15 @@
       }
     ],
     "stops_with": null,
-    "expected": "M030",
-    "agrees": true
+    "expected": "M030"
   },
-  "zip": {
-    "name": "texture-left-out.zip",
-    "bytes": 61497513,
-    "sha256": "fef7c3c665f1301d1318d6a131a13cd2b036e476f4ac45fcbf9312e5f760dd59",
-    "members": ["pak14_dir.vpk"]
-  }
+  "paths": ["models/heroes_wip/baba/materials/hotline_chrome_color_png_6b21e14d.vtex_c"],
+  "downloads": [
+    {
+      "file": "XOXOWitch_1.0.1/texture-left-out/XOXOWitch_1.0.1.zip",
+      "bytes": 25785998,
+      "sha256": "2e7cf8d3d008b9ceede15632162605d348afc1acbdbb9a7437403e78d19f14f5"
+    }
+  ],
+  "members": ["XOXOWitch_1.0.1/CHANGELOG.md", "XOXOWitch_1.0.1/README.md", "XOXOWitch_1.0.1/README.txt", "XOXOWitch_1.0.1/pak14_dir.vpk", "XOXOWitch_1.0.1/previews/01-cover.jpg", "XOXOWitch_1.0.1/previews/02-in-game-reload.jpg", "XOXOWitch_1.0.1/previews/03-in-game-fight.jpg", "XOXOWitch_1.0.1/previews/04-park-bench.jpg"]
 }

@@ -1,11 +1,11 @@
-# OfficialLightStick_1.0.0: A material whose texture was left out
+# OfficialLightStick_1.0.0: A material whose colour texture was left out
 
-**What was done to it:** Took out materials/fazclair/baton/fz_baton_led_vmat_g_tcolor_654750ba.vtex_c, which materials/fazclair/baton/fz_baton_led.vmat_c asks for.
+**What was done to it:** Took out materials/fazclair/baton/shell_color_png_dee8ee36.vtex_c, which materials/fazclair/baton/fz_baton_shell.vmat_c asks for.
 
-**In game:** something is drawn or heard, and it is wrong. The material loads and its texture does not.
+**In game:** Something is drawn, and it is wrong. The material loads and its texture does not. What it covers is drawn wrong or not at all.
 
-**A mod manager should:** refuse. A piece is missing, and only the maker has it.
+**A mod manager should** install it with a warning. It can also refuse it. The rest of the mod works, and only its maker has the missing piece. A strict tool can refuse it.
 
-**How we know:** seen in game with another mod that had the same done to it.
+**How we know:** This pak was put in the game on build 6947. Easy to miss: the piece it covers is the end of the handle, inside his fist, and a few bright pink pixels show between his fingers. The game's log says the file was not found.
 
-**What Magician says:** It says M030.
+**What Magician's linter says:** It reports M030.

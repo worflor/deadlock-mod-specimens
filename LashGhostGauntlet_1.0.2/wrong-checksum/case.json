@@ -1,30 +1,34 @@
 {
-  "schema": "deadlock-mod-specimens.made/1",
+  "schema": "deadlock-mod-specimens.case/2",
   "id": "LashGhostGauntlet_1.0.2/wrong-checksum",
-  "mod": "LashGhostGauntlet_1.0.2",
-  "group": "looks-broken",
+  "mods": ["LashGhostGauntlet_1.0.2"],
+  "group": "harmless",
   "title": "A checksum that does not match",
   "truth": {
     "effect": "as-made",
     "fault": "checksum",
+    "also_wrong": [],
     "game": "The game does not check it.",
     "manager": "install-with-warning",
+    "also_fine": ["install"],
+    "result": ["LashGhostGauntlet_1.0.2"],
     "why": "It works as it is. A checksum that is off can also mean a damaged download, so compare it with the source when you can"
   },
   "hazard": null,
   "evidence": {
     "kind": "game-alike",
-    "build": null,
-    "how": "seen in game with another mod that had the same done to it."
+    "build": "6942",
+    "like": "LoopsViscous_1.0.3/wrong-checksum",
+    "how": "Another mod with the same done to it, LoopsViscous_1.0.3/wrong-checksum, was looked at on build 6942. The skin shows and plays exactly as the released one does. This pak was not looked at."
   },
   "made": {
     "from_sha256": "106aaa7ca18601fd682e5dc3c23643cd417875d61dc294dd325d8297d35e4bf5",
-    "changed": "Changed the checksum the pak's list states for models/heroes_wip/lash/materials/lash_glove.vmat_c. The file is untouched.",
-    "command": "magician specimens --mod <release> --out DIR",
-    "version": "0.9.1"
+    "changed": "Changed the checksum that the pak's list gives for models/heroes_wip/lash/materials/lash_glove.vmat_c. The file is untouched.",
+    "pak_sha256": "330a3541e025863ae15f77da4531cbc7f6f5698d10d3aa15feb8af7e7f94fd33",
+    "version": "0.10.0"
   },
   "magician": {
-    "build": "6942",
+    "build": "6947",
     "new_codes": [
       {
         "code": "M020",
@@ -32,13 +36,15 @@
       }
     ],
     "stops_with": null,
-    "expected": "M020",
-    "agrees": true
+    "expected": "M020"
   },
-  "zip": {
-    "name": "wrong-checksum.zip",
-    "bytes": 8406895,
-    "sha256": "0c23a34fee318f3c312c0a9143d35eb355993368fdfe8640198ad78c7e99dbed",
-    "members": ["pak09_dir.vpk"]
-  }
+  "paths": ["models/heroes_wip/lash/materials/lash_glove.vmat_c"],
+  "downloads": [
+    {
+      "file": "LashGhostGauntlet_1.0.2/wrong-checksum/LashGhostGauntlet_1.0.2.zip",
+      "bytes": 3713336,
+      "sha256": "9ee812f6ce14cc65d6bf7525170efb9dcf3996cdb0678c759b7f6b20c2f3e6ef"
+    }
+  ],
+  "members": ["LashGhostGauntlet_1.0.2/CHANGELOG.md", "LashGhostGauntlet_1.0.2/README.md", "LashGhostGauntlet_1.0.2/README.txt", "LashGhostGauntlet_1.0.2/pak09_dir.vpk", "LashGhostGauntlet_1.0.2/previews/01-cover.png", "LashGhostGauntlet_1.0.2/previews/02-in-game-close.png", "LashGhostGauntlet_1.0.2/previews/03-in-game-turn.png"]
 }

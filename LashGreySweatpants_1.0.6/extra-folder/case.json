@@ -1,30 +1,34 @@
 {
-  "schema": "deadlock-mod-specimens.made/1",
+  "schema": "deadlock-mod-specimens.case/2",
   "id": "LashGreySweatpants_1.0.6/extra-folder",
-  "mod": "LashGreySweatpants_1.0.6",
+  "mods": ["LashGreySweatpants_1.0.6"],
   "group": "broken",
   "title": "The files sit one folder too deep",
   "truth": {
     "effect": "no-change",
     "fault": "path-depth",
-    "game": "No path matches one the game asks for.",
+    "also_wrong": [],
+    "game": "No path in the pak is one the game asks for.",
     "manager": "clean-up-and-install",
+    "also_fine": [],
+    "result": ["LashGreySweatpants_1.0.6"],
     "why": "Drop the first folder when the paths under it are ones the game has"
   },
   "hazard": null,
   "evidence": {
     "kind": "game",
-    "build": "6942",
-    "how": "these files were put in the game on build 6942. Lash stands there in his own clothes with his own gauntlet. Nothing of the skin shows."
+    "build": "6947",
+    "like": null,
+    "how": "This pak was put in the game on build 6947. Lash is in his own clothes with his own gauntlet. Nothing of the skin shows."
   },
   "made": {
     "from_sha256": "ec1b9e65b3a1ab3d702cbd221f3ee6db36f347afbc5b19e4658df5b3fce60c72",
-    "changed": "Put all 157 files inside a folder called addon.",
-    "command": "magician specimens --mod <release> --out DIR",
-    "version": "0.9.1"
+    "changed": "Put all 157 files of the pak inside a folder called citadel.",
+    "pak_sha256": "2ba3cfbcacbf75c9dd5737e34b040ba0b65740b0cbb1bc4e881f73f8969391a4",
+    "version": "0.10.0"
   },
   "magician": {
-    "build": "6942",
+    "build": "6947",
     "new_codes": [
       {
         "code": "M030",
@@ -40,13 +44,15 @@
       }
     ],
     "stops_with": null,
-    "expected": "M031",
-    "agrees": true
+    "expected": "M031"
   },
-  "zip": {
-    "name": "extra-folder.zip",
-    "bytes": 57093847,
-    "sha256": "ae6c8ddf5633d7e6081bdd0a3f130f0e263e2fa75bf0e0f3872d29d2b6389d96",
-    "members": ["pak10_dir.vpk"]
-  }
+  "paths": ["citadel/"],
+  "downloads": [
+    {
+      "file": "LashGreySweatpants_1.0.6/extra-folder/LashGreySweatpants_1.0.6.zip",
+      "bytes": 31915457,
+      "sha256": "e3b63d63e37cc6e4aeb3cf4c31d3702a0efad2f90be419d15d8c5457ccca2ed8"
+    }
+  ],
+  "members": ["LashGreySweatpants_1.0.6/CHANGELOG.md", "LashGreySweatpants_1.0.6/README.md", "LashGreySweatpants_1.0.6/README.txt", "LashGreySweatpants_1.0.6/pak10_dir.vpk", "LashGreySweatpants_1.0.6/previews/01-cover.jpg", "LashGreySweatpants_1.0.6/previews/02-standing.jpg", "LashGreySweatpants_1.0.6/previews/03-crouch.jpg", "LashGreySweatpants_1.0.6/previews/04-turned.jpg", "LashGreySweatpants_1.0.6/previews/05-glass-act.jpg", "LashGreySweatpants_1.0.6/previews/06-cold-shoulder.jpg", "LashGreySweatpants_1.0.6/previews/07-center-stage-studio.jpg", "LashGreySweatpants_1.0.6/previews/08-make-it-rain-studio.jpg", "LashGreySweatpants_1.0.6/previews/09-the-chair-studio.jpg", "LashGreySweatpants_1.0.6/previews/10-the-hold.jpg", "LashGreySweatpants_1.0.6/previews/11-the-hold-banner.jpg", "LashGreySweatpants_1.0.6/previews/12-center-stage-routine.jpg", "LashGreySweatpants_1.0.6/previews/13-make-it-rain-routine.jpg", "LashGreySweatpants_1.0.6/previews/14-the-chair-routine.jpg"]
 }

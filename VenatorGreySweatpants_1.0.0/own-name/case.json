@@ -1,30 +1,34 @@
 {
-  "schema": "deadlock-mod-specimens.made/1",
+  "schema": "deadlock-mod-specimens.case/2",
   "id": "VenatorGreySweatpants_1.0.0/own-name",
-  "mod": "VenatorGreySweatpants_1.0.0",
+  "mods": ["VenatorGreySweatpants_1.0.0"],
   "group": "broken",
   "title": "A pak that is not called pakNN_dir.vpk",
   "truth": {
     "effect": "no-change",
     "fault": "pak-name",
+    "also_wrong": [],
     "game": "The game mounts pak01_dir.vpk to pak99_dir.vpk from the addons folder and leaves every other name alone.",
     "manager": "clean-up-and-install",
+    "also_fine": [],
+    "result": ["VenatorGreySweatpants_1.0.0"],
     "why": "Give it a free number and it works"
   },
   "hazard": null,
   "evidence": {
     "kind": "format",
     "build": null,
-    "how": "it follows from how the files work."
+    "like": null,
+    "how": "It follows from how the files work. This pak was not looked at in game."
   },
   "made": {
     "from_sha256": "466dde60c6a6655f95c54c5d149f52fb83d84847a81e0ac3fee67ab07eae5a6f",
-    "changed": "Renamed pak16_dir.vpk to venatorgreysweatpants.vpk.",
-    "command": "magician specimens --mod <release> --out DIR",
-    "version": "0.9.1"
+    "changed": "Renamed pak16_dir.vpk to venatorgreysweatpants_dir.vpk.",
+    "pak_sha256": "dd65e505ee1ac37ff23e53f3e25111a93aa6182fe72115424ea181ca20b31ced",
+    "version": "0.10.0"
   },
   "magician": {
-    "build": "6942",
+    "build": "6947",
     "new_codes": [
       {
         "code": "M050",
@@ -32,13 +36,15 @@
       }
     ],
     "stops_with": null,
-    "expected": "M050",
-    "agrees": true
+    "expected": "M050"
   },
-  "zip": {
-    "name": "own-name.zip",
-    "bytes": 115646478,
-    "sha256": "ffc5b3dabfa51303ffc6e3858d176b9abe8658e6cecadaf9381840a9952920e9",
-    "members": ["venatorgreysweatpants.vpk"]
-  }
+  "paths": ["venatorgreysweatpants_dir.vpk"],
+  "downloads": [
+    {
+      "file": "VenatorGreySweatpants_1.0.0/own-name/VenatorGreySweatpants_1.0.0.zip",
+      "bytes": 66731161,
+      "sha256": "180f2302646b7153e310abf987900d5e4d0f96010833b9ae4ff4a0dade4e461b"
+    }
+  ],
+  "members": ["VenatorGreySweatpants_1.0.0/CHANGELOG.md", "VenatorGreySweatpants_1.0.0/README.md", "VenatorGreySweatpants_1.0.0/README.txt", "VenatorGreySweatpants_1.0.0/venatorgreysweatpants_dir.vpk", "VenatorGreySweatpants_1.0.0/previews/01-cover.jpg", "VenatorGreySweatpants_1.0.0/previews/02-ingame-run.jpg", "VenatorGreySweatpants_1.0.0/previews/03-checking-the-ash.jpg", "VenatorGreySweatpants_1.0.0/previews/04-ingame-ghost-gun.jpg", "VenatorGreySweatpants_1.0.0/previews/05-ingame-off-duty.jpg", "VenatorGreySweatpants_1.0.0/previews/06-ingame-knockback.jpg", "VenatorGreySweatpants_1.0.0/previews/07-ingame-crouched.jpg", "VenatorGreySweatpants_1.0.0/previews/08-ingame-weapon-swap.jpg", "VenatorGreySweatpants_1.0.0/previews/09-sacred-heart.jpg", "VenatorGreySweatpants_1.0.0/previews/10-holy-card.jpg", "VenatorGreySweatpants_1.0.0/previews/11-chapel.jpg", "VenatorGreySweatpants_1.0.0/previews/12-ingame-hero-select.jpg", "VenatorGreySweatpants_1.0.0/previews/13-ingame-back.jpg"]
 }

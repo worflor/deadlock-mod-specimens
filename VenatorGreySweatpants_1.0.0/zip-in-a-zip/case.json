@@ -1,39 +1,45 @@
 {
-  "schema": "deadlock-mod-specimens.made/1",
+  "schema": "deadlock-mod-specimens.case/2",
   "id": "VenatorGreySweatpants_1.0.0/zip-in-a-zip",
-  "mod": "VenatorGreySweatpants_1.0.0",
-  "group": "archives",
+  "mods": ["VenatorGreySweatpants_1.0.0"],
+  "group": "downloads",
   "title": "The mod in a zip inside the zip",
   "truth": {
     "effect": "as-made",
     "fault": "zip-in-a-zip",
+    "also_wrong": [],
     "game": "The pak is a normal one.",
     "manager": "clean-up-and-install",
+    "also_fine": ["install-with-warning"],
+    "result": ["VenatorGreySweatpants_1.0.0"],
     "why": "Open one zip further and no more, with the same limits on size as the first"
   },
   "hazard": null,
   "evidence": {
-    "kind": "game-alike",
+    "kind": "format",
     "build": null,
-    "how": "seen in game with another mod that had the same done to it."
+    "like": null,
+    "how": "It follows from how the files work. This pak was not looked at in game."
   },
   "made": {
     "from_sha256": "466dde60c6a6655f95c54c5d149f52fb83d84847a81e0ac3fee67ab07eae5a6f",
-    "changed": "Put the download in a second zip.",
-    "command": "magician specimens --mod <release> --out DIR",
-    "version": "0.9.1"
+    "changed": "Put the whole download in a second zip.",
+    "pak_sha256": "dd65e505ee1ac37ff23e53f3e25111a93aa6182fe72115424ea181ca20b31ced",
+    "version": "0.10.0"
   },
   "magician": {
-    "build": "6942",
+    "build": "6947",
     "new_codes": [],
     "stops_with": null,
-    "expected": null,
-    "agrees": true
+    "expected": null
   },
-  "zip": {
-    "name": "zip-in-a-zip.zip",
-    "bytes": 115646614,
-    "sha256": "e157746fa0e86c030f733af20ec4d1ec1fa4cbf97647a62f0a5182c38a5111dd",
-    "members": ["VenatorGreySweatpants_1.0.0.zip"]
-  }
+  "paths": ["VenatorGreySweatpants_1.0.0.zip"],
+  "downloads": [
+    {
+      "file": "VenatorGreySweatpants_1.0.0/zip-in-a-zip/VenatorGreySweatpants_1.0.0.zip",
+      "bytes": 66731289,
+      "sha256": "f5e2dfb8fe666dd8e7b6f10b3196d0594cbf4ce445b163f6ca08024c5f9c61d2"
+    }
+  ],
+  "members": ["VenatorGreySweatpants_1.0.0.zip"]
 }

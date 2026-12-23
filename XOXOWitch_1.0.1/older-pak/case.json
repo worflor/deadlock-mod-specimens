@@ -1,0 +1,45 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "XOXOWitch_1.0.1/older-pak",
+  "mods": ["XOXOWitch_1.0.1"],
+  "group": "harmless",
+  "title": "A pak in the older VPK format",
+  "truth": {
+    "effect": "as-made",
+    "fault": null,
+    "also_wrong": [],
+    "game": "The game reads both versions.",
+    "manager": "install",
+    "also_fine": [],
+    "result": ["XOXOWitch_1.0.1"],
+    "why": "Nothing is wrong with it"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "game-alike",
+    "build": "6947",
+    "like": "OfficialLightStick_1.0.0/older-pak",
+    "how": "Another mod with the same done to it, OfficialLightStick_1.0.0/older-pak, was looked at on build 6947. The light stick is in his hand and lights up when he fires. It has another of its colours, which it draws at random. The same as the release. This pak was not looked at."
+  },
+  "made": {
+    "from_sha256": "57b358ffa2843daf995ae756b09029ea499c564f9cebf8fe0a4ca7d9473a3e9e",
+    "changed": "Wrote the pak again as VPK version 1, which has a header of 12 bytes. Version 2 has 28.",
+    "pak_sha256": "0f75257aa409773c6c751c774026fa372bdecef251dfadda3abfde298ee70693",
+    "version": "0.10.0"
+  },
+  "magician": {
+    "build": "6947",
+    "new_codes": [],
+    "stops_with": null,
+    "expected": null
+  },
+  "paths": ["pak14_dir.vpk"],
+  "downloads": [
+    {
+      "file": "XOXOWitch_1.0.1/older-pak/XOXOWitch_1.0.1.zip",
+      "bytes": 26355168,
+      "sha256": "006c833ceb89d36251da2de8c782aded088932fb5b97843742b96322b923bc4e"
+    }
+  ],
+  "members": ["XOXOWitch_1.0.1/CHANGELOG.md", "XOXOWitch_1.0.1/README.md", "XOXOWitch_1.0.1/README.txt", "XOXOWitch_1.0.1/pak14_dir.vpk", "XOXOWitch_1.0.1/previews/01-cover.jpg", "XOXOWitch_1.0.1/previews/02-in-game-reload.jpg", "XOXOWitch_1.0.1/previews/03-in-game-fight.jpg", "XOXOWitch_1.0.1/previews/04-park-bench.jpg"]
+}

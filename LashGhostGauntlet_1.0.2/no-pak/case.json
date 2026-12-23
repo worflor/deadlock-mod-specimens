@@ -1,0 +1,45 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "LashGhostGauntlet_1.0.2/no-pak",
+  "mods": ["LashGhostGauntlet_1.0.2"],
+  "group": "downloads",
+  "title": "A download with everything but the mod",
+  "truth": {
+    "effect": "no-change",
+    "fault": "no-pak",
+    "also_wrong": [],
+    "game": "There is nothing for it to read.",
+    "manager": "refuse",
+    "also_fine": [],
+    "result": null,
+    "why": "Say that the download holds no mod, and don't list it as installed"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "format",
+    "build": null,
+    "like": null,
+    "how": "It follows from how the files work. This pak was not looked at in game."
+  },
+  "made": {
+    "from_sha256": "106aaa7ca18601fd682e5dc3c23643cd417875d61dc294dd325d8297d35e4bf5",
+    "changed": "Took pak09_dir.vpk out of the zip and left the rest.",
+    "pak_sha256": null,
+    "version": "0.10.0"
+  },
+  "magician": {
+    "build": "6947",
+    "new_codes": [],
+    "stops_with": null,
+    "expected": null
+  },
+  "paths": ["pak09_dir.vpk"],
+  "downloads": [
+    {
+      "file": "LashGhostGauntlet_1.0.2/no-pak/LashGhostGauntlet_1.0.2.zip",
+      "bytes": 2677140,
+      "sha256": "a1fed20baf79cdc1c2846a10b1693e2f17370c8e6e3f5bacd6058ccf67489c2f"
+    }
+  ],
+  "members": ["LashGhostGauntlet_1.0.2/CHANGELOG.md", "LashGhostGauntlet_1.0.2/README.md", "LashGhostGauntlet_1.0.2/README.txt", "LashGhostGauntlet_1.0.2/previews/01-cover.png", "LashGhostGauntlet_1.0.2/previews/02-in-game-close.png", "LashGhostGauntlet_1.0.2/previews/03-in-game-turn.png"]
+}

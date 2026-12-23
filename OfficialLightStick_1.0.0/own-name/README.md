@@ -2,10 +2,10 @@
 
 **What was done to it:** Renamed pak17_dir.vpk to officiallightstick.vpk.
 
-**In game:** the game looks as if the mod were not there. The game mounts pak01_dir.vpk to pak99_dir.vpk from the addons folder and leaves every other name alone.
+**In game:** The game looks as if the mod were not there. The game mounts pak01_dir.vpk to pak99_dir.vpk from the addons folder and leaves every other name alone.
 
-**A mod manager should:** clean up and install. Give it a free number and it works.
+**A mod manager should** clean it up and install it. Give it a free number and it works.
 
-**How we know:** it follows from how the files work.
+**How we know:** It follows from how the files work. This pak was not looked at in game.
 
-**What Magician says:** It says M050.
+**What Magician's linter says:** It reports M050.

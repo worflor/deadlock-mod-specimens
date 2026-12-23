@@ -1,11 +1,11 @@
-# LoopsViscous_1.0.3: A material whose texture was left out
+# LoopsViscous_1.0.3: A material whose colour texture was left out
 
-**What was done to it:** Took out materials/loops_viscous/fx/milk_fx_normal_png_cbf710f7.vtex_c, which materials/particle/abilities/viscous/viscous_base_projectile.vmat_c and 3 more ask for.
+**What was done to it:** Took out models/heroes_staging/viscous/materials/loops_kit_color_png_be19d204.vtex_c, which models/heroes_staging/viscous/materials/loops_kit.vmat_c asks for.
 
-**In game:** something is drawn or heard, and it is wrong. The material loads and its texture does not.
+**In game:** Something is drawn, and it is wrong. The material loads and its texture does not. What it covers is drawn wrong or not at all.
 
-**A mod manager should:** refuse. A piece is missing, and only the maker has it.
+**A mod manager should** install it with a warning. It can also refuse it. The rest of the mod works, and only its maker has the missing piece. A strict tool can refuse it.
 
-**How we know:** seen in game with another mod that had the same done to it.
+**How we know:** This pak was put in the game on build 6947. The collar of the helmet, the gloves and the cuffs are bright pink and black. The rest of the skin is as it was made.
 
-**What Magician says:** It says M030.
+**What Magician's linter says:** It reports M030.

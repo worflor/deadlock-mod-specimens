@@ -1,39 +1,45 @@
 {
-  "schema": "deadlock-mod-specimens.made/1",
+  "schema": "deadlock-mod-specimens.case/2",
   "id": "XOXOWitch_1.0.1/symbolic-link",
-  "mod": "XOXOWitch_1.0.1",
-  "group": "archives",
+  "mods": ["XOXOWitch_1.0.1"],
+  "group": "downloads",
   "title": "A zip with a link in it",
   "truth": {
     "effect": "as-made",
     "fault": "unsafe-path",
-    "game": "The game only ever sees the pak, which is a normal one.",
+    "also_wrong": [],
+    "game": "The pak is a normal one.",
     "manager": "refuse",
+    "also_fine": ["clean-up-and-install", "install-with-warning"],
+    "result": ["XOXOWitch_1.0.1"],
     "why": "A mod has no use for a link. A tool that makes it and then writes through it leaves the folder"
   },
   "hazard": null,
   "evidence": {
     "kind": "format",
     "build": null,
-    "how": "it follows from how the files work."
+    "like": null,
+    "how": "It follows from how the files work. This pak was not looked at in game."
   },
   "made": {
     "from_sha256": "57b358ffa2843daf995ae756b09029ea499c564f9cebf8fe0a4ca7d9473a3e9e",
-    "changed": "Added a link named latest that points at the folder above.",
-    "command": "magician specimens --mod <release> --out DIR",
-    "version": "0.9.1"
+    "changed": "Added a link named XOXOWitch_1.0.1/current that leads to ../.. and so out of the folder.",
+    "pak_sha256": "eee01614e6ced1c0987ec1f2857ac2a47d7d207f964d95865d59203d557468fc",
+    "version": "0.10.0"
   },
   "magician": {
-    "build": "6942",
+    "build": "6947",
     "new_codes": [],
     "stops_with": null,
-    "expected": null,
-    "agrees": true
+    "expected": null
   },
-  "zip": {
-    "name": "symbolic-link.zip",
-    "bytes": 61502440,
-    "sha256": "55ecdb0d6a84b886e169812f41a97c026de2604746df07773a0bc421a6e44850",
-    "members": ["pak14_dir.vpk", "latest"]
-  }
+  "paths": ["XOXOWitch_1.0.1/current"],
+  "downloads": [
+    {
+      "file": "XOXOWitch_1.0.1/symbolic-link/XOXOWitch_1.0.1.zip",
+      "bytes": 26355302,
+      "sha256": "a0d8a2110bca692f0b5356bf8efd667626cad7f5914b2db1f5ccb9fa4270d5ae"
+    }
+  ],
+  "members": ["XOXOWitch_1.0.1/CHANGELOG.md", "XOXOWitch_1.0.1/README.md", "XOXOWitch_1.0.1/README.txt", "XOXOWitch_1.0.1/pak14_dir.vpk", "XOXOWitch_1.0.1/previews/01-cover.jpg", "XOXOWitch_1.0.1/previews/02-in-game-reload.jpg", "XOXOWitch_1.0.1/previews/03-in-game-fight.jpg", "XOXOWitch_1.0.1/previews/04-park-bench.jpg", "XOXOWitch_1.0.1/current"]
 }

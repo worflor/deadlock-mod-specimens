@@ -1,0 +1,45 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "LoopsViscous_1.0.3/older-pak",
+  "mods": ["LoopsViscous_1.0.3"],
+  "group": "harmless",
+  "title": "A pak in the older VPK format",
+  "truth": {
+    "effect": "as-made",
+    "fault": null,
+    "also_wrong": [],
+    "game": "The game reads both versions.",
+    "manager": "install",
+    "also_fine": [],
+    "result": ["LoopsViscous_1.0.3"],
+    "why": "Nothing is wrong with it"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "game-alike",
+    "build": "6947",
+    "like": "OfficialLightStick_1.0.0/older-pak",
+    "how": "Another mod with the same done to it, OfficialLightStick_1.0.0/older-pak, was looked at on build 6947. The light stick is in his hand and lights up when he fires. It has another of its colours, which it draws at random. The same as the release. This pak was not looked at."
+  },
+  "made": {
+    "from_sha256": "feea88a21de7c09e1dd6ee7c7be2ffee60d0e0de1537317e2622a4404d6f6372",
+    "changed": "Wrote the pak again as VPK version 1, which has a header of 12 bytes. Version 2 has 28.",
+    "pak_sha256": "df734e237be01917a033e6366063e15ab633e2a48af0297d0f419b2898721ebd",
+    "version": "0.10.0"
+  },
+  "magician": {
+    "build": "6947",
+    "new_codes": [],
+    "stops_with": null,
+    "expected": null
+  },
+  "paths": ["pak20_dir.vpk"],
+  "downloads": [
+    {
+      "file": "LoopsViscous_1.0.3/older-pak/LoopsViscous_1.0.3.zip",
+      "bytes": 55554127,
+      "sha256": "f6111958419a9c10a379b19dd0045319f17e566681fa617f949cbf2bbf8bc64c"
+    }
+  ],
+  "members": ["LoopsViscous_1.0.3/CHANGELOG.md", "LoopsViscous_1.0.3/README.md", "LoopsViscous_1.0.3/README.txt", "LoopsViscous_1.0.3/hero-page-scene.vpk", "LoopsViscous_1.0.3/pak20_dir.vpk", "LoopsViscous_1.0.3/previews/01-cover.jpg", "LoopsViscous_1.0.3/previews/02-the-cat.png", "LoopsViscous_1.0.3/previews/03-viscous-hero.png", "LoopsViscous_1.0.3/previews/04-puddle-punch.png", "LoopsViscous_1.0.3/previews/05-splatter.png", "LoopsViscous_1.0.3/previews/06-cube.png", "LoopsViscous_1.0.3/previews/07-goo-ball.png", "LoopsViscous_1.0.3/previews/08-hud-portrait.png"]
+}

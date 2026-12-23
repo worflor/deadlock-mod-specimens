@@ -1,30 +1,34 @@
 {
-  "schema": "deadlock-mod-specimens.made/1",
+  "schema": "deadlock-mod-specimens.case/2",
   "id": "LashGreySweatpants_1.0.6/old-outline-name",
-  "mod": "LashGreySweatpants_1.0.6",
+  "mods": ["LashGreySweatpants_1.0.6"],
   "group": "broken",
-  "title": "A material that worked before build 6909",
+  "title": "A mod that nobody updated for build 6909",
   "truth": {
     "effect": "looks-wrong",
     "fault": "outdated-material",
-    "game": "The game no longer reads the old name, and draws the outlines in its own near-black. The rest of the mod still works.",
+    "also_wrong": [],
+    "game": "The game no longer reads the old name, and draws the outlines in its own near-black. The rest of the mod works.",
     "manager": "install-with-warning",
-    "why": "It is still worth wearing. Say that an update broke a colour, and look for a newer version"
+    "also_fine": [],
+    "result": ["LashGreySweatpants_1.0.6/old-outline-name"],
+    "why": "It is still worth wearing. Say that a game update broke part of its look, and look for a newer version"
   },
   "hazard": null,
   "evidence": {
-    "kind": "game-alike",
-    "build": null,
-    "how": "seen in game with another mod that had the same done to it."
+    "kind": "game",
+    "build": "6947",
+    "like": null,
+    "how": "This pak was put in the game on build 6947. The skin shows, and at a glance nothing is different. Up close, the thin line around his trousers is black, where the released skin draws it rust brown."
   },
   "made": {
     "from_sha256": "ec1b9e65b3a1ab3d702cbd221f3ee6db36f347afbc5b19e4658df5b3fce60c72",
     "changed": "In 5 materials, materials/lash_grey_sweatpants/ghost_frame.vmat_c the first, gave the outline's colour the name it had before build 6909: g_vSolidOutlineTint, now g_vSolidOutlineTint1.",
-    "command": "magician specimens --mod <release> --out DIR",
-    "version": "0.9.1"
+    "pak_sha256": "5e06bb26d5d68596df70e385bbdce5625ee1a7bf66b9a70cc6767325e25e7e6d",
+    "version": "0.10.0"
   },
   "magician": {
-    "build": "6942",
+    "build": "6947",
     "new_codes": [
       {
         "code": "M150",
@@ -32,13 +36,15 @@
       }
     ],
     "stops_with": null,
-    "expected": "M150",
-    "agrees": true
+    "expected": "M150"
   },
-  "zip": {
-    "name": "old-outline-name.zip",
-    "bytes": 57099725,
-    "sha256": "b8be01c6d6ceb5ad8c2b7faa04fcc026e39b58f1d4a7d06eb1e9a341ac68ce45",
-    "members": ["pak10_dir.vpk"]
-  }
+  "paths": ["materials/lash_grey_sweatpants/ghost_frame.vmat_c", "materials/lash_grey_sweatpants/ghost_glass.vmat_c", "materials/lash_grey_sweatpants/lash_body_ext.vmat_c", "materials/lash_grey_sweatpants/warmups.vmat_c", "materials/lash_grey_sweatpants/warmups_trim.vmat_c"],
+  "downloads": [
+    {
+      "file": "LashGreySweatpants_1.0.6/old-outline-name/LashGreySweatpants_1.0.6.zip",
+      "bytes": 31915798,
+      "sha256": "f28d9b3e0663adbdcd5209a1202dbc5a6b13f2e0381d879683b95d4e97e43274"
+    }
+  ],
+  "members": ["LashGreySweatpants_1.0.6/CHANGELOG.md", "LashGreySweatpants_1.0.6/README.md", "LashGreySweatpants_1.0.6/README.txt", "LashGreySweatpants_1.0.6/pak10_dir.vpk", "LashGreySweatpants_1.0.6/previews/01-cover.jpg", "LashGreySweatpants_1.0.6/previews/02-standing.jpg", "LashGreySweatpants_1.0.6/previews/03-crouch.jpg", "LashGreySweatpants_1.0.6/previews/04-turned.jpg", "LashGreySweatpants_1.0.6/previews/05-glass-act.jpg", "LashGreySweatpants_1.0.6/previews/06-cold-shoulder.jpg", "LashGreySweatpants_1.0.6/previews/07-center-stage-studio.jpg", "LashGreySweatpants_1.0.6/previews/08-make-it-rain-studio.jpg", "LashGreySweatpants_1.0.6/previews/09-the-chair-studio.jpg", "LashGreySweatpants_1.0.6/previews/10-the-hold.jpg", "LashGreySweatpants_1.0.6/previews/11-the-hold-banner.jpg", "LashGreySweatpants_1.0.6/previews/12-center-stage-routine.jpg", "LashGreySweatpants_1.0.6/previews/13-make-it-rain-routine.jpg", "LashGreySweatpants_1.0.6/previews/14-the-chair-routine.jpg"]
 }

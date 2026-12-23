@@ -1,30 +1,34 @@
 {
-  "schema": "deadlock-mod-specimens.made/1",
+  "schema": "deadlock-mod-specimens.case/2",
   "id": "XOXOWitch_1.0.1/not-compiled",
-  "mod": "XOXOWitch_1.0.1",
+  "mods": ["XOXOWitch_1.0.1"],
   "group": "broken",
-  "title": "A file under its source name",
+  "title": "A file without the _c at the end of its name",
   "truth": {
     "effect": "partly",
     "fault": "not-compiled",
-    "game": "The game asks for the compiled file and never looks at this name. It shows its own there, and the rest of the mod works.",
-    "manager": "refuse",
-    "why": "The game can't use a file under this name, and a real source file under it would need its maker to compile it"
+    "also_wrong": [],
+    "game": "The game asks for the name with _c and never looks at this one. It shows its own file there, and the rest of the mod works.",
+    "manager": "clean-up-and-install",
+    "also_fine": ["install-with-warning"],
+    "result": ["XOXOWitch_1.0.1"],
+    "why": "Its bytes are a compiled file, so the _c is all it lacks. Had they been a source file, only its maker could compile it"
   },
   "hazard": null,
   "evidence": {
     "kind": "game",
     "build": "6942",
-    "how": "these files were put in the game on build 6942. The witch is the game's own, with her cup of coffee where the phone should be. Her shots are still the skin's pink ones."
+    "like": null,
+    "how": "This pak was put in the game on build 6942. The witch is the game's own, with her cup of coffee where the phone should be. Her shots are still the skin's pink ones."
   },
   "made": {
     "from_sha256": "57b358ffa2843daf995ae756b09029ea499c564f9cebf8fe0a4ca7d9473a3e9e",
     "changed": "Renamed models/heroes_wip/baba/baba.vmdl_c to models/heroes_wip/baba/baba.vmdl.",
-    "command": "magician specimens --mod <release> --out DIR",
-    "version": "0.9.1"
+    "pak_sha256": "7b7df869475c2f02015bc32e0e5e6457b9a59eb83bd4e599607775164178098d",
+    "version": "0.10.0"
   },
   "magician": {
-    "build": "6942",
+    "build": "6947",
     "new_codes": [
       {
         "code": "M010",
@@ -36,13 +40,15 @@
       }
     ],
     "stops_with": null,
-    "expected": "M010",
-    "agrees": true
+    "expected": "M010"
   },
-  "zip": {
-    "name": "not-compiled.zip",
-    "bytes": 61502348,
-    "sha256": "7ca13a416eb2b72ab06e08836d3331f9b9d8b82adbdf3938c296f737f8c34df1",
-    "members": ["pak14_dir.vpk"]
-  }
+  "paths": ["models/heroes_wip/baba/baba.vmdl"],
+  "downloads": [
+    {
+      "file": "XOXOWitch_1.0.1/not-compiled/XOXOWitch_1.0.1.zip",
+      "bytes": 26355175,
+      "sha256": "5ff68f57891bb4d0cb8316e0902771670d213aa2c3ee9de16f67dce6a65ad9d4"
+    }
+  ],
+  "members": ["XOXOWitch_1.0.1/CHANGELOG.md", "XOXOWitch_1.0.1/README.md", "XOXOWitch_1.0.1/README.txt", "XOXOWitch_1.0.1/pak14_dir.vpk", "XOXOWitch_1.0.1/previews/01-cover.jpg", "XOXOWitch_1.0.1/previews/02-in-game-reload.jpg", "XOXOWitch_1.0.1/previews/03-in-game-fight.jpg", "XOXOWitch_1.0.1/previews/04-park-bench.jpg"]
 }

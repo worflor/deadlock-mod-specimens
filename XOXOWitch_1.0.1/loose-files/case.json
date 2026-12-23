@@ -1,39 +1,45 @@
 {
-  "schema": "deadlock-mod-specimens.made/1",
+  "schema": "deadlock-mod-specimens.case/2",
   "id": "XOXOWitch_1.0.1/loose-files",
-  "mod": "XOXOWitch_1.0.1",
-  "group": "archives",
+  "mods": ["XOXOWitch_1.0.1"],
+  "group": "downloads",
   "title": "The mod's files, never packed",
   "truth": {
-    "effect": "as-made",
+    "effect": "no-change",
     "fault": "loose-files",
-    "game": "Packed as a pak, it is a normal mod.",
+    "also_wrong": [],
+    "game": "The game reads paks from the addons folder. Packed as one, it is a normal mod.",
     "manager": "clean-up-and-install",
+    "also_fine": [],
+    "result": ["XOXOWitch_1.0.1"],
     "why": "Folders such as models, materials and panorama with files that end in _c are a mod somebody forgot to pack. Pack them"
   },
   "hazard": null,
   "evidence": {
     "kind": "format",
     "build": null,
-    "how": "it follows from how the files work."
+    "like": null,
+    "how": "It follows from how the files work. This pak was not looked at in game."
   },
   "made": {
     "from_sha256": "57b358ffa2843daf995ae756b09029ea499c564f9cebf8fe0a4ca7d9473a3e9e",
-    "changed": "Put its 137 files in the zip as they are, with no pak.",
-    "command": "magician specimens --mod <release> --out DIR",
-    "version": "0.9.1"
+    "changed": "Put the pak's 137 files in the zip as they are, with no pak.",
+    "pak_sha256": null,
+    "version": "0.10.0"
   },
   "magician": {
-    "build": "6942",
+    "build": "6947",
     "new_codes": [],
     "stops_with": null,
-    "expected": null,
-    "agrees": true
+    "expected": null
   },
-  "zip": {
-    "name": "loose-files.zip",
-    "bytes": 56732905,
-    "sha256": "5478f3fdd4f1c2b2a4bf5d248f4da2d8827d100d75bde8c6b28428639506642a",
-    "members": ["137 files"]
-  }
+  "paths": [],
+  "downloads": [
+    {
+      "file": "XOXOWitch_1.0.1/loose-files/XOXOWitch_1.0.1.zip",
+      "bytes": 26336912,
+      "sha256": "6cf01cba133b83ad1b51bf9bbe94519e613b6d7cfe68322f0b0e1fd2da3c4814"
+    }
+  ],
+  "members": ["144 files"]
 }

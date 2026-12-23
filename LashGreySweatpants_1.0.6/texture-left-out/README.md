@@ -1,11 +1,11 @@
-# LashGreySweatpants_1.0.6: A material whose texture was left out
+# LashGreySweatpants_1.0.6: A material whose colour texture was left out
 
-**What was done to it:** Took out materials/lash_sweats_spectral/construct_wire_png_924dab9c.vtex_c, which materials/particle/cables/lash_cable_material.vmat_c and 1 more ask for.
+**What was done to it:** Took out materials/lash_grey_sweatpants/lash_body_ext_color_png_231638e9.vtex_c, which materials/lash_grey_sweatpants/lash_body_ext.vmat_c asks for.
 
-**In game:** something is drawn or heard, and it is wrong. The material loads and its texture does not.
+**In game:** Something is drawn, and it is wrong. The material loads and its texture does not. What it covers is drawn wrong or not at all.
 
-**A mod manager should:** refuse. A piece is missing, and only the maker has it.
+**A mod manager should** install it with a warning. It can also refuse it. The rest of the mod works, and only its maker has the missing piece. A strict tool can refuse it.
 
-**How we know:** seen in game with another mod that had the same done to it.
+**How we know:** This pak was put in the game on build 6947. A strip of bright pink and black shows above the waistband at the back, where the skin should be. The rest of him is as it was made. The game's log says the file was not found.
 
-**What Magician says:** It says M030.
+**What Magician's linter says:** It reports M030.

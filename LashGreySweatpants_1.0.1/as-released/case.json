@@ -1,39 +1,62 @@
 {
-  "schema": "deadlock-mod-specimens.made/1",
+  "schema": "deadlock-mod-specimens.case/2",
   "id": "LashGreySweatpants_1.0.1/as-released",
-  "mod": "LashGreySweatpants_1.0.1",
+  "mods": ["LashGreySweatpants_1.0.1"],
   "group": "broken",
-  "title": "A release that a game update broke",
+  "title": "A release that a game update broke part of",
   "truth": {
     "effect": "looks-wrong",
     "fault": "outdated-material",
-    "game": "The game no longer reads a name that its materials use, and falls back to a value of its own. The rest still works.",
+    "also_wrong": [],
+    "game": "The game no longer reads a name that its materials use, and falls back to a value of its own. The rest of the mod works.",
     "manager": "install-with-warning",
-    "why": "It is still worth wearing. Say that an update broke a colour, and look for a newer version"
+    "also_fine": [],
+    "result": ["LashGreySweatpants_1.0.1"],
+    "why": "It is still worth wearing. Say that a game update broke part of its look, and look for a newer version"
   },
   "hazard": null,
   "evidence": {
-    "kind": "game-alike",
-    "build": null,
-    "how": "seen in game on mods made before the same update."
+    "kind": "game",
+    "build": "6947",
+    "like": null,
+    "how": "This pak was put in the game on build 6947. The skin shows. The thin lines on his trousers are black, where 1.0.6 draws them rust brown."
   },
   "made": {
     "from_sha256": "415eddd964ca73d0ddb450605e0edc2d6cbdd29c2567bcabf02016685232dfff",
-    "changed": "Nothing. This is a real release, and it worked until the game changed.",
-    "command": "magician specimens --mod <release> --out DIR",
-    "version": "0.9.1"
+    "changed": "Nothing. This is a real release. 5 of its materials set g_bApplyTintToVertexColors (now g_bApplyTintToVertexColors1), g_fSolidOutlineVertexColorTint (now g_fSolidOutlineVertexColorTint1), g_flSelfIllumFresnelMaskExponent (now g_flSelfIllumFresnelMaskExponent1), g_vSolidOutlineTint (now g_vSolidOutlineTint1).",
+    "pak_sha256": "4bcf6e7912355358abc9d4caefc1e10e61c5b1a18a1c525a83a212deeb213be6",
+    "version": "0.10.0"
   },
   "magician": {
-    "build": "6942",
-    "new_codes": [],
+    "build": "6947",
+    "new_codes": [
+      {
+        "code": "M060",
+        "severity": "info"
+      },
+      {
+        "code": "M091",
+        "severity": "info"
+      },
+      {
+        "code": "M150",
+        "severity": "warn"
+      },
+      {
+        "code": "M172",
+        "severity": "warn"
+      }
+    ],
     "stops_with": null,
-    "expected": null,
-    "agrees": true
+    "expected": "M150"
   },
-  "zip": {
-    "name": "as-released.zip",
-    "bytes": 48227908,
-    "sha256": "01a821012b0f89bcd50026d86cb4049bbdc862ac91532f5d7efa9b0372ffa32c",
-    "members": ["pak10_dir.vpk"]
-  }
+  "paths": ["materials/lash_grey_sweatpants/ghost_frame.vmat_c", "materials/lash_grey_sweatpants/ghost_glass.vmat_c", "materials/lash_grey_sweatpants/lash_body_ext.vmat_c", "materials/lash_grey_sweatpants/warmups.vmat_c", "models/abilities/materials/lash_whip.vmat_c"],
+  "downloads": [
+    {
+      "file": "LashGreySweatpants_1.0.1/as-released/LashGreySweatpants_1.0.1.zip",
+      "bytes": 23180417,
+      "sha256": "415eddd964ca73d0ddb450605e0edc2d6cbdd29c2567bcabf02016685232dfff"
+    }
+  ],
+  "members": ["LashGreySweatpants_1.0.1/CHANGELOG.md", "LashGreySweatpants_1.0.1/README.md", "LashGreySweatpants_1.0.1/README.txt", "LashGreySweatpants_1.0.1/SHA256SUMS.txt", "LashGreySweatpants_1.0.1/files/0000-lash-grey-sweatpants/pak10_dir.vpk", "LashGreySweatpants_1.0.1/mod-interchange.json", "LashGreySweatpants_1.0.1/mod.config.json", "LashGreySweatpants_1.0.1/previews/crouch.jpg", "LashGreySweatpants_1.0.1/previews/standing.jpg", "LashGreySweatpants_1.0.1/previews/turned.jpg"]
 }

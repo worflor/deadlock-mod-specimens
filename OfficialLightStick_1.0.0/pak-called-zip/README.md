@@ -1,11 +1,11 @@
 # OfficialLightStick_1.0.0: A pak with .zip for its extension
 
-**What was done to it:** Gave pak17_dir.vpk the name of a zip. There is no archive.
+**What was done to it:** Gave pak17_dir.vpk the name of a zip. There is no zip around it.
 
-**In game:** the mod shows as its maker meant. The pak is a normal one once it has its name back.
+**In game:** The mod shows as its maker meant. The pak is a normal one once it has its name back.
 
-**A mod manager should:** clean up and install. Read the first four bytes. A VPK starts 34 12 AA 55 and a zip starts PK.
+**A mod manager should** clean it up and install it. It can also install it with a warning. Read the first four bytes. A VPK starts 34 12 AA 55 and a zip starts PK.
 
-**How we know:** seen in game with another mod that had the same done to it.
+**How we know:** It follows from how the files work. This pak was not looked at in game.
 
-**What Magician says:** This is not a matter for its linter.
+**What Magician's linter says:** It has nothing to add.

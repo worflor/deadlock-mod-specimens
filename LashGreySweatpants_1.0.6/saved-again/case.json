@@ -1,0 +1,45 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "LashGreySweatpants_1.0.6/saved-again",
+  "mods": ["LashGreySweatpants_1.0.6"],
+  "group": "harmless",
+  "title": "Files saved again with nothing changed",
+  "truth": {
+    "effect": "as-made",
+    "fault": null,
+    "also_wrong": [],
+    "game": "The game reads the same values from them.",
+    "manager": "install",
+    "also_fine": [],
+    "result": ["LashGreySweatpants_1.0.6/saved-again"],
+    "why": "Other bytes are not another mod. Compare what is in a file before saying that it changed"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "game-alike",
+    "build": "6947",
+    "like": "XOXOWitch_1.0.1/saved-again",
+    "how": "Another mod with the same done to it, XOXOWitch_1.0.1/saved-again, was looked at on build 6947. The witch on her bench, from four sides. The same as the release. This pak was not looked at."
+  },
+  "made": {
+    "from_sha256": "ec1b9e65b3a1ab3d702cbd221f3ee6db36f347afbc5b19e4658df5b3fce60c72",
+    "changed": "Saved materials/lash_grey_sweatpants/ghost_frame.vmat_c, particles/abilities/lash/final_strike_impact.vpcf_c again with the same values. The bytes differ and nothing else does.",
+    "pak_sha256": "bcfd783cc7c0995eb5028f015e8620cda3cfef67123f7de2bfd2761a8fbeb492",
+    "version": "0.10.0"
+  },
+  "magician": {
+    "build": "6947",
+    "new_codes": [],
+    "stops_with": null,
+    "expected": null
+  },
+  "paths": ["materials/lash_grey_sweatpants/ghost_frame.vmat_c", "particles/abilities/lash/final_strike_impact.vpcf_c"],
+  "downloads": [
+    {
+      "file": "LashGreySweatpants_1.0.6/saved-again/LashGreySweatpants_1.0.6.zip",
+      "bytes": 31915639,
+      "sha256": "88576ac84cd74695c015260651a59810bb77f81f9cc394dee306a6c05c2bfad2"
+    }
+  ],
+  "members": ["LashGreySweatpants_1.0.6/CHANGELOG.md", "LashGreySweatpants_1.0.6/README.md", "LashGreySweatpants_1.0.6/README.txt", "LashGreySweatpants_1.0.6/pak10_dir.vpk", "LashGreySweatpants_1.0.6/previews/01-cover.jpg", "LashGreySweatpants_1.0.6/previews/02-standing.jpg", "LashGreySweatpants_1.0.6/previews/03-crouch.jpg", "LashGreySweatpants_1.0.6/previews/04-turned.jpg", "LashGreySweatpants_1.0.6/previews/05-glass-act.jpg", "LashGreySweatpants_1.0.6/previews/06-cold-shoulder.jpg", "LashGreySweatpants_1.0.6/previews/07-center-stage-studio.jpg", "LashGreySweatpants_1.0.6/previews/08-make-it-rain-studio.jpg", "LashGreySweatpants_1.0.6/previews/09-the-chair-studio.jpg", "LashGreySweatpants_1.0.6/previews/10-the-hold.jpg", "LashGreySweatpants_1.0.6/previews/11-the-hold-banner.jpg", "LashGreySweatpants_1.0.6/previews/12-center-stage-routine.jpg", "LashGreySweatpants_1.0.6/previews/13-make-it-rain-routine.jpg", "LashGreySweatpants_1.0.6/previews/14-the-chair-routine.jpg"]
+}

@@ -1,39 +1,45 @@
 {
-  "schema": "deadlock-mod-specimens.made/1",
+  "schema": "deadlock-mod-specimens.case/2",
   "id": "VenatorGreySweatpants_1.0.0/absolute-path",
-  "mod": "VenatorGreySweatpants_1.0.0",
-  "group": "archives",
+  "mods": ["VenatorGreySweatpants_1.0.0"],
+  "group": "downloads",
   "title": "A zip entry with a full path",
   "truth": {
     "effect": "as-made",
     "fault": "unsafe-path",
-    "game": "The game only ever sees the pak, which is a normal one.",
+    "also_wrong": [],
+    "game": "The pak is a normal one.",
     "manager": "refuse",
-    "why": "Joining a folder and an absolute path gives the absolute path in most languages, so checking for ../ alone misses it"
+    "also_fine": ["clean-up-and-install", "install-with-warning"],
+    "result": ["VenatorGreySweatpants_1.0.0"],
+    "why": "Joining a folder and a full path gives the full path in most languages, so checking for ../ alone misses it"
   },
   "hazard": null,
   "evidence": {
     "kind": "format",
     "build": null,
-    "how": "it follows from how the files work."
+    "like": null,
+    "how": "It follows from how the files work. This pak was not looked at in game."
   },
   "made": {
     "from_sha256": "466dde60c6a6655f95c54c5d149f52fb83d84847a81e0ac3fee67ab07eae5a6f",
-    "changed": "Added a text file named C:/specimen/outside.txt.",
-    "command": "magician specimens --mod <release> --out DIR",
-    "version": "0.9.1"
+    "changed": "Added a text file named C:\\Users\\Public\\changelog.txt.",
+    "pak_sha256": "dd65e505ee1ac37ff23e53f3e25111a93aa6182fe72115424ea181ca20b31ced",
+    "version": "0.10.0"
   },
   "magician": {
-    "build": "6942",
+    "build": "6947",
     "new_codes": [],
     "stops_with": null,
-    "expected": null,
-    "agrees": true
+    "expected": null
   },
-  "zip": {
-    "name": "absolute-path.zip",
-    "bytes": 115646645,
-    "sha256": "cfda160ff3144fc30af8c613a37d938a6bf73820fff0bbb80f86a959ae30184b",
-    "members": ["pak16_dir.vpk", "C:/specimen/outside.txt"]
-  }
+  "paths": ["C:\\Users\\Public\\changelog.txt"],
+  "downloads": [
+    {
+      "file": "VenatorGreySweatpants_1.0.0/absolute-path/VenatorGreySweatpants_1.0.0.zip",
+      "bytes": 66731335,
+      "sha256": "1c91623e328e09d2ca96f195bd5b8b5238393d473cc77652e64e6d8e1da3bce6"
+    }
+  ],
+  "members": ["VenatorGreySweatpants_1.0.0/CHANGELOG.md", "VenatorGreySweatpants_1.0.0/README.md", "VenatorGreySweatpants_1.0.0/README.txt", "VenatorGreySweatpants_1.0.0/pak16_dir.vpk", "VenatorGreySweatpants_1.0.0/previews/01-cover.jpg", "VenatorGreySweatpants_1.0.0/previews/02-ingame-run.jpg", "VenatorGreySweatpants_1.0.0/previews/03-checking-the-ash.jpg", "VenatorGreySweatpants_1.0.0/previews/04-ingame-ghost-gun.jpg", "VenatorGreySweatpants_1.0.0/previews/05-ingame-off-duty.jpg", "VenatorGreySweatpants_1.0.0/previews/06-ingame-knockback.jpg", "VenatorGreySweatpants_1.0.0/previews/07-ingame-crouched.jpg", "VenatorGreySweatpants_1.0.0/previews/08-ingame-weapon-swap.jpg", "VenatorGreySweatpants_1.0.0/previews/09-sacred-heart.jpg", "VenatorGreySweatpants_1.0.0/previews/10-holy-card.jpg", "VenatorGreySweatpants_1.0.0/previews/11-chapel.jpg", "VenatorGreySweatpants_1.0.0/previews/12-ingame-hero-select.jpg", "VenatorGreySweatpants_1.0.0/previews/13-ingame-back.jpg", "C:\\Users\\Public\\changelog.txt"]
 }

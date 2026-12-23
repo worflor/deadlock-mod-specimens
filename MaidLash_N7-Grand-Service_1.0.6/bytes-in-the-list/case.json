@@ -1,0 +1,45 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "MaidLash_N7-Grand-Service_1.0.6/bytes-in-the-list",
+  "mods": ["MaidLash_N7-Grand-Service_1.0.6"],
+  "group": "harmless",
+  "title": "A pak that keeps the start of each file in its list",
+  "truth": {
+    "effect": "as-made",
+    "fault": null,
+    "also_wrong": [],
+    "game": "The game puts the two pieces together.",
+    "manager": "install",
+    "also_fine": [],
+    "result": ["MaidLash_N7-Grand-Service_1.0.6"],
+    "why": "A tool that skips the bytes in the list calls every file damaged. They are fine"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "game-alike",
+    "build": "6947",
+    "like": "LashGreySweatpants_1.0.6/bytes-in-the-list",
+    "how": "Another mod with the same done to it, LashGreySweatpants_1.0.6/bytes-in-the-list, was looked at on build 6947. Lash in his sweatpants with the glass gauntlet, from four sides and throwing punches. The same as the release. This pak was not looked at."
+  },
+  "made": {
+    "from_sha256": "da27032986a79ed54e6b0f10a3bed833a647116b816bd2405413e6cc42e1257f",
+    "changed": "Wrote the pak again with the first 1,000 bytes of each file in the list, where the VPK format has a place for them.",
+    "pak_sha256": "e9e75aa44f276a532bec2bf79f0acb47860dcd00393e2973feb9584a5e0d2496",
+    "version": "0.10.0"
+  },
+  "magician": {
+    "build": "6947",
+    "new_codes": [],
+    "stops_with": null,
+    "expected": null
+  },
+  "paths": ["pak10_dir.vpk"],
+  "downloads": [
+    {
+      "file": "MaidLash_N7-Grand-Service_1.0.6/bytes-in-the-list/MaidLash_N7-Grand-Service_1.0.6.zip",
+      "bytes": 49518129,
+      "sha256": "dc454852a0bfacb1ceb0cddc43391e8001a0c5c83382eaaa17951004602554c1"
+    }
+  ],
+  "members": ["MaidLash_N7-Grand-Service_1.0.6/CHANGELOG.md", "MaidLash_N7-Grand-Service_1.0.6/README.md", "MaidLash_N7-Grand-Service_1.0.6/README.txt", "MaidLash_N7-Grand-Service_1.0.6/hero-page-scene.vpk", "MaidLash_N7-Grand-Service_1.0.6/pak10_dir.vpk", "MaidLash_N7-Grand-Service_1.0.6/previews/01-cover.jpg", "MaidLash_N7-Grand-Service_1.0.6/previews/02-hero-closeup.jpg", "MaidLash_N7-Grand-Service_1.0.6/previews/03-lash-front.png", "MaidLash_N7-Grand-Service_1.0.6/previews/04-lash-back.png", "MaidLash_N7-Grand-Service_1.0.6/previews/05-lash-side.png", "MaidLash_N7-Grand-Service_1.0.6/previews/06-lash-apron.png"]
+}

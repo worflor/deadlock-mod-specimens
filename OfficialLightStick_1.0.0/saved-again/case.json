@@ -1,0 +1,45 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "OfficialLightStick_1.0.0/saved-again",
+  "mods": ["OfficialLightStick_1.0.0"],
+  "group": "harmless",
+  "title": "Files saved again with nothing changed",
+  "truth": {
+    "effect": "as-made",
+    "fault": null,
+    "also_wrong": [],
+    "game": "The game reads the same values from them.",
+    "manager": "install",
+    "also_fine": [],
+    "result": ["OfficialLightStick_1.0.0/saved-again"],
+    "why": "Other bytes are not another mod. Compare what is in a file before saying that it changed"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "game",
+    "build": "6947",
+    "like": null,
+    "how": "This pak was put in the game on build 6947. The light stick is in his hand and lights up when he fires, this time with the star. The same as the release."
+  },
+  "made": {
+    "from_sha256": "2187b600d7dc13fa6a69efbbe1af8af11676414c0151a059d2a7186c547c0bd8",
+    "changed": "Saved materials/fazclair/baton/fz_baton_led.vmat_c, particles/fazclair/impact_icon.vpcf_c again with the same values. The bytes differ and nothing else does.",
+    "pak_sha256": "90a3c8b36710158277a986d17a3aeb33635815b74688574300255d4bcdbc36f1",
+    "version": "0.10.0"
+  },
+  "magician": {
+    "build": "6947",
+    "new_codes": [],
+    "stops_with": null,
+    "expected": null
+  },
+  "paths": ["materials/fazclair/baton/fz_baton_led.vmat_c", "particles/fazclair/impact_icon.vpcf_c"],
+  "downloads": [
+    {
+      "file": "OfficialLightStick_1.0.0/saved-again/OfficialLightStick_1.0.0.zip",
+      "bytes": 11277212,
+      "sha256": "3afb44b800d2109636ace525249f2eadc3f926b8b25564048118722563dd9bca"
+    }
+  ],
+  "members": ["OfficialLightStick_1.0.0/CHANGELOG.md", "OfficialLightStick_1.0.0/README.md", "OfficialLightStick_1.0.0/README.txt", "OfficialLightStick_1.0.0/pak17_dir.vpk", "OfficialLightStick_1.0.0/previews/cover.png", "OfficialLightStick_1.0.0/previews/in-game-change.png", "OfficialLightStick_1.0.0/previews/in-game-firing.png"]
+}

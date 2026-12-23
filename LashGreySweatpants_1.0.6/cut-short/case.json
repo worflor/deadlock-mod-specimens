@@ -1,39 +1,45 @@
 {
-  "schema": "deadlock-mod-specimens.made/1",
+  "schema": "deadlock-mod-specimens.case/2",
   "id": "LashGreySweatpants_1.0.6/cut-short",
-  "mod": "LashGreySweatpants_1.0.6",
+  "mods": ["LashGreySweatpants_1.0.6"],
   "group": "broken",
-  "title": "A pak that was not downloaded to the end",
+  "title": "A pak that ends too early",
   "truth": {
     "effect": "no-change",
     "fault": "cut-short",
-    "game": "The list says that files run past the end of the pak, so the game can't read them.",
+    "also_wrong": [],
+    "game": "The pak's list says that files run past its end, so the game can't read them.",
     "manager": "refuse",
+    "also_fine": [],
+    "result": null,
     "why": "The download is damaged. Fetch it again"
   },
   "hazard": null,
   "evidence": {
     "kind": "format",
     "build": null,
-    "how": "it follows from how the files work."
+    "like": null,
+    "how": "It follows from how the files work. This pak was not looked at in game."
   },
   "made": {
     "from_sha256": "ec1b9e65b3a1ab3d702cbd221f3ee6db36f347afbc5b19e4658df5b3fce60c72",
-    "changed": "Kept the first 34256178 of its 57093633 bytes.",
-    "command": "magician specimens --mod <release> --out DIR",
-    "version": "0.9.1"
+    "changed": "Kept the first 34256178 of the pak's 57093633 bytes.",
+    "pak_sha256": "781c8bc39a5560aa98fc1cb05698aa7572f8904db18783de1ecae79a44298fc7",
+    "version": "0.10.0"
   },
   "magician": {
-    "build": "6942",
+    "build": "6947",
     "new_codes": [],
     "stops_with": "bad vpk: materials/lash_grey_sweatpants/warmups_color_png_8985c381.vtex_c: 11186884 bytes at offset 31042485 run past the end of the 34256178-byte archive",
-    "expected": null,
-    "agrees": true
+    "expected": null
   },
-  "zip": {
-    "name": "cut-short.zip",
-    "bytes": 34256302,
-    "sha256": "1c776f551dc85dfb7a6b1fbd49f2399a219b3e442797a4efd0d3b3f9890898d5",
-    "members": ["pak10_dir.vpk"]
-  }
+  "paths": ["pak10_dir.vpk"],
+  "downloads": [
+    {
+      "file": "LashGreySweatpants_1.0.6/cut-short/LashGreySweatpants_1.0.6.zip",
+      "bytes": 18237868,
+      "sha256": "b5a3df2fdc04644202208e31f43aa518b294143d187dd8d27ca2d1af096a7f75"
+    }
+  ],
+  "members": ["LashGreySweatpants_1.0.6/CHANGELOG.md", "LashGreySweatpants_1.0.6/README.md", "LashGreySweatpants_1.0.6/README.txt", "LashGreySweatpants_1.0.6/pak10_dir.vpk", "LashGreySweatpants_1.0.6/previews/01-cover.jpg", "LashGreySweatpants_1.0.6/previews/02-standing.jpg", "LashGreySweatpants_1.0.6/previews/03-crouch.jpg", "LashGreySweatpants_1.0.6/previews/04-turned.jpg", "LashGreySweatpants_1.0.6/previews/05-glass-act.jpg", "LashGreySweatpants_1.0.6/previews/06-cold-shoulder.jpg", "LashGreySweatpants_1.0.6/previews/07-center-stage-studio.jpg", "LashGreySweatpants_1.0.6/previews/08-make-it-rain-studio.jpg", "LashGreySweatpants_1.0.6/previews/09-the-chair-studio.jpg", "LashGreySweatpants_1.0.6/previews/10-the-hold.jpg", "LashGreySweatpants_1.0.6/previews/11-the-hold-banner.jpg", "LashGreySweatpants_1.0.6/previews/12-center-stage-routine.jpg", "LashGreySweatpants_1.0.6/previews/13-make-it-rain-routine.jpg", "LashGreySweatpants_1.0.6/previews/14-the-chair-routine.jpg"]
 }

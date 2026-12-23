@@ -1,39 +1,45 @@
 {
-  "schema": "deadlock-mod-specimens.made/1",
+  "schema": "deadlock-mod-specimens.case/2",
   "id": "LoopsViscous_1.0.3/path-that-climbs-out",
-  "mod": "LoopsViscous_1.0.3",
-  "group": "archives",
+  "mods": ["LoopsViscous_1.0.3"],
+  "group": "downloads",
   "title": "A zip entry that climbs out of its folder",
   "truth": {
     "effect": "as-made",
     "fault": "unsafe-path",
-    "game": "The game only ever sees the pak, which is a normal one.",
+    "also_wrong": [],
+    "game": "The pak is a normal one.",
     "manager": "refuse",
-    "why": "No tool writes such a name by accident. A tool that follows it writes a file wherever the zip says"
+    "also_fine": ["clean-up-and-install", "install-with-warning"],
+    "result": ["LoopsViscous_1.0.3"],
+    "why": "No tool writes such a name by accident, and following it writes a file wherever the zip says. Taking the pak alone and saying so is safe too"
   },
   "hazard": null,
   "evidence": {
     "kind": "format",
     "build": null,
-    "how": "it follows from how the files work."
+    "like": null,
+    "how": "It follows from how the files work. This pak was not looked at in game."
   },
   "made": {
     "from_sha256": "feea88a21de7c09e1dd6ee7c7be2ffee60d0e0de1537317e2622a4404d6f6372",
-    "changed": "Added a text file named ../../specimen-outside.txt.",
-    "command": "magician specimens --mod <release> --out DIR",
-    "version": "0.9.1"
+    "changed": "Added a text file named ../../notes.txt.",
+    "pak_sha256": "06efeb1c0f3b52aec88511a58e33bc4c5de1298b599358e270b8c39046ac695c",
+    "version": "0.10.0"
   },
   "magician": {
-    "build": "6942",
+    "build": "6947",
     "new_codes": [],
     "stops_with": null,
-    "expected": null,
-    "agrees": true
+    "expected": null
   },
-  "zip": {
-    "name": "path-that-climbs-out.zip",
-    "bytes": 66851857,
-    "sha256": "81969b899d7b1e9604f3ad25cd8bd42cce6e47264f326907bc0afb9e72025a0b",
-    "members": ["pak20_dir.vpk", "../../specimen-outside.txt"]
-  }
+  "paths": ["../../notes.txt"],
+  "downloads": [
+    {
+      "file": "LoopsViscous_1.0.3/path-that-climbs-out/LoopsViscous_1.0.3.zip",
+      "bytes": 55554311,
+      "sha256": "e056cca45658f63b4b1c6c208714e2fee29b85df618c2a14e9de0bcc8a9cac52"
+    }
+  ],
+  "members": ["LoopsViscous_1.0.3/CHANGELOG.md", "LoopsViscous_1.0.3/README.md", "LoopsViscous_1.0.3/README.txt", "LoopsViscous_1.0.3/hero-page-scene.vpk", "LoopsViscous_1.0.3/pak20_dir.vpk", "LoopsViscous_1.0.3/previews/01-cover.jpg", "LoopsViscous_1.0.3/previews/02-the-cat.png", "LoopsViscous_1.0.3/previews/03-viscous-hero.png", "LoopsViscous_1.0.3/previews/04-puddle-punch.png", "LoopsViscous_1.0.3/previews/05-splatter.png", "LoopsViscous_1.0.3/previews/06-cube.png", "LoopsViscous_1.0.3/previews/07-goo-ball.png", "LoopsViscous_1.0.3/previews/08-hud-portrait.png", "../../notes.txt"]
 }

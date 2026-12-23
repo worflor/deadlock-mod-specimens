@@ -1,0 +1,50 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "OfficialLightStick_1.0.0/note-in-the-pak",
+  "mods": ["OfficialLightStick_1.0.0"],
+  "group": "harmless",
+  "title": "A note in the pak, with capital letters in its name",
+  "truth": {
+    "effect": "as-made",
+    "fault": null,
+    "also_wrong": [],
+    "game": "Nothing asks for the file.",
+    "manager": "install",
+    "also_fine": ["clean-up-and-install"],
+    "result": ["OfficialLightStick_1.0.0"],
+    "why": "Capital letters only matter in a path that the game asks for"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "format",
+    "build": null,
+    "like": null,
+    "how": "It follows from how the files work. This pak was not looked at in game."
+  },
+  "made": {
+    "from_sha256": "2187b600d7dc13fa6a69efbbe1af8af11676414c0151a059d2a7186c547c0bd8",
+    "changed": "Added Docs/Changelog.txt to the pak.",
+    "pak_sha256": "43fdd41a95b2fc6283261284e64a5559c9434f6a6b43e72a0e0a04264f89d5da",
+    "version": "0.10.0"
+  },
+  "magician": {
+    "build": "6947",
+    "new_codes": [
+      {
+        "code": "M012",
+        "severity": "info"
+      }
+    ],
+    "stops_with": null,
+    "expected": null
+  },
+  "paths": ["Docs/Changelog.txt"],
+  "downloads": [
+    {
+      "file": "OfficialLightStick_1.0.0/note-in-the-pak/OfficialLightStick_1.0.0.zip",
+      "bytes": 11276969,
+      "sha256": "1d1ed46c3677b6875a2e286b008ddb0bb233bb1227d4b751fb300cc57869cfac"
+    }
+  ],
+  "members": ["OfficialLightStick_1.0.0/CHANGELOG.md", "OfficialLightStick_1.0.0/README.md", "OfficialLightStick_1.0.0/README.txt", "OfficialLightStick_1.0.0/pak17_dir.vpk", "OfficialLightStick_1.0.0/previews/cover.png", "OfficialLightStick_1.0.0/previews/in-game-change.png", "OfficialLightStick_1.0.0/previews/in-game-firing.png"]
+}

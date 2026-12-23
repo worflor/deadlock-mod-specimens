@@ -1,30 +1,34 @@
 {
-  "schema": "deadlock-mod-specimens.made/1",
+  "schema": "deadlock-mod-specimens.case/2",
   "id": "XOXOWitch_1.0.1/effect-left-out",
-  "mod": "XOXOWitch_1.0.1",
+  "mods": ["XOXOWitch_1.0.1"],
   "group": "broken",
   "title": "An effect whose other half was left out",
   "truth": {
     "effect": "looks-wrong",
     "fault": "file-left-out",
+    "also_wrong": [],
     "game": "The effect runs without the part that is missing.",
-    "manager": "refuse",
-    "why": "A piece is missing, and only the maker has it"
+    "manager": "install-with-warning",
+    "also_fine": ["refuse"],
+    "result": ["XOXOWitch_1.0.1/effect-left-out"],
+    "why": "The rest of the mod works, and only its maker has the missing piece. A strict tool can refuse it"
   },
   "hazard": null,
   "evidence": {
     "kind": "format",
     "build": null,
-    "how": "it follows from how the files work."
+    "like": null,
+    "how": "It follows from how the files work. This pak was not looked at in game."
   },
   "made": {
     "from_sha256": "57b358ffa2843daf995ae756b09029ea499c564f9cebf8fe0a4ca7d9473a3e9e",
     "changed": "Took out particles/weapon_fx/baba/coven_hotline_signal.vpcf_c, which particles/weapon_fx/baba/baba_muzzle_flash.vpcf_c asks for.",
-    "command": "magician specimens --mod <release> --out DIR",
-    "version": "0.9.1"
+    "pak_sha256": "61c26eaa5c390578ab902fd54cb6f9dab3ead058578fe288d8ece740d8f6efdb",
+    "version": "0.10.0"
   },
   "magician": {
-    "build": "6942",
+    "build": "6947",
     "new_codes": [
       {
         "code": "M030",
@@ -32,13 +36,15 @@
       }
     ],
     "stops_with": null,
-    "expected": "M030",
-    "agrees": true
+    "expected": "M030"
   },
-  "zip": {
-    "name": "effect-left-out.zip",
-    "bytes": 61499824,
-    "sha256": "91e792cf1754aeaf1e8af77a390e4a51b59f82107d1b5542de89e6b1f77d988a",
-    "members": ["pak14_dir.vpk"]
-  }
+  "paths": ["particles/weapon_fx/baba/coven_hotline_signal.vpcf_c"],
+  "downloads": [
+    {
+      "file": "XOXOWitch_1.0.1/effect-left-out/XOXOWitch_1.0.1.zip",
+      "bytes": 26354761,
+      "sha256": "4f24d9b34e5efe1368b67aca1e04636f42fca5c5c06b7747c6967599cd24eaa2"
+    }
+  ],
+  "members": ["XOXOWitch_1.0.1/CHANGELOG.md", "XOXOWitch_1.0.1/README.md", "XOXOWitch_1.0.1/README.txt", "XOXOWitch_1.0.1/pak14_dir.vpk", "XOXOWitch_1.0.1/previews/01-cover.jpg", "XOXOWitch_1.0.1/previews/02-in-game-reload.jpg", "XOXOWitch_1.0.1/previews/03-in-game-fight.jpg", "XOXOWitch_1.0.1/previews/04-park-bench.jpg"]
 }

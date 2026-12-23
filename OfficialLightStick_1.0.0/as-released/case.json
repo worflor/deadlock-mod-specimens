@@ -1,39 +1,58 @@
 {
-  "schema": "deadlock-mod-specimens.made/1",
+  "schema": "deadlock-mod-specimens.case/2",
   "id": "OfficialLightStick_1.0.0/as-released",
-  "mod": "OfficialLightStick_1.0.0",
+  "mods": ["OfficialLightStick_1.0.0"],
   "group": "works",
   "title": "The mod as it was released",
   "truth": {
     "effect": "as-made",
     "fault": null,
+    "also_wrong": [],
     "game": "It loads and shows as its maker meant.",
     "manager": "install",
-    "why": "It is the working mod that every other case here is made from"
+    "also_fine": [],
+    "result": ["OfficialLightStick_1.0.0"],
+    "why": "It is the working mod that the other cases here are made from"
   },
   "hazard": null,
   "evidence": {
     "kind": "game",
     "build": "6942",
-    "how": "these files were put in the game on build 6942. The light stick lit in one of its colours with its badge on the end, from four sides and firing. As it was made."
+    "like": null,
+    "how": "This pak was put in the game on build 6942. The light stick lit in one of its colours with its badge on the end, from four sides and firing. As it was made."
   },
   "made": {
     "from_sha256": "2187b600d7dc13fa6a69efbbe1af8af11676414c0151a059d2a7186c547c0bd8",
     "changed": "Nothing.",
-    "command": "magician specimens --mod <release> --out DIR",
-    "version": "0.9.1"
+    "pak_sha256": "596d021e6135a7d9b1f744ab8789c2723d53af19bf88bc2e5696be99f16b4163",
+    "version": "0.10.0"
   },
   "magician": {
-    "build": "6942",
-    "new_codes": [],
+    "build": "6947",
+    "new_codes": [
+      {
+        "code": "M060",
+        "severity": "info"
+      },
+      {
+        "code": "M073",
+        "severity": "warn"
+      },
+      {
+        "code": "M091",
+        "severity": "info"
+      }
+    ],
     "stops_with": null,
-    "expected": null,
-    "agrees": true
+    "expected": null
   },
-  "zip": {
-    "name": "as-released.zip",
-    "bytes": 20790701,
-    "sha256": "71d3cecacf9465a2598c3379db09614b1e0ebeff69afc26de45539ec6671c8d5",
-    "members": ["pak17_dir.vpk"]
-  }
+  "paths": [],
+  "downloads": [
+    {
+      "file": "OfficialLightStick_1.0.0/as-released/OfficialLightStick_1.0.0.zip",
+      "bytes": 11240759,
+      "sha256": "2187b600d7dc13fa6a69efbbe1af8af11676414c0151a059d2a7186c547c0bd8"
+    }
+  ],
+  "members": ["OfficialLightStick_1.0.0/CHANGELOG.md", "OfficialLightStick_1.0.0/README.md", "OfficialLightStick_1.0.0/README.txt", "OfficialLightStick_1.0.0/pak17_dir.vpk", "OfficialLightStick_1.0.0/previews/cover.png", "OfficialLightStick_1.0.0/previews/in-game-change.png", "OfficialLightStick_1.0.0/previews/in-game-firing.png"]
 }

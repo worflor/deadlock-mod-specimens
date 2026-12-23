@@ -1,0 +1,42 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "conflicts/LashGhostGauntlet_1.0.2+LoopsViscous_1.0.3+same-number",
+  "mods": ["LashGhostGauntlet_1.0.2", "LoopsViscous_1.0.3"],
+  "group": "conflicts",
+  "title": "Two mods whose paks have the same number",
+  "truth": {
+    "effect": "partly",
+    "fault": "same-pak-number",
+    "also_wrong": [],
+    "game": "Copied as they are, LoopsViscous_1.0.3 overwrites LashGhostGauntlet_1.0.2 and only one shows. With a number each, both show as their maker meant.",
+    "manager": "clean-up-and-install",
+    "also_fine": [],
+    "result": ["LashGhostGauntlet_1.0.2", "LoopsViscous_1.0.3"],
+    "why": "No path is in both, so give one a free number and install the two"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "format",
+    "build": null,
+    "like": null,
+    "how": "Two files in one folder can't have the same name. This pair was not looked at in game."
+  },
+  "made": {
+    "changed": "Nothing to LashGhostGauntlet_1.0.2. In the copy of LoopsViscous_1.0.3 here, pak20_dir.vpk is called pak09_dir.vpk, and LashGhostGauntlet_1.0.2 has pak09_dir.vpk.",
+    "version": "0.10.0"
+  },
+  "paths": [],
+  "wins": null,
+  "downloads": [
+    {
+      "file": "LashGhostGauntlet_1.0.2/as-released/LashGhostGauntlet_1.0.2.zip",
+      "bytes": 3693944,
+      "sha256": "106aaa7ca18601fd682e5dc3c23643cd417875d61dc294dd325d8297d35e4bf5"
+    },
+    {
+      "file": "conflicts/LashGhostGauntlet_1.0.2+LoopsViscous_1.0.3+same-number/LoopsViscous_1.0.3.zip",
+      "bytes": 55554133,
+      "sha256": "78ebb59cf7c932eac12865cf463118c21f8841568653e9b9f90bfd77c6add874"
+    }
+  ]
+}

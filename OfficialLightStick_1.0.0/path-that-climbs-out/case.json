@@ -1,39 +1,45 @@
 {
-  "schema": "deadlock-mod-specimens.made/1",
+  "schema": "deadlock-mod-specimens.case/2",
   "id": "OfficialLightStick_1.0.0/path-that-climbs-out",
-  "mod": "OfficialLightStick_1.0.0",
-  "group": "archives",
+  "mods": ["OfficialLightStick_1.0.0"],
+  "group": "downloads",
   "title": "A zip entry that climbs out of its folder",
   "truth": {
     "effect": "as-made",
     "fault": "unsafe-path",
-    "game": "The game only ever sees the pak, which is a normal one.",
+    "also_wrong": [],
+    "game": "The pak is a normal one.",
     "manager": "refuse",
-    "why": "No tool writes such a name by accident. A tool that follows it writes a file wherever the zip says"
+    "also_fine": ["clean-up-and-install", "install-with-warning"],
+    "result": ["OfficialLightStick_1.0.0"],
+    "why": "No tool writes such a name by accident, and following it writes a file wherever the zip says. Taking the pak alone and saying so is safe too"
   },
   "hazard": null,
   "evidence": {
     "kind": "format",
     "build": null,
-    "how": "it follows from how the files work."
+    "like": null,
+    "how": "It follows from how the files work. This pak was not looked at in game."
   },
   "made": {
     "from_sha256": "2187b600d7dc13fa6a69efbbe1af8af11676414c0151a059d2a7186c547c0bd8",
-    "changed": "Added a text file named ../../specimen-outside.txt.",
-    "command": "magician specimens --mod <release> --out DIR",
-    "version": "0.9.1"
+    "changed": "Added a text file named ../../../changelog.txt.",
+    "pak_sha256": "596d021e6135a7d9b1f744ab8789c2723d53af19bf88bc2e5696be99f16b4163",
+    "version": "0.10.0"
   },
   "magician": {
-    "build": "6942",
+    "build": "6947",
     "new_codes": [],
     "stops_with": null,
-    "expected": null,
-    "agrees": true
+    "expected": null
   },
-  "zip": {
-    "name": "path-that-climbs-out.zip",
-    "bytes": 20790898,
-    "sha256": "a4aef29e2a078bd12a167f23f052667591579ffb292206d140a06233758fa9c6",
-    "members": ["pak17_dir.vpk", "../../specimen-outside.txt"]
-  }
+  "paths": ["../../../changelog.txt"],
+  "downloads": [
+    {
+      "file": "OfficialLightStick_1.0.0/path-that-climbs-out/OfficialLightStick_1.0.0.zip",
+      "bytes": 11277123,
+      "sha256": "8ab54b3a47c8a1e1c96d921b3ef5e57feece2f35ff2d68c54ea03c97187226a7"
+    }
+  ],
+  "members": ["OfficialLightStick_1.0.0/CHANGELOG.md", "OfficialLightStick_1.0.0/README.md", "OfficialLightStick_1.0.0/README.txt", "OfficialLightStick_1.0.0/pak17_dir.vpk", "OfficialLightStick_1.0.0/previews/cover.png", "OfficialLightStick_1.0.0/previews/in-game-change.png", "OfficialLightStick_1.0.0/previews/in-game-firing.png", "../../../changelog.txt"]
 }

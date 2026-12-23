@@ -1,39 +1,58 @@
 {
-  "schema": "deadlock-mod-specimens.made/1",
+  "schema": "deadlock-mod-specimens.case/2",
   "id": "LashGreySweatpants_1.0.4/as-released",
-  "mod": "LashGreySweatpants_1.0.4",
+  "mods": ["LashGreySweatpants_1.0.4"],
   "group": "works",
   "title": "The mod as it was released",
   "truth": {
     "effect": "as-made",
     "fault": null,
+    "also_wrong": [],
     "game": "It loads and shows as its maker meant.",
     "manager": "install",
-    "why": "It is the working mod that every other case here is made from"
+    "also_fine": [],
+    "result": ["LashGreySweatpants_1.0.4"],
+    "why": "It is the working mod that the other cases here are made from"
   },
   "hazard": null,
   "evidence": {
-    "kind": "game",
-    "build": null,
-    "how": "this release was worn in game before it went out."
+    "kind": "released",
+    "build": "6909",
+    "like": null,
+    "how": "Its own notes say that it was made for build 6909. Nothing in it is missing or out of date on this one. This pak was not looked at again."
   },
   "made": {
     "from_sha256": "34b577ff6d3a8fb2ba6d1e3260d3c69dab6b96a68419cb4961c75a7b5f0f00fc",
     "changed": "Nothing.",
-    "command": "magician specimens --mod <release> --out DIR",
-    "version": "0.9.1"
+    "pak_sha256": "aff9f30181648e156afcb8eff17536f448a60febdc496740a99fca481d099f32",
+    "version": "0.10.0"
   },
   "magician": {
-    "build": "6942",
-    "new_codes": [],
+    "build": "6947",
+    "new_codes": [
+      {
+        "code": "M060",
+        "severity": "info"
+      },
+      {
+        "code": "M091",
+        "severity": "info"
+      },
+      {
+        "code": "M172",
+        "severity": "warn"
+      }
+    ],
     "stops_with": null,
-    "expected": null,
-    "agrees": true
+    "expected": null
   },
-  "zip": {
-    "name": "as-released.zip",
-    "bytes": 48706368,
-    "sha256": "17b7e984fcf9e936f3f9c3be02974cf78cecea2630456739410b0890d3ccd7bf",
-    "members": ["pak10_dir.vpk"]
-  }
+  "paths": [],
+  "downloads": [
+    {
+      "file": "LashGreySweatpants_1.0.4/as-released/LashGreySweatpants_1.0.4.zip",
+      "bytes": 30900356,
+      "sha256": "34b577ff6d3a8fb2ba6d1e3260d3c69dab6b96a68419cb4961c75a7b5f0f00fc"
+    }
+  ],
+  "members": ["LashGreySweatpants_1.0.4/CHANGELOG.md", "LashGreySweatpants_1.0.4/README.md", "LashGreySweatpants_1.0.4/README.txt", "LashGreySweatpants_1.0.4/pak10_dir.vpk", "LashGreySweatpants_1.0.4/previews/01-cover.jpg", "LashGreySweatpants_1.0.4/previews/02-standing.jpg", "LashGreySweatpants_1.0.4/previews/03-crouch.jpg", "LashGreySweatpants_1.0.4/previews/04-turned.jpg", "LashGreySweatpants_1.0.4/previews/05-glass-act.jpg", "LashGreySweatpants_1.0.4/previews/06-cold-shoulder.jpg", "LashGreySweatpants_1.0.4/previews/07-center-stage-studio.jpg", "LashGreySweatpants_1.0.4/previews/08-make-it-rain-studio.jpg", "LashGreySweatpants_1.0.4/previews/09-the-chair-studio.jpg", "LashGreySweatpants_1.0.4/previews/10-the-hold.jpg", "LashGreySweatpants_1.0.4/previews/11-the-hold-banner.jpg", "LashGreySweatpants_1.0.4/previews/12-center-stage-routine.jpg", "LashGreySweatpants_1.0.4/previews/13-make-it-rain-routine.jpg", "LashGreySweatpants_1.0.4/previews/14-the-chair-routine.jpg"]
 }

@@ -1,39 +1,45 @@
 {
-  "schema": "deadlock-mod-specimens.made/1",
+  "schema": "deadlock-mod-specimens.case/2",
   "id": "LashGreySweatpants_1.0.6/loose-files",
-  "mod": "LashGreySweatpants_1.0.6",
-  "group": "archives",
+  "mods": ["LashGreySweatpants_1.0.6"],
+  "group": "downloads",
   "title": "The mod's files, never packed",
   "truth": {
-    "effect": "as-made",
+    "effect": "no-change",
     "fault": "loose-files",
-    "game": "Packed as a pak, it is a normal mod.",
+    "also_wrong": [],
+    "game": "The game reads paks from the addons folder. Packed as one, it is a normal mod.",
     "manager": "clean-up-and-install",
+    "also_fine": [],
+    "result": ["LashGreySweatpants_1.0.6"],
     "why": "Folders such as models, materials and panorama with files that end in _c are a mod somebody forgot to pack. Pack them"
   },
   "hazard": null,
   "evidence": {
     "kind": "format",
     "build": null,
-    "how": "it follows from how the files work."
+    "like": null,
+    "how": "It follows from how the files work. This pak was not looked at in game."
   },
   "made": {
     "from_sha256": "ec1b9e65b3a1ab3d702cbd221f3ee6db36f347afbc5b19e4658df5b3fce60c72",
-    "changed": "Put its 157 files in the zip as they are, with no pak.",
-    "command": "magician specimens --mod <release> --out DIR",
-    "version": "0.9.1"
+    "changed": "Put the pak's 157 files in the zip as they are, with no pak.",
+    "pak_sha256": null,
+    "version": "0.10.0"
   },
   "magician": {
-    "build": "6942",
+    "build": "6947",
     "new_codes": [],
     "stops_with": null,
-    "expected": null,
-    "agrees": true
+    "expected": null
   },
-  "zip": {
-    "name": "loose-files.zip",
-    "bytes": 54114705,
-    "sha256": "4dcfdead3dd5ef26a0907042270ad9b07df99a72903f9679d5b9ceb84d9ff3af",
-    "members": ["157 files"]
-  }
+  "paths": [],
+  "downloads": [
+    {
+      "file": "LashGreySweatpants_1.0.6/loose-files/LashGreySweatpants_1.0.6.zip",
+      "bytes": 32416176,
+      "sha256": "4538cacdef14d0a43a0131a4fad24da0fe6f7938c0aa33d14f10ba88424e014c"
+    }
+  ],
+  "members": ["174 files"]
 }

@@ -1,39 +1,45 @@
 {
-  "schema": "deadlock-mod-specimens.made/1",
+  "schema": "deadlock-mod-specimens.case/2",
   "id": "OfficialLightStick_1.0.0/absolute-path",
-  "mod": "OfficialLightStick_1.0.0",
-  "group": "archives",
+  "mods": ["OfficialLightStick_1.0.0"],
+  "group": "downloads",
   "title": "A zip entry with a full path",
   "truth": {
     "effect": "as-made",
     "fault": "unsafe-path",
-    "game": "The game only ever sees the pak, which is a normal one.",
+    "also_wrong": [],
+    "game": "The pak is a normal one.",
     "manager": "refuse",
-    "why": "Joining a folder and an absolute path gives the absolute path in most languages, so checking for ../ alone misses it"
+    "also_fine": ["clean-up-and-install", "install-with-warning"],
+    "result": ["OfficialLightStick_1.0.0"],
+    "why": "Joining a folder and a full path gives the full path in most languages, so checking for ../ alone misses it"
   },
   "hazard": null,
   "evidence": {
     "kind": "format",
     "build": null,
-    "how": "it follows from how the files work."
+    "like": null,
+    "how": "It follows from how the files work. This pak was not looked at in game."
   },
   "made": {
     "from_sha256": "2187b600d7dc13fa6a69efbbe1af8af11676414c0151a059d2a7186c547c0bd8",
-    "changed": "Added a text file named C:/specimen/outside.txt.",
-    "command": "magician specimens --mod <release> --out DIR",
-    "version": "0.9.1"
+    "changed": "Added a text file named D:/Mods/info.txt.",
+    "pak_sha256": "596d021e6135a7d9b1f744ab8789c2723d53af19bf88bc2e5696be99f16b4163",
+    "version": "0.10.0"
   },
   "magician": {
-    "build": "6942",
+    "build": "6947",
     "new_codes": [],
     "stops_with": null,
-    "expected": null,
-    "agrees": true
+    "expected": null
   },
-  "zip": {
-    "name": "absolute-path.zip",
-    "bytes": 20790892,
-    "sha256": "21a5c8e52a1023840a47b7ba880576e6f2f1786201c87bddc785c79613ebcddf",
-    "members": ["pak17_dir.vpk", "C:/specimen/outside.txt"]
-  }
+  "paths": ["D:/Mods/info.txt"],
+  "downloads": [
+    {
+      "file": "OfficialLightStick_1.0.0/absolute-path/OfficialLightStick_1.0.0.zip",
+      "bytes": 11277111,
+      "sha256": "5f447d2ed0a419b06b6fea219d562f5ac1e12d38d957fad3f2ecda59a1239d90"
+    }
+  ],
+  "members": ["OfficialLightStick_1.0.0/CHANGELOG.md", "OfficialLightStick_1.0.0/README.md", "OfficialLightStick_1.0.0/README.txt", "OfficialLightStick_1.0.0/pak17_dir.vpk", "OfficialLightStick_1.0.0/previews/cover.png", "OfficialLightStick_1.0.0/previews/in-game-change.png", "OfficialLightStick_1.0.0/previews/in-game-firing.png", "D:/Mods/info.txt"]
 }

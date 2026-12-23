@@ -1,0 +1,45 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "LashGhostGauntlet_1.0.2/password-on-it",
+  "mods": ["LashGhostGauntlet_1.0.2"],
+  "group": "downloads",
+  "title": "A zip with a password",
+  "truth": {
+    "effect": "no-change",
+    "fault": "password",
+    "also_wrong": [],
+    "game": "There is nothing to install until somebody opens the zip.",
+    "manager": "refuse",
+    "also_fine": [],
+    "result": null,
+    "why": "Ask for a download without a password. A scanner can't look inside one either"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "format",
+    "build": null,
+    "like": null,
+    "how": "It follows from how the files work. This pak was not looked at in game."
+  },
+  "made": {
+    "from_sha256": "106aaa7ca18601fd682e5dc3c23643cd417875d61dc294dd325d8297d35e4bf5",
+    "changed": "Encrypted every file in the zip. The password is deadlock.",
+    "pak_sha256": "03d1b43e9609ff722888d4fecb16fcb5973d83b5860791f3f464a91ae29253a5",
+    "version": "0.10.0"
+  },
+  "magician": {
+    "build": "6947",
+    "new_codes": [],
+    "stops_with": null,
+    "expected": null
+  },
+  "paths": [],
+  "downloads": [
+    {
+      "file": "LashGhostGauntlet_1.0.2/password-on-it/LashGhostGauntlet_1.0.2.zip",
+      "bytes": 3713420,
+      "sha256": "bcf807ee65014af79d937033c18b465929a9fc0d56eb12704f6f6bfcca87907e"
+    }
+  ],
+  "members": ["LashGhostGauntlet_1.0.2/CHANGELOG.md", "LashGhostGauntlet_1.0.2/README.md", "LashGhostGauntlet_1.0.2/README.txt", "LashGhostGauntlet_1.0.2/pak09_dir.vpk", "LashGhostGauntlet_1.0.2/previews/01-cover.png", "LashGhostGauntlet_1.0.2/previews/02-in-game-close.png", "LashGhostGauntlet_1.0.2/previews/03-in-game-turn.png"]
+}

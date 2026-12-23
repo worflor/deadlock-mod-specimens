@@ -1,39 +1,45 @@
 {
-  "schema": "deadlock-mod-specimens.made/1",
+  "schema": "deadlock-mod-specimens.case/2",
   "id": "LashGhostGauntlet_1.0.2/mac-leftovers",
-  "mod": "LashGhostGauntlet_1.0.2",
-  "group": "looks-broken",
-  "title": "The extra files a Mac puts in a zip",
+  "mods": ["LashGhostGauntlet_1.0.2"],
+  "group": "harmless",
+  "title": "The extra files that a Mac puts in a zip",
   "truth": {
     "effect": "as-made",
     "fault": null,
+    "also_wrong": [],
     "game": "The pak is a normal one.",
     "manager": "install",
-    "why": "Leave out __MACOSX and every name that starts with ._ before looking for paks. A tool that doesn't will find two, and one of them is broken"
+    "also_fine": ["clean-up-and-install"],
+    "result": ["LashGhostGauntlet_1.0.2"],
+    "why": "Leave out __MACOSX and every name that starts with ._ before looking for paks. A tool that doesn't finds two, and one of them is no pak"
   },
   "hazard": null,
   "evidence": {
-    "kind": "game-alike",
+    "kind": "format",
     "build": null,
-    "how": "seen in game with another mod that had the same done to it."
+    "like": null,
+    "how": "It follows from how the files work. This pak was not looked at in game."
   },
   "made": {
     "from_sha256": "106aaa7ca18601fd682e5dc3c23643cd417875d61dc294dd325d8297d35e4bf5",
-    "changed": "Added the __MACOSX folder that Finder makes.",
-    "command": "magician specimens --mod <release> --out DIR",
-    "version": "0.9.1"
+    "changed": "Added __MACOSX/LashGhostGauntlet_1.0.2/._pak09_dir.vpk, as Finder does.",
+    "pak_sha256": "03d1b43e9609ff722888d4fecb16fcb5973d83b5860791f3f464a91ae29253a5",
+    "version": "0.10.0"
   },
   "magician": {
-    "build": "6942",
+    "build": "6947",
     "new_codes": [],
     "stops_with": null,
-    "expected": null,
-    "agrees": true
+    "expected": null
   },
-  "zip": {
-    "name": "mac-leftovers.zip",
-    "bytes": 8407027,
-    "sha256": "94c70bca648c8ff6560b58ebdc19152182c6f73384317748cf63edb827a4135c",
-    "members": ["pak09_dir.vpk", "__MACOSX/._pak09_dir.vpk"]
-  }
+  "paths": ["__MACOSX/LashGhostGauntlet_1.0.2/._pak09_dir.vpk"],
+  "downloads": [
+    {
+      "file": "LashGhostGauntlet_1.0.2/mac-leftovers/LashGhostGauntlet_1.0.2.zip",
+      "bytes": 3713516,
+      "sha256": "fde2108ae88dea94bfd7793141ec49d1f1bdf35ea5d9b1e686daa79a5bfd4442"
+    }
+  ],
+  "members": ["LashGhostGauntlet_1.0.2/CHANGELOG.md", "LashGhostGauntlet_1.0.2/README.md", "LashGhostGauntlet_1.0.2/README.txt", "LashGhostGauntlet_1.0.2/pak09_dir.vpk", "LashGhostGauntlet_1.0.2/previews/01-cover.png", "LashGhostGauntlet_1.0.2/previews/02-in-game-close.png", "LashGhostGauntlet_1.0.2/previews/03-in-game-turn.png", "__MACOSX/LashGhostGauntlet_1.0.2/._pak09_dir.vpk"]
 }

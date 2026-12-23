@@ -1,0 +1,13 @@
+{
+  "schema": "deadlock-mod-specimens.files/1",
+  "of": "LashGhostGauntlet_1.0.1",
+  "files": {
+    "materials/lash_ghost_gauntlet/ghost_glove_color_png_50c75f96.vtex_c": "3209519b2409a353f8b385ffb5fcae532b3e1c80c907071eccf4218feb8dd932",
+    "materials/lash_ghost_gauntlet/ghost_glove_glow_png_c376c2a3.vtex_c": "62af05435309fa421bc46526be649c62ad6f56766e984cc891da90a499f430aa",
+    "models/heroes_wip/lash/materials/lash_glove.vmat_c": "9c3462de7e190cee74b4a1ee4ae2d12e91ad80531ea2e559ccdd820ee504f1ce",
+    "models/heroes_wip/lash/materials/lash_glove_vmat_g_tmetalness_e9052f71.vtex_c": "661009bc80d14186444e2aefdf70576c7ec2c8bf7c2310b990e82cf491620a23",
+    "models/heroes_wip/lash/materials/lash_glove_vmat_g_tnormalroughness_2112616f.vtex_c": "610fc6d39227c45837ed86efafb6144bde67119aec55d4494c36807b33335381",
+    "models/heroes_wip/lash/materials/lash_glove_vmat_g_tnproutlinemask_73100e5a.vtex_c": "09767de4a05da7aeb192c1cb09915c958375e65110e114b22d80944e4546a021",
+    "models/heroes_wip/lash/materials/lash_glove_vmat_g_tnprtransmissivecolor_ffc09775.vtex_c": "9ea134d68d9e5be78af4f65e9177b6e1c299557dd3790b7a4725d6c6b6910b43"
+  }
+}

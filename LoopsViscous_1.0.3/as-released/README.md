@@ -2,10 +2,10 @@
 
 **What was done to it:** Nothing.
 
-**In game:** the mod shows as its maker meant. It loads and shows as its maker meant.
+**In game:** The mod shows as its maker meant. It loads and shows as its maker meant.
 
-**A mod manager should:** install. It is the working mod that every other case here is made from.
+**A mod manager should** install it. It is the working mod that the other cases here are made from.
 
-**How we know:** these files were put in the game on build 6942. The cat in the milk suit, from four sides, firing and as the Goo Ball. As it was made.
+**How we know:** This pak was put in the game on build 6942. The cat in the milk suit, from four sides, firing and as the Goo Ball. As it was made.
 
-**What Magician says:** This is not a matter for its linter.
+**What Magician's linter says:** It mentions M031, M060, M091, M122, M123, M172, and none of that is a reason to stop.

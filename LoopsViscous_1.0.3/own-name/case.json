@@ -1,30 +1,34 @@
 {
-  "schema": "deadlock-mod-specimens.made/1",
+  "schema": "deadlock-mod-specimens.case/2",
   "id": "LoopsViscous_1.0.3/own-name",
-  "mod": "LoopsViscous_1.0.3",
+  "mods": ["LoopsViscous_1.0.3"],
   "group": "broken",
   "title": "A pak that is not called pakNN_dir.vpk",
   "truth": {
     "effect": "no-change",
     "fault": "pak-name",
+    "also_wrong": [],
     "game": "The game mounts pak01_dir.vpk to pak99_dir.vpk from the addons folder and leaves every other name alone.",
     "manager": "clean-up-and-install",
+    "also_fine": [],
+    "result": ["LoopsViscous_1.0.3"],
     "why": "Give it a free number and it works"
   },
   "hazard": null,
   "evidence": {
     "kind": "format",
     "build": null,
-    "how": "it follows from how the files work."
+    "like": null,
+    "how": "It follows from how the files work. This pak was not looked at in game."
   },
   "made": {
     "from_sha256": "feea88a21de7c09e1dd6ee7c7be2ffee60d0e0de1537317e2622a4404d6f6372",
-    "changed": "Renamed pak20_dir.vpk to loopsviscous.vpk.",
-    "command": "magician specimens --mod <release> --out DIR",
-    "version": "0.9.1"
+    "changed": "Renamed pak20_dir.vpk to loopsviscous_dir.vpk.",
+    "pak_sha256": "06efeb1c0f3b52aec88511a58e33bc4c5de1298b599358e270b8c39046ac695c",
+    "version": "0.10.0"
   },
   "magician": {
-    "build": "6942",
+    "build": "6947",
     "new_codes": [
       {
         "code": "M050",
@@ -32,13 +36,15 @@
       }
     ],
     "stops_with": null,
-    "expected": "M050",
-    "agrees": true
+    "expected": "M050"
   },
-  "zip": {
-    "name": "own-name.zip",
-    "bytes": 66851666,
-    "sha256": "f02d9bbd89311213e99d7d3e66ed883054eab37230ab6da294e137ce7482ec37",
-    "members": ["loopsviscous.vpk"]
-  }
+  "paths": ["loopsviscous_dir.vpk"],
+  "downloads": [
+    {
+      "file": "LoopsViscous_1.0.3/own-name/LoopsViscous_1.0.3.zip",
+      "bytes": 55554147,
+      "sha256": "5bc0df2241d694b23d490bd25a327553b4d417e49fe4c74de397c4c17c995586"
+    }
+  ],
+  "members": ["LoopsViscous_1.0.3/CHANGELOG.md", "LoopsViscous_1.0.3/README.md", "LoopsViscous_1.0.3/README.txt", "LoopsViscous_1.0.3/hero-page-scene.vpk", "LoopsViscous_1.0.3/loopsviscous_dir.vpk", "LoopsViscous_1.0.3/previews/01-cover.jpg", "LoopsViscous_1.0.3/previews/02-the-cat.png", "LoopsViscous_1.0.3/previews/03-viscous-hero.png", "LoopsViscous_1.0.3/previews/04-puddle-punch.png", "LoopsViscous_1.0.3/previews/05-splatter.png", "LoopsViscous_1.0.3/previews/06-cube.png", "LoopsViscous_1.0.3/previews/07-goo-ball.png", "LoopsViscous_1.0.3/previews/08-hud-portrait.png"]
 }

@@ -1,0 +1,45 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "LoopsViscous_1.0.3/bytes-in-the-list",
+  "mods": ["LoopsViscous_1.0.3"],
+  "group": "harmless",
+  "title": "A pak that keeps the start of each file in its list",
+  "truth": {
+    "effect": "as-made",
+    "fault": null,
+    "also_wrong": [],
+    "game": "The game puts the two pieces together.",
+    "manager": "install",
+    "also_fine": [],
+    "result": ["LoopsViscous_1.0.3"],
+    "why": "A tool that skips the bytes in the list calls every file damaged. They are fine"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "game-alike",
+    "build": "6947",
+    "like": "LashGreySweatpants_1.0.6/bytes-in-the-list",
+    "how": "Another mod with the same done to it, LashGreySweatpants_1.0.6/bytes-in-the-list, was looked at on build 6947. Lash in his sweatpants with the glass gauntlet, from four sides and throwing punches. The same as the release. This pak was not looked at."
+  },
+  "made": {
+    "from_sha256": "feea88a21de7c09e1dd6ee7c7be2ffee60d0e0de1537317e2622a4404d6f6372",
+    "changed": "Wrote the pak again with the first 1,000 bytes of each file in the list, where the VPK format has a place for them.",
+    "pak_sha256": "f210441640ea87485fe0240d7be98c0ed42ed33f4ce537c2febf1922a9873507",
+    "version": "0.10.0"
+  },
+  "magician": {
+    "build": "6947",
+    "new_codes": [],
+    "stops_with": null,
+    "expected": null
+  },
+  "paths": ["pak20_dir.vpk"],
+  "downloads": [
+    {
+      "file": "LoopsViscous_1.0.3/bytes-in-the-list/LoopsViscous_1.0.3.zip",
+      "bytes": 55475626,
+      "sha256": "2d7fc5cac44c96632b109928f05fd6d94c1f445a2337adb9ae986543fe3da9f4"
+    }
+  ],
+  "members": ["LoopsViscous_1.0.3/CHANGELOG.md", "LoopsViscous_1.0.3/README.md", "LoopsViscous_1.0.3/README.txt", "LoopsViscous_1.0.3/hero-page-scene.vpk", "LoopsViscous_1.0.3/pak20_dir.vpk", "LoopsViscous_1.0.3/previews/01-cover.jpg", "LoopsViscous_1.0.3/previews/02-the-cat.png", "LoopsViscous_1.0.3/previews/03-viscous-hero.png", "LoopsViscous_1.0.3/previews/04-puddle-punch.png", "LoopsViscous_1.0.3/previews/05-splatter.png", "LoopsViscous_1.0.3/previews/06-cube.png", "LoopsViscous_1.0.3/previews/07-goo-ball.png", "LoopsViscous_1.0.3/previews/08-hud-portrait.png"]
+}

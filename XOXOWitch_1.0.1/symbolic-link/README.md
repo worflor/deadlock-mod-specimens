@@ -1,11 +1,11 @@
 # XOXOWitch_1.0.1: A zip with a link in it
 
-**What was done to it:** Added a link named latest that points at the folder above.
+**What was done to it:** Added a link named XOXOWitch_1.0.1/current that leads to ../.. and so out of the folder.
 
-**In game:** the mod shows as its maker meant. The game only ever sees the pak, which is a normal one.
+**In game:** The mod shows as its maker meant. The pak is a normal one.
 
-**A mod manager should:** refuse. A mod has no use for a link. A tool that makes it and then writes through it leaves the folder.
+**A mod manager should** refuse it. It can also clean it up and install it, or install it with a warning. A mod has no use for a link. A tool that makes it and then writes through it leaves the folder.
 
-**How we know:** it follows from how the files work.
+**How we know:** It follows from how the files work. This pak was not looked at in game.
 
-**What Magician says:** This is not a matter for its linter.
+**What Magician's linter says:** It has nothing to add.

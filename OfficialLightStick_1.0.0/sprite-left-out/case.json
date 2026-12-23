@@ -1,30 +1,34 @@
 {
-  "schema": "deadlock-mod-specimens.made/1",
+  "schema": "deadlock-mod-specimens.case/2",
   "id": "OfficialLightStick_1.0.0/sprite-left-out",
-  "mod": "OfficialLightStick_1.0.0",
+  "mods": ["OfficialLightStick_1.0.0"],
   "group": "broken",
   "title": "An effect whose picture was left out",
   "truth": {
     "effect": "looks-wrong",
     "fault": "file-left-out",
+    "also_wrong": [],
     "game": "The effect runs, and the picture it draws with does not load.",
-    "manager": "refuse",
-    "why": "A piece is missing, and only the maker has it"
+    "manager": "install-with-warning",
+    "also_fine": ["refuse"],
+    "result": ["OfficialLightStick_1.0.0/sprite-left-out"],
+    "why": "The rest of the mod works, and only its maker has the missing piece. A strict tool can refuse it"
   },
   "hazard": null,
   "evidence": {
     "kind": "game",
     "build": "6942",
-    "how": "these files were put in the game on build 6942. The stick and its badge show. The handle stays one flat dark red and never lights in the badge's colour. The game's log says the file was not found."
+    "like": null,
+    "how": "This pak was put in the game on build 6942. The stick and its badge show. The handle stays one flat dark red and never lights in the badge's colour. The game's log says the file was not found."
   },
   "made": {
     "from_sha256": "2187b600d7dc13fa6a69efbbe1af8af11676414c0151a059d2a7186c547c0bd8",
     "changed": "Took out materials/fazclair/fx/stick_tube.vtex_c, which particles/fazclair/muzzle_seg_0.vpcf_c and 30 more ask for.",
-    "command": "magician specimens --mod <release> --out DIR",
-    "version": "0.9.1"
+    "pak_sha256": "6fb48e9f054894130a9c33efefe8c73d48e4b8b29e41b32117a6a4ad64c816ee",
+    "version": "0.10.0"
   },
   "magician": {
-    "build": "6942",
+    "build": "6947",
     "new_codes": [
       {
         "code": "M030",
@@ -32,13 +36,15 @@
       }
     ],
     "stops_with": null,
-    "expected": "M030",
-    "agrees": true
+    "expected": "M030"
   },
-  "zip": {
-    "name": "sprite-left-out.zip",
-    "bytes": 20787212,
-    "sha256": "edc893ea67cecb0fc1c6bd7cc0bd89d4e0dcd08c9b193c0547882b9f71e55776",
-    "members": ["pak17_dir.vpk"]
-  }
+  "paths": ["materials/fazclair/fx/stick_tube.vtex_c"],
+  "downloads": [
+    {
+      "file": "OfficialLightStick_1.0.0/sprite-left-out/OfficialLightStick_1.0.0.zip",
+      "bytes": 11275994,
+      "sha256": "3a101cfa9e4c3bc4d80df9fabe5d08e5ca421332596cf61b4fa7d3febe87d98f"
+    }
+  ],
+  "members": ["OfficialLightStick_1.0.0/CHANGELOG.md", "OfficialLightStick_1.0.0/README.md", "OfficialLightStick_1.0.0/README.txt", "OfficialLightStick_1.0.0/pak17_dir.vpk", "OfficialLightStick_1.0.0/previews/cover.png", "OfficialLightStick_1.0.0/previews/in-game-change.png", "OfficialLightStick_1.0.0/previews/in-game-firing.png"]
 }

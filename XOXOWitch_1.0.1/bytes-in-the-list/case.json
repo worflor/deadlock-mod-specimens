@@ -1,0 +1,45 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "XOXOWitch_1.0.1/bytes-in-the-list",
+  "mods": ["XOXOWitch_1.0.1"],
+  "group": "harmless",
+  "title": "A pak that keeps the start of each file in its list",
+  "truth": {
+    "effect": "as-made",
+    "fault": null,
+    "also_wrong": [],
+    "game": "The game puts the two pieces together.",
+    "manager": "install",
+    "also_fine": [],
+    "result": ["XOXOWitch_1.0.1"],
+    "why": "A tool that skips the bytes in the list calls every file damaged. They are fine"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "game-alike",
+    "build": "6947",
+    "like": "LashGreySweatpants_1.0.6/bytes-in-the-list",
+    "how": "Another mod with the same done to it, LashGreySweatpants_1.0.6/bytes-in-the-list, was looked at on build 6947. Lash in his sweatpants with the glass gauntlet, from four sides and throwing punches. The same as the release. This pak was not looked at."
+  },
+  "made": {
+    "from_sha256": "57b358ffa2843daf995ae756b09029ea499c564f9cebf8fe0a4ca7d9473a3e9e",
+    "changed": "Wrote the pak again with the first 1,000 bytes of each file in the list, where the VPK format has a place for them.",
+    "pak_sha256": "6ed5240c0a7734c6645832e44542a801f435c12e2c05f5f882e6565621bba51c",
+    "version": "0.10.0"
+  },
+  "magician": {
+    "build": "6947",
+    "new_codes": [],
+    "stops_with": null,
+    "expected": null
+  },
+  "paths": ["pak14_dir.vpk"],
+  "downloads": [
+    {
+      "file": "XOXOWitch_1.0.1/bytes-in-the-list/XOXOWitch_1.0.1.zip",
+      "bytes": 26291262,
+      "sha256": "fa8343f879530ec6dab88bcb77cb3b99332a21bcb0139b0158c186ed1d51fdf1"
+    }
+  ],
+  "members": ["XOXOWitch_1.0.1/CHANGELOG.md", "XOXOWitch_1.0.1/README.md", "XOXOWitch_1.0.1/README.txt", "XOXOWitch_1.0.1/pak14_dir.vpk", "XOXOWitch_1.0.1/previews/01-cover.jpg", "XOXOWitch_1.0.1/previews/02-in-game-reload.jpg", "XOXOWitch_1.0.1/previews/03-in-game-fight.jpg", "XOXOWitch_1.0.1/previews/04-park-bench.jpg"]
+}

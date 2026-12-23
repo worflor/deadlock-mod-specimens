@@ -1,30 +1,34 @@
 {
-  "schema": "deadlock-mod-specimens.made/1",
+  "schema": "deadlock-mod-specimens.case/2",
   "id": "MaidLash_N7-Grand-Service_1.0.6/events-left-out",
-  "mod": "MaidLash_N7-Grand-Service_1.0.6",
+  "mods": ["MaidLash_N7-Grand-Service_1.0.6"],
   "group": "broken",
   "title": "A sound event file with half its events missing",
   "truth": {
     "effect": "missing",
     "fault": "events-left-out",
-    "game": "The file replaces the game's whole. Events it lacks are gone.",
+    "also_wrong": [],
+    "game": "The game uses this file instead of its own, whole. The events it lacks are gone, and their sounds with them.",
     "manager": "install-with-warning",
-    "why": "It loads, and the player loses sounds that matter in a fight"
+    "also_fine": ["refuse"],
+    "result": ["MaidLash_N7-Grand-Service_1.0.6/events-left-out"],
+    "why": "It loads and looks right, and the player loses sounds that matter in a fight"
   },
   "hazard": null,
   "evidence": {
     "kind": "game-alike",
-    "build": null,
-    "how": "seen in game with another mod that had the same done to it."
+    "build": "6947",
+    "like": "LoopsViscous_1.0.3/events-left-out",
+    "how": "Another mod with the same done to it, LoopsViscous_1.0.3/events-left-out, was looked at on build 6947. The skin shows. The game printed each sound as it started: his ultimate played none of its four sounds (cast, roll, hit, end), all of which the released skin plays, and his footsteps were gone too. His voice line and his gun still sounded. This pak was not looked at."
   },
   "made": {
     "from_sha256": "da27032986a79ed54e6b0f10a3bed833a647116b816bd2405413e6cc42e1257f",
     "changed": "Left 20 of the 39 sound events out of soundevents/hero/lash.vsndevts_c.",
-    "command": "magician specimens --mod <release> --out DIR",
-    "version": "0.9.1"
+    "pak_sha256": "0a6dbf4258bed1f2c1be52c1b15d495fd5f07b3c6cc62c5f2116dd6cc0f0c9c6",
+    "version": "0.10.0"
   },
   "magician": {
-    "build": "6942",
+    "build": "6947",
     "new_codes": [
       {
         "code": "M031",
@@ -36,13 +40,15 @@
       }
     ],
     "stops_with": null,
-    "expected": "M063",
-    "agrees": true
+    "expected": "M063"
   },
-  "zip": {
-    "name": "events-left-out.zip",
-    "bytes": 117852812,
-    "sha256": "abbebcddeb45f8cfeeb04cc85d880f6e3309e98f65e3c8e3ae864bf296360204",
-    "members": ["pak10_dir.vpk"]
-  }
+  "paths": ["soundevents/hero/lash.vsndevts_c"],
+  "downloads": [
+    {
+      "file": "MaidLash_N7-Grand-Service_1.0.6/events-left-out/MaidLash_N7-Grand-Service_1.0.6.zip",
+      "bytes": 49817535,
+      "sha256": "0783b1ea3e28276328505d3b5f2bb79ba06961031ebbd1ce0a0c709392e22cef"
+    }
+  ],
+  "members": ["MaidLash_N7-Grand-Service_1.0.6/CHANGELOG.md", "MaidLash_N7-Grand-Service_1.0.6/README.md", "MaidLash_N7-Grand-Service_1.0.6/README.txt", "MaidLash_N7-Grand-Service_1.0.6/hero-page-scene.vpk", "MaidLash_N7-Grand-Service_1.0.6/pak10_dir.vpk", "MaidLash_N7-Grand-Service_1.0.6/previews/01-cover.jpg", "MaidLash_N7-Grand-Service_1.0.6/previews/02-hero-closeup.jpg", "MaidLash_N7-Grand-Service_1.0.6/previews/03-lash-front.png", "MaidLash_N7-Grand-Service_1.0.6/previews/04-lash-back.png", "MaidLash_N7-Grand-Service_1.0.6/previews/05-lash-side.png", "MaidLash_N7-Grand-Service_1.0.6/previews/06-lash-apron.png"]
 }

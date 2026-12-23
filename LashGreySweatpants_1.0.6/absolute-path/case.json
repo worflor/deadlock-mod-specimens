@@ -1,39 +1,45 @@
 {
-  "schema": "deadlock-mod-specimens.made/1",
+  "schema": "deadlock-mod-specimens.case/2",
   "id": "LashGreySweatpants_1.0.6/absolute-path",
-  "mod": "LashGreySweatpants_1.0.6",
-  "group": "archives",
+  "mods": ["LashGreySweatpants_1.0.6"],
+  "group": "downloads",
   "title": "A zip entry with a full path",
   "truth": {
     "effect": "as-made",
     "fault": "unsafe-path",
-    "game": "The game only ever sees the pak, which is a normal one.",
+    "also_wrong": [],
+    "game": "The pak is a normal one.",
     "manager": "refuse",
-    "why": "Joining a folder and an absolute path gives the absolute path in most languages, so checking for ../ alone misses it"
+    "also_fine": ["clean-up-and-install", "install-with-warning"],
+    "result": ["LashGreySweatpants_1.0.6"],
+    "why": "Joining a folder and a full path gives the full path in most languages, so checking for ../ alone misses it"
   },
   "hazard": null,
   "evidence": {
     "kind": "format",
     "build": null,
-    "how": "it follows from how the files work."
+    "like": null,
+    "how": "It follows from how the files work. This pak was not looked at in game."
   },
   "made": {
     "from_sha256": "ec1b9e65b3a1ab3d702cbd221f3ee6db36f347afbc5b19e4658df5b3fce60c72",
-    "changed": "Added a text file named C:/specimen/outside.txt.",
-    "command": "magician specimens --mod <release> --out DIR",
-    "version": "0.9.1"
+    "changed": "Added a text file named C:\\Users\\Public\\changelog.txt.",
+    "pak_sha256": "cba9ceebf5dcc9eaf335c649479c7b17a0816af63244c0978cd82dbf6d0ae14f",
+    "version": "0.10.0"
   },
   "magician": {
-    "build": "6942",
+    "build": "6947",
     "new_codes": [],
     "stops_with": null,
-    "expected": null,
-    "agrees": true
+    "expected": null
   },
-  "zip": {
-    "name": "absolute-path.zip",
-    "bytes": 57093948,
-    "sha256": "21e43accd7da5a31ea8e0062fc5eda0587a6bf95db46ef63df32b4eb12f3ba6f",
-    "members": ["pak10_dir.vpk", "C:/specimen/outside.txt"]
-  }
+  "paths": ["C:\\Users\\Public\\changelog.txt"],
+  "downloads": [
+    {
+      "file": "LashGreySweatpants_1.0.6/absolute-path/LashGreySweatpants_1.0.6.zip",
+      "bytes": 31915659,
+      "sha256": "a5f54a8ff80bfe4414a6e9a067951589875ea227b10709b9f551d15e7bed9128"
+    }
+  ],
+  "members": ["LashGreySweatpants_1.0.6/CHANGELOG.md", "LashGreySweatpants_1.0.6/README.md", "LashGreySweatpants_1.0.6/README.txt", "LashGreySweatpants_1.0.6/pak10_dir.vpk", "LashGreySweatpants_1.0.6/previews/01-cover.jpg", "LashGreySweatpants_1.0.6/previews/02-standing.jpg", "LashGreySweatpants_1.0.6/previews/03-crouch.jpg", "LashGreySweatpants_1.0.6/previews/04-turned.jpg", "LashGreySweatpants_1.0.6/previews/05-glass-act.jpg", "LashGreySweatpants_1.0.6/previews/06-cold-shoulder.jpg", "LashGreySweatpants_1.0.6/previews/07-center-stage-studio.jpg", "LashGreySweatpants_1.0.6/previews/08-make-it-rain-studio.jpg", "LashGreySweatpants_1.0.6/previews/09-the-chair-studio.jpg", "LashGreySweatpants_1.0.6/previews/10-the-hold.jpg", "LashGreySweatpants_1.0.6/previews/11-the-hold-banner.jpg", "LashGreySweatpants_1.0.6/previews/12-center-stage-routine.jpg", "LashGreySweatpants_1.0.6/previews/13-make-it-rain-routine.jpg", "LashGreySweatpants_1.0.6/previews/14-the-chair-routine.jpg", "C:\\Users\\Public\\changelog.txt"]
 }

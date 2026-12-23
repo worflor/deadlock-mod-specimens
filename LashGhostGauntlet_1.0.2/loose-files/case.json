@@ -1,39 +1,45 @@
 {
-  "schema": "deadlock-mod-specimens.made/1",
+  "schema": "deadlock-mod-specimens.case/2",
   "id": "LashGhostGauntlet_1.0.2/loose-files",
-  "mod": "LashGhostGauntlet_1.0.2",
-  "group": "archives",
+  "mods": ["LashGhostGauntlet_1.0.2"],
+  "group": "downloads",
   "title": "The mod's files, never packed",
   "truth": {
-    "effect": "as-made",
+    "effect": "no-change",
     "fault": "loose-files",
-    "game": "Packed as a pak, it is a normal mod.",
+    "also_wrong": [],
+    "game": "The game reads paks from the addons folder. Packed as one, it is a normal mod.",
     "manager": "clean-up-and-install",
+    "also_fine": [],
+    "result": ["LashGhostGauntlet_1.0.2"],
     "why": "Folders such as models, materials and panorama with files that end in _c are a mod somebody forgot to pack. Pack them"
   },
   "hazard": null,
   "evidence": {
     "kind": "format",
     "build": null,
-    "how": "it follows from how the files work."
+    "like": null,
+    "how": "It follows from how the files work. This pak was not looked at in game."
   },
   "made": {
     "from_sha256": "106aaa7ca18601fd682e5dc3c23643cd417875d61dc294dd325d8297d35e4bf5",
-    "changed": "Put its 7 files in the zip as they are, with no pak.",
-    "command": "magician specimens --mod <release> --out DIR",
-    "version": "0.9.1"
+    "changed": "Put the pak's 7 files in the zip as they are, with no pak.",
+    "pak_sha256": null,
+    "version": "0.10.0"
   },
   "magician": {
-    "build": "6942",
+    "build": "6947",
     "new_codes": [],
     "stops_with": null,
-    "expected": null,
-    "agrees": true
+    "expected": null
   },
-  "zip": {
-    "name": "loose-files.zip",
-    "bytes": 8400721,
-    "sha256": "d806f178612eba7570cf8d2d4b58eb09ed60ded4b88355f96851224153f346a3",
-    "members": ["models/heroes_wip/lash/materials/lash_glove.vmat_c", "materials/lash_ghost_gauntlet/ghost_glove_color_png_50c75f96.vtex_c", "materials/lash_ghost_gauntlet/ghost_glove_glow_png_c376c2a3.vtex_c", "models/heroes_wip/lash/materials/lash_glove_vmat_g_tmetalness_e9052f71.vtex_c", "models/heroes_wip/lash/materials/lash_glove_vmat_g_tnormalroughness_2112616f.vtex_c", "models/heroes_wip/lash/materials/lash_glove_vmat_g_tnproutlinemask_73100e5a.vtex_c", "models/heroes_wip/lash/materials/lash_glove_vmat_g_tnprtransmissivecolor_ffc09775.vtex_c"]
-  }
+  "paths": [],
+  "downloads": [
+    {
+      "file": "LashGhostGauntlet_1.0.2/loose-files/LashGhostGauntlet_1.0.2.zip",
+      "bytes": 3715546,
+      "sha256": "5ef86ad049c600698e394cd3898d430aefc067c730ceba499b553d39ade841b0"
+    }
+  ],
+  "members": ["LashGhostGauntlet_1.0.2/CHANGELOG.md", "LashGhostGauntlet_1.0.2/README.md", "LashGhostGauntlet_1.0.2/README.txt", "LashGhostGauntlet_1.0.2/models/heroes_wip/lash/materials/lash_glove.vmat_c", "LashGhostGauntlet_1.0.2/materials/lash_ghost_gauntlet/ghost_glove_color_png_50c75f96.vtex_c", "LashGhostGauntlet_1.0.2/materials/lash_ghost_gauntlet/ghost_glove_glow_png_c376c2a3.vtex_c", "LashGhostGauntlet_1.0.2/models/heroes_wip/lash/materials/lash_glove_vmat_g_tmetalness_e9052f71.vtex_c", "LashGhostGauntlet_1.0.2/models/heroes_wip/lash/materials/lash_glove_vmat_g_tnormalroughness_2112616f.vtex_c", "LashGhostGauntlet_1.0.2/models/heroes_wip/lash/materials/lash_glove_vmat_g_tnproutlinemask_73100e5a.vtex_c", "LashGhostGauntlet_1.0.2/models/heroes_wip/lash/materials/lash_glove_vmat_g_tnprtransmissivecolor_ffc09775.vtex_c", "LashGhostGauntlet_1.0.2/previews/01-cover.png", "LashGhostGauntlet_1.0.2/previews/02-in-game-close.png", "LashGhostGauntlet_1.0.2/previews/03-in-game-turn.png"]
 }

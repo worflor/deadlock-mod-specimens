@@ -1,39 +1,45 @@
 {
-  "schema": "deadlock-mod-specimens.made/1",
+  "schema": "deadlock-mod-specimens.case/2",
   "id": "LoopsViscous_1.0.3/loose-files",
-  "mod": "LoopsViscous_1.0.3",
-  "group": "archives",
+  "mods": ["LoopsViscous_1.0.3"],
+  "group": "downloads",
   "title": "The mod's files, never packed",
   "truth": {
-    "effect": "as-made",
+    "effect": "no-change",
     "fault": "loose-files",
-    "game": "Packed as a pak, it is a normal mod.",
+    "also_wrong": [],
+    "game": "The game reads paks from the addons folder. Packed as one, it is a normal mod.",
     "manager": "clean-up-and-install",
+    "also_fine": [],
+    "result": ["LoopsViscous_1.0.3"],
     "why": "Folders such as models, materials and panorama with files that end in _c are a mod somebody forgot to pack. Pack them"
   },
   "hazard": null,
   "evidence": {
     "kind": "format",
     "build": null,
-    "how": "it follows from how the files work."
+    "like": null,
+    "how": "It follows from how the files work. This pak was not looked at in game."
   },
   "made": {
     "from_sha256": "feea88a21de7c09e1dd6ee7c7be2ffee60d0e0de1537317e2622a4404d6f6372",
-    "changed": "Put its 480 files in the zip as they are, with no pak.",
-    "command": "magician specimens --mod <release> --out DIR",
-    "version": "0.9.1"
+    "changed": "Put the pak's 480 files in the zip as they are, with no pak.",
+    "pak_sha256": null,
+    "version": "0.10.0"
   },
   "magician": {
-    "build": "6942",
+    "build": "6947",
     "new_codes": [],
     "stops_with": null,
-    "expected": null,
-    "agrees": true
+    "expected": null
   },
-  "zip": {
-    "name": "loose-files.zip",
-    "bytes": 58487570,
-    "sha256": "7353380b4ad821618aed67a436951f783bf15f542a74187c4d4156a395a74fff",
-    "members": ["480 files"]
-  }
+  "paths": [],
+  "downloads": [
+    {
+      "file": "LoopsViscous_1.0.3/loose-files/LoopsViscous_1.0.3.zip",
+      "bytes": 56154140,
+      "sha256": "4fe18fe7b1c441c7e9e0b8c193c7ab8de1023141666757059c16c0ba5af03ded"
+    }
+  ],
+  "members": ["492 files"]
 }

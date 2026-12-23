@@ -1,8 +1,10 @@
 cff-version: 1.2.0
 title: Deadlock mod specimens
-message: If you use this set in something you publish, please cite it.
+message: If you use this set in something you publish, please cite it with the build in the tag you used.
+abstract: Released Deadlock skins, each broken on purpose in one known way and labelled. The labels and scripts are MIT. The skins in the downloads have a licence of their own, LICENSE-SKINS.md.
 type: dataset
 authors:
-  - alias: worflor
-license: MIT
+  - alias: woflo
+license-url: https://github.com/worflor/deadlock-mod-specimens#licence
 repository-code: https://github.com/worflor/deadlock-mod-specimens
+url: https://woflo.dev/deadlock-skins/

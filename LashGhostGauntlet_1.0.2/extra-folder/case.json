@@ -1,30 +1,34 @@
 {
-  "schema": "deadlock-mod-specimens.made/1",
+  "schema": "deadlock-mod-specimens.case/2",
   "id": "LashGhostGauntlet_1.0.2/extra-folder",
-  "mod": "LashGhostGauntlet_1.0.2",
+  "mods": ["LashGhostGauntlet_1.0.2"],
   "group": "broken",
   "title": "The files sit one folder too deep",
   "truth": {
     "effect": "no-change",
     "fault": "path-depth",
-    "game": "No path matches one the game asks for.",
+    "also_wrong": [],
+    "game": "No path in the pak is one the game asks for.",
     "manager": "clean-up-and-install",
+    "also_fine": [],
+    "result": ["LashGhostGauntlet_1.0.2"],
     "why": "Drop the first folder when the paths under it are ones the game has"
   },
   "hazard": null,
   "evidence": {
     "kind": "game-alike",
-    "build": null,
-    "how": "seen in game with another mod that had the same done to it."
+    "build": "6947",
+    "like": "OfficialLightStick_1.0.0/extra-folder",
+    "how": "Another mod with the same done to it, OfficialLightStick_1.0.0/extra-folder, was looked at on build 6947. He holds his own cane. Nothing of the light stick shows. This pak was not looked at."
   },
   "made": {
     "from_sha256": "106aaa7ca18601fd682e5dc3c23643cd417875d61dc294dd325d8297d35e4bf5",
-    "changed": "Put all 7 files inside a folder called addon.",
-    "command": "magician specimens --mod <release> --out DIR",
-    "version": "0.9.1"
+    "changed": "Put all 7 files of the pak inside a folder called lashghostgauntlet.",
+    "pak_sha256": "f7b22e01064de4340b0df41cca4f77b9e0bad6ee2349a7573aa70e76173651dc",
+    "version": "0.10.0"
   },
   "magician": {
-    "build": "6942",
+    "build": "6947",
     "new_codes": [
       {
         "code": "M030",
@@ -36,13 +40,15 @@
       }
     ],
     "stops_with": null,
-    "expected": "M031",
-    "agrees": true
+    "expected": "M031"
   },
-  "zip": {
-    "name": "extra-folder.zip",
-    "bytes": 8406913,
-    "sha256": "3b1b9ec6153de360d8ff7d7a0e63ed09745610db4589bc3ef9e26c4767f9b816",
-    "members": ["pak09_dir.vpk"]
-  }
+  "paths": ["lashghostgauntlet/"],
+  "downloads": [
+    {
+      "file": "LashGhostGauntlet_1.0.2/extra-folder/LashGhostGauntlet_1.0.2.zip",
+      "bytes": 3713344,
+      "sha256": "d7d8b6b2d5f1f9bc0706f79e182afe61ea8027dc603ed3f9456f5276f0a86f90"
+    }
+  ],
+  "members": ["LashGhostGauntlet_1.0.2/CHANGELOG.md", "LashGhostGauntlet_1.0.2/README.md", "LashGhostGauntlet_1.0.2/README.txt", "LashGhostGauntlet_1.0.2/pak09_dir.vpk", "LashGhostGauntlet_1.0.2/previews/01-cover.png", "LashGhostGauntlet_1.0.2/previews/02-in-game-close.png", "LashGhostGauntlet_1.0.2/previews/03-in-game-turn.png"]
 }

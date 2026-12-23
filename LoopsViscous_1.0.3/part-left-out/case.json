@@ -1,0 +1,45 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "LoopsViscous_1.0.3/part-left-out",
+  "mods": ["LoopsViscous_1.0.3"],
+  "group": "broken",
+  "title": "Half of a pak in two files",
+  "truth": {
+    "effect": "no-change",
+    "fault": "part-left-out",
+    "also_wrong": [],
+    "game": "The pak's list points into a file that is not there, so the game can't read anything in it.",
+    "manager": "refuse",
+    "also_fine": [],
+    "result": null,
+    "why": "Half of the download is missing, and nothing here puts it back"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "format",
+    "build": null,
+    "like": null,
+    "how": "It follows from how the files work. This pak was not looked at in game."
+  },
+  "made": {
+    "from_sha256": "feea88a21de7c09e1dd6ee7c7be2ffee60d0e0de1537317e2622a4404d6f6372",
+    "changed": "Split the pak into its list, pak20_dir.vpk, and its files, pak20_000.vpk. Left the second out.",
+    "pak_sha256": "ac7adad8f459fd7487dc464713cd2e64ea32460d63a1ba253f7ea16124a29ff7",
+    "version": "0.10.0"
+  },
+  "magician": {
+    "build": "6947",
+    "new_codes": [],
+    "stops_with": "bad vpk: pak20_000.vpk is missing: this pak is only the list, and materials/loops_viscous/fx/fx_cereal.vmat_c is in that part of it",
+    "expected": null
+  },
+  "paths": ["pak20_000.vpk"],
+  "downloads": [
+    {
+      "file": "LoopsViscous_1.0.3/part-left-out/LoopsViscous_1.0.3.zip",
+      "bytes": 20506906,
+      "sha256": "5da34924442efbbe983bf72821ee829a59a4db9737f86da01977db70a04433d9"
+    }
+  ],
+  "members": ["LoopsViscous_1.0.3/CHANGELOG.md", "LoopsViscous_1.0.3/README.md", "LoopsViscous_1.0.3/README.txt", "LoopsViscous_1.0.3/hero-page-scene.vpk", "LoopsViscous_1.0.3/pak20_dir.vpk", "LoopsViscous_1.0.3/previews/01-cover.jpg", "LoopsViscous_1.0.3/previews/02-the-cat.png", "LoopsViscous_1.0.3/previews/03-viscous-hero.png", "LoopsViscous_1.0.3/previews/04-puddle-punch.png", "LoopsViscous_1.0.3/previews/05-splatter.png", "LoopsViscous_1.0.3/previews/06-cube.png", "LoopsViscous_1.0.3/previews/07-goo-ball.png", "LoopsViscous_1.0.3/previews/08-hud-portrait.png"]
+}

@@ -1,11 +1,11 @@
-# XOXOWitch_1.0.1: A pak that was not downloaded to the end
+# XOXOWitch_1.0.1: A pak that ends too early
 
-**What was done to it:** Kept the first 36901335 of its 61502226 bytes.
+**What was done to it:** Kept the first 12300444 of the pak's 61502226 bytes.
 
-**In game:** the game looks as if the mod were not there. The list says that files run past the end of the pak, so the game can't read them.
+**In game:** The game looks as if the mod were not there. The pak's list says that files run past its end, so the game can't read them.
 
-**A mod manager should:** refuse. The download is damaged. Fetch it again.
+**A mod manager should** refuse it. The download is damaged. Fetch it again.
 
-**How we know:** it follows from how the files work.
+**How we know:** It follows from how the files work. This pak was not looked at in game.
 
-**What Magician says:** It stops: bad vpk: models/heroes_wip/baba/materials/hotline_gem_color_png_af75ba81.vtex_c: 1400244 bytes at offset 36244282 run past the end of the 36901335-byte archive.
+**What Magician's linter says:** It can't read the pak: bad vpk: sounds/weapons/baba/baba_wpn_tail_buffed_02.vsnd_c: 248574 bytes at offset 12206087 run past the end of the 12300444-byte archive.

@@ -1,11 +1,11 @@
 # LoopsViscous_1.0.3: Capital letters in a path
 
-**What was done to it:** Renamed models/abilities/viscous_cube.vmdl_c to models/abilities/Viscous_cube.vmdl_c.
+**What was done to it:** Renamed models/abilities/viscous_cube.vmdl_c to models/Abilities/viscous_cube.vmdl_c.
 
-**In game:** one of two mods shows, or part of one. The game looks paths up in lowercase and never finds this one. It shows its own file there, and the rest of the mod works.
+**In game:** Only part of what was installed shows. The game looks paths up in lowercase and never finds this one. It shows its own file there, and the rest of the mod works.
 
-**A mod manager should:** clean up and install. Lowercase every path in the pak and it works.
+**A mod manager should** clean it up and install it. It can also install it with a warning. Lowercase every path in the pak and it works.
 
-**How we know:** seen in game with another mod that had the same done to it.
+**How we know:** Another mod with the same done to it, VenatorGreySweatpants_1.0.0/capital-letters, was looked at on build 6947. Venator is in his own clothes with his own guns. This pak was not looked at.
 
-**What Magician says:** It says M001.
+**What Magician's linter says:** It reports M001.

@@ -1,30 +1,34 @@
 {
-  "schema": "deadlock-mod-specimens.made/1",
+  "schema": "deadlock-mod-specimens.case/2",
   "id": "LashGhostGauntlet_1.0.2/capital-letters",
-  "mod": "LashGhostGauntlet_1.0.2",
+  "mods": ["LashGhostGauntlet_1.0.2"],
   "group": "broken",
   "title": "Capital letters in a path",
   "truth": {
     "effect": "no-change",
     "fault": "path-case",
+    "also_wrong": [],
     "game": "The game looks paths up in lowercase and never finds this one. It shows its own file there.",
     "manager": "clean-up-and-install",
+    "also_fine": [],
+    "result": ["LashGhostGauntlet_1.0.2"],
     "why": "Lowercase every path in the pak and it works"
   },
   "hazard": null,
   "evidence": {
     "kind": "game-alike",
-    "build": null,
-    "how": "seen in game with another mod that had the same done to it."
+    "build": "6947",
+    "like": "VenatorGreySweatpants_1.0.0/capital-letters",
+    "how": "Another mod with the same done to it, VenatorGreySweatpants_1.0.0/capital-letters, was looked at on build 6947. Venator is in his own clothes with his own guns. This pak was not looked at."
   },
   "made": {
     "from_sha256": "106aaa7ca18601fd682e5dc3c23643cd417875d61dc294dd325d8297d35e4bf5",
     "changed": "Renamed models/heroes_wip/lash/materials/lash_glove.vmat_c to models/heroes_wip/lash/materials/Lash_glove.vmat_c.",
-    "command": "magician specimens --mod <release> --out DIR",
-    "version": "0.9.1"
+    "pak_sha256": "95d60408494480be393cef42cad9a7270c36a20731befa47aa82e1fb8e5cf53f",
+    "version": "0.10.0"
   },
   "magician": {
-    "build": "6942",
+    "build": "6947",
     "new_codes": [
       {
         "code": "M001",
@@ -36,13 +40,15 @@
       }
     ],
     "stops_with": null,
-    "expected": "M001",
-    "agrees": true
+    "expected": "M001"
   },
-  "zip": {
-    "name": "capital-letters.zip",
-    "bytes": 8406895,
-    "sha256": "842412778529a53f821a6e37c197e53a32d2e09485e79af717a658ba460edbcd",
-    "members": ["pak09_dir.vpk"]
-  }
+  "paths": ["models/heroes_wip/lash/materials/Lash_glove.vmat_c"],
+  "downloads": [
+    {
+      "file": "LashGhostGauntlet_1.0.2/capital-letters/LashGhostGauntlet_1.0.2.zip",
+      "bytes": 3713341,
+      "sha256": "cd773cf1dacc319f2da79be4b7594aede41bf7c918cbf968a6b5de7cd6e99c6a"
+    }
+  ],
+  "members": ["LashGhostGauntlet_1.0.2/CHANGELOG.md", "LashGhostGauntlet_1.0.2/README.md", "LashGhostGauntlet_1.0.2/README.txt", "LashGhostGauntlet_1.0.2/pak09_dir.vpk", "LashGhostGauntlet_1.0.2/previews/01-cover.png", "LashGhostGauntlet_1.0.2/previews/02-in-game-close.png", "LashGhostGauntlet_1.0.2/previews/03-in-game-turn.png"]
 }

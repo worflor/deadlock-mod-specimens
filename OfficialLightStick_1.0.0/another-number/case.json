@@ -1,39 +1,45 @@
 {
-  "schema": "deadlock-mod-specimens.made/1",
+  "schema": "deadlock-mod-specimens.case/2",
   "id": "OfficialLightStick_1.0.0/another-number",
-  "mod": "OfficialLightStick_1.0.0",
-  "group": "looks-broken",
+  "mods": ["OfficialLightStick_1.0.0"],
+  "group": "harmless",
   "title": "The pak under another number",
   "truth": {
     "effect": "as-made",
     "fault": null,
+    "also_wrong": [],
     "game": "Any number from 01 to 99 is read.",
     "manager": "install",
+    "also_fine": [],
+    "result": ["OfficialLightStick_1.0.0"],
     "why": "Players and managers renumber paks all the time. Know a mod by its files, not by its number"
   },
   "hazard": null,
   "evidence": {
     "kind": "format",
     "build": null,
-    "how": "it follows from how the files work."
+    "like": null,
+    "how": "It follows from how the files work. This pak was not looked at in game."
   },
   "made": {
     "from_sha256": "2187b600d7dc13fa6a69efbbe1af8af11676414c0151a059d2a7186c547c0bd8",
-    "changed": "Renamed pak17_dir.vpk to pak77_dir.vpk.",
-    "command": "magician specimens --mod <release> --out DIR",
-    "version": "0.9.1"
+    "changed": "Renamed pak17_dir.vpk to pak58_dir.vpk.",
+    "pak_sha256": "596d021e6135a7d9b1f744ab8789c2723d53af19bf88bc2e5696be99f16b4163",
+    "version": "0.10.0"
   },
   "magician": {
-    "build": "6942",
+    "build": "6947",
     "new_codes": [],
     "stops_with": null,
-    "expected": null,
-    "agrees": true
+    "expected": null
   },
-  "zip": {
-    "name": "another-number.zip",
-    "bytes": 20790701,
-    "sha256": "b2dde42054c850e08f49ec5a43a52a10f1ec5b19d2968eb91fdab53c7b6872be",
-    "members": ["pak77_dir.vpk"]
-  }
+  "paths": ["pak58_dir.vpk"],
+  "downloads": [
+    {
+      "file": "OfficialLightStick_1.0.0/another-number/OfficialLightStick_1.0.0.zip",
+      "bytes": 11276931,
+      "sha256": "49317dd60b2b7c45d2e1b587912a474da329fb079c466957ff2405cad35a116e"
+    }
+  ],
+  "members": ["OfficialLightStick_1.0.0/CHANGELOG.md", "OfficialLightStick_1.0.0/README.md", "OfficialLightStick_1.0.0/README.txt", "OfficialLightStick_1.0.0/pak58_dir.vpk", "OfficialLightStick_1.0.0/previews/cover.png", "OfficialLightStick_1.0.0/previews/in-game-change.png", "OfficialLightStick_1.0.0/previews/in-game-firing.png"]
 }

@@ -1,0 +1,45 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "VenatorGreySweatpants_1.0.0/bytes-in-the-list",
+  "mods": ["VenatorGreySweatpants_1.0.0"],
+  "group": "harmless",
+  "title": "A pak that keeps the start of each file in its list",
+  "truth": {
+    "effect": "as-made",
+    "fault": null,
+    "also_wrong": [],
+    "game": "The game puts the two pieces together.",
+    "manager": "install",
+    "also_fine": [],
+    "result": ["VenatorGreySweatpants_1.0.0"],
+    "why": "A tool that skips the bytes in the list calls every file damaged. They are fine"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "game-alike",
+    "build": "6947",
+    "like": "LashGreySweatpants_1.0.6/bytes-in-the-list",
+    "how": "Another mod with the same done to it, LashGreySweatpants_1.0.6/bytes-in-the-list, was looked at on build 6947. Lash in his sweatpants with the glass gauntlet, from four sides and throwing punches. The same as the release. This pak was not looked at."
+  },
+  "made": {
+    "from_sha256": "466dde60c6a6655f95c54c5d149f52fb83d84847a81e0ac3fee67ab07eae5a6f",
+    "changed": "Wrote the pak again with the first 1,000 bytes of each file in the list, where the VPK format has a place for them.",
+    "pak_sha256": "7aa3ded6834768182494838a0c72ca9937800ef3b47cbe5db94f15fc63ecf3dd",
+    "version": "0.10.0"
+  },
+  "magician": {
+    "build": "6947",
+    "new_codes": [],
+    "stops_with": null,
+    "expected": null
+  },
+  "paths": ["pak16_dir.vpk"],
+  "downloads": [
+    {
+      "file": "VenatorGreySweatpants_1.0.0/bytes-in-the-list/VenatorGreySweatpants_1.0.0.zip",
+      "bytes": 66706633,
+      "sha256": "db1c9ac7a56ee8614dacb4dbb536a20e47a4a26460d2dc09dbaa2f5d2fbb7240"
+    }
+  ],
+  "members": ["VenatorGreySweatpants_1.0.0/CHANGELOG.md", "VenatorGreySweatpants_1.0.0/README.md", "VenatorGreySweatpants_1.0.0/README.txt", "VenatorGreySweatpants_1.0.0/pak16_dir.vpk", "VenatorGreySweatpants_1.0.0/previews/01-cover.jpg", "VenatorGreySweatpants_1.0.0/previews/02-ingame-run.jpg", "VenatorGreySweatpants_1.0.0/previews/03-checking-the-ash.jpg", "VenatorGreySweatpants_1.0.0/previews/04-ingame-ghost-gun.jpg", "VenatorGreySweatpants_1.0.0/previews/05-ingame-off-duty.jpg", "VenatorGreySweatpants_1.0.0/previews/06-ingame-knockback.jpg", "VenatorGreySweatpants_1.0.0/previews/07-ingame-crouched.jpg", "VenatorGreySweatpants_1.0.0/previews/08-ingame-weapon-swap.jpg", "VenatorGreySweatpants_1.0.0/previews/09-sacred-heart.jpg", "VenatorGreySweatpants_1.0.0/previews/10-holy-card.jpg", "VenatorGreySweatpants_1.0.0/previews/11-chapel.jpg", "VenatorGreySweatpants_1.0.0/previews/12-ingame-hero-select.jpg", "VenatorGreySweatpants_1.0.0/previews/13-ingame-back.jpg"]
+}

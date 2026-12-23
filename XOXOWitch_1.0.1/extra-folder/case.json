@@ -1,30 +1,34 @@
 {
-  "schema": "deadlock-mod-specimens.made/1",
+  "schema": "deadlock-mod-specimens.case/2",
   "id": "XOXOWitch_1.0.1/extra-folder",
-  "mod": "XOXOWitch_1.0.1",
+  "mods": ["XOXOWitch_1.0.1"],
   "group": "broken",
   "title": "The files sit one folder too deep",
   "truth": {
     "effect": "no-change",
     "fault": "path-depth",
-    "game": "No path matches one the game asks for.",
+    "also_wrong": [],
+    "game": "No path in the pak is one the game asks for.",
     "manager": "clean-up-and-install",
+    "also_fine": [],
+    "result": ["XOXOWitch_1.0.1"],
     "why": "Drop the first folder when the paths under it are ones the game has"
   },
   "hazard": null,
   "evidence": {
-    "kind": "game-alike",
-    "build": null,
-    "how": "seen in game with another mod that had the same done to it."
+    "kind": "game",
+    "build": "6947",
+    "like": null,
+    "how": "This pak was put in the game on build 6947. The witch is the game's own, with her cup of coffee where the phone should be. Nothing of the skin shows."
   },
   "made": {
     "from_sha256": "57b358ffa2843daf995ae756b09029ea499c564f9cebf8fe0a4ca7d9473a3e9e",
-    "changed": "Put all 137 files inside a folder called addon.",
-    "command": "magician specimens --mod <release> --out DIR",
-    "version": "0.9.1"
+    "changed": "Put all 137 files of the pak inside a folder called citadel.",
+    "pak_sha256": "1bbb4cde5f80cd7d9a361b2d03b87b2be6ea0cf9c19b1eed87269257d67df865",
+    "version": "0.10.0"
   },
   "magician": {
-    "build": "6942",
+    "build": "6947",
     "new_codes": [
       {
         "code": "M030",
@@ -40,13 +44,15 @@
       }
     ],
     "stops_with": null,
-    "expected": "M031",
-    "agrees": true
+    "expected": "M031"
   },
-  "zip": {
-    "name": "extra-folder.zip",
-    "bytes": 61502416,
-    "sha256": "50739b2786332004aed5be51eb9e84cadd7e4b5ff466f5949b5b5d57a0ae623b",
-    "members": ["pak14_dir.vpk"]
-  }
+  "paths": ["citadel/"],
+  "downloads": [
+    {
+      "file": "XOXOWitch_1.0.1/extra-folder/XOXOWitch_1.0.1.zip",
+      "bytes": 26355185,
+      "sha256": "9cdd9c3a9762f68045eadc1aae2c00f55d5aec865d6926de126e5efd23ca42a1"
+    }
+  ],
+  "members": ["XOXOWitch_1.0.1/CHANGELOG.md", "XOXOWitch_1.0.1/README.md", "XOXOWitch_1.0.1/README.txt", "XOXOWitch_1.0.1/pak14_dir.vpk", "XOXOWitch_1.0.1/previews/01-cover.jpg", "XOXOWitch_1.0.1/previews/02-in-game-reload.jpg", "XOXOWitch_1.0.1/previews/03-in-game-fight.jpg", "XOXOWitch_1.0.1/previews/04-park-bench.jpg"]
 }

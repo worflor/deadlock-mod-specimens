@@ -1,39 +1,45 @@
 {
-  "schema": "deadlock-mod-specimens.made/1",
+  "schema": "deadlock-mod-specimens.case/2",
   "id": "LashGreySweatpants_1.0.6/mac-leftovers",
-  "mod": "LashGreySweatpants_1.0.6",
-  "group": "looks-broken",
-  "title": "The extra files a Mac puts in a zip",
+  "mods": ["LashGreySweatpants_1.0.6"],
+  "group": "harmless",
+  "title": "The extra files that a Mac puts in a zip",
   "truth": {
     "effect": "as-made",
     "fault": null,
+    "also_wrong": [],
     "game": "The pak is a normal one.",
     "manager": "install",
-    "why": "Leave out __MACOSX and every name that starts with ._ before looking for paks. A tool that doesn't will find two, and one of them is broken"
+    "also_fine": ["clean-up-and-install"],
+    "result": ["LashGreySweatpants_1.0.6"],
+    "why": "Leave out __MACOSX and every name that starts with ._ before looking for paks. A tool that doesn't finds two, and one of them is no pak"
   },
   "hazard": null,
   "evidence": {
-    "kind": "game-alike",
+    "kind": "format",
     "build": null,
-    "how": "seen in game with another mod that had the same done to it."
+    "like": null,
+    "how": "It follows from how the files work. This pak was not looked at in game."
   },
   "made": {
     "from_sha256": "ec1b9e65b3a1ab3d702cbd221f3ee6db36f347afbc5b19e4658df5b3fce60c72",
-    "changed": "Added the __MACOSX folder that Finder makes.",
-    "command": "magician specimens --mod <release> --out DIR",
-    "version": "0.9.1"
+    "changed": "Added __MACOSX/LashGreySweatpants_1.0.6/._pak10_dir.vpk, as Finder does.",
+    "pak_sha256": "cba9ceebf5dcc9eaf335c649479c7b17a0816af63244c0978cd82dbf6d0ae14f",
+    "version": "0.10.0"
   },
   "magician": {
-    "build": "6942",
+    "build": "6947",
     "new_codes": [],
     "stops_with": null,
-    "expected": null,
-    "agrees": true
+    "expected": null
   },
-  "zip": {
-    "name": "mac-leftovers.zip",
-    "bytes": 57093889,
-    "sha256": "8e0eb6fe608ad58e6ae4c5d4029a3b754f321d20ce4beb65c5748511bdeb080c",
-    "members": ["pak10_dir.vpk", "__MACOSX/._pak10_dir.vpk"]
-  }
+  "paths": ["__MACOSX/LashGreySweatpants_1.0.6/._pak10_dir.vpk"],
+  "downloads": [
+    {
+      "file": "LashGreySweatpants_1.0.6/mac-leftovers/LashGreySweatpants_1.0.6.zip",
+      "bytes": 31915635,
+      "sha256": "67348d2cc484943a793bb5437b9f3ed1e818729f927b6145e3c8408a1494063d"
+    }
+  ],
+  "members": ["LashGreySweatpants_1.0.6/CHANGELOG.md", "LashGreySweatpants_1.0.6/README.md", "LashGreySweatpants_1.0.6/README.txt", "LashGreySweatpants_1.0.6/pak10_dir.vpk", "LashGreySweatpants_1.0.6/previews/01-cover.jpg", "LashGreySweatpants_1.0.6/previews/02-standing.jpg", "LashGreySweatpants_1.0.6/previews/03-crouch.jpg", "LashGreySweatpants_1.0.6/previews/04-turned.jpg", "LashGreySweatpants_1.0.6/previews/05-glass-act.jpg", "LashGreySweatpants_1.0.6/previews/06-cold-shoulder.jpg", "LashGreySweatpants_1.0.6/previews/07-center-stage-studio.jpg", "LashGreySweatpants_1.0.6/previews/08-make-it-rain-studio.jpg", "LashGreySweatpants_1.0.6/previews/09-the-chair-studio.jpg", "LashGreySweatpants_1.0.6/previews/10-the-hold.jpg", "LashGreySweatpants_1.0.6/previews/11-the-hold-banner.jpg", "LashGreySweatpants_1.0.6/previews/12-center-stage-routine.jpg", "LashGreySweatpants_1.0.6/previews/13-make-it-rain-routine.jpg", "LashGreySweatpants_1.0.6/previews/14-the-chair-routine.jpg", "__MACOSX/LashGreySweatpants_1.0.6/._pak10_dir.vpk"]
 }

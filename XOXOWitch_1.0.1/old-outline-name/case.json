@@ -1,30 +1,34 @@
 {
-  "schema": "deadlock-mod-specimens.made/1",
+  "schema": "deadlock-mod-specimens.case/2",
   "id": "XOXOWitch_1.0.1/old-outline-name",
-  "mod": "XOXOWitch_1.0.1",
+  "mods": ["XOXOWitch_1.0.1"],
   "group": "broken",
-  "title": "A material that worked before build 6909",
+  "title": "A mod that nobody updated for build 6909",
   "truth": {
     "effect": "looks-wrong",
     "fault": "outdated-material",
-    "game": "The game no longer reads the old name, and draws the outlines in its own near-black. The rest of the mod still works.",
+    "also_wrong": [],
+    "game": "The game no longer reads the old name, and draws the outlines in its own near-black. The rest of the mod works.",
     "manager": "install-with-warning",
-    "why": "It is still worth wearing. Say that an update broke a colour, and look for a newer version"
+    "also_fine": [],
+    "result": ["XOXOWitch_1.0.1/old-outline-name"],
+    "why": "It is still worth wearing. Say that a game update broke part of its look, and look for a newer version"
   },
   "hazard": null,
   "evidence": {
     "kind": "game",
-    "build": "6942",
-    "how": "these files were put in the game on build 6942. The skin shows. The line around her flip phone is black, where the released skin draws it dark red. The change is a pixel or two wide."
+    "build": "6947",
+    "like": null,
+    "how": "This pak was put in the game on build 6947. The skin shows. The line around her flip phone is black, where the released skin draws it dark red. The change is a pixel or two wide."
   },
   "made": {
     "from_sha256": "57b358ffa2843daf995ae756b09029ea499c564f9cebf8fe0a4ca7d9473a3e9e",
     "changed": "In 7 materials, models/heroes_wip/baba/materials/hotline_chrome.vmat_c the first, gave the outline's colour the name it had before build 6909: g_vSolidOutlineTint, now g_vSolidOutlineTint1.",
-    "command": "magician specimens --mod <release> --out DIR",
-    "version": "0.9.1"
+    "pak_sha256": "a6a248a725551ce4ba771991543d5a3ca15134f8f412b71b1aa6772032e57a62",
+    "version": "0.10.0"
   },
   "magician": {
-    "build": "6942",
+    "build": "6947",
     "new_codes": [
       {
         "code": "M150",
@@ -32,13 +36,15 @@
       }
     ],
     "stops_with": null,
-    "expected": "M150",
-    "agrees": true
+    "expected": "M150"
   },
-  "zip": {
-    "name": "old-outline-name.zip",
-    "bytes": 61514958,
-    "sha256": "b41e027c12c47bee895338c1799bfaead6acb09d8f54993e50d003577b3da7b1",
-    "members": ["pak14_dir.vpk"]
-  }
+  "paths": ["models/heroes_wip/baba/materials/hotline_chrome.vmat_c", "models/heroes_wip/baba/materials/hotline_cloth.vmat_c", "models/heroes_wip/baba/materials/hotline_display.vmat_c", "models/heroes_wip/baba/materials/hotline_gem.vmat_c", "models/heroes_wip/baba/materials/hotline_keypad.vmat_c", "models/heroes_wip/baba/materials/hotline_pink.vmat_c", "models/heroes_wip/baba/materials/hotline_rubber.vmat_c"],
+  "downloads": [
+    {
+      "file": "XOXOWitch_1.0.1/old-outline-name/XOXOWitch_1.0.1.zip",
+      "bytes": 26355411,
+      "sha256": "682caaff43ed67f6d8ac8adf08c0d49eb5304f3bf9786f039a2fb7bab5fccffd"
+    }
+  ],
+  "members": ["XOXOWitch_1.0.1/CHANGELOG.md", "XOXOWitch_1.0.1/README.md", "XOXOWitch_1.0.1/README.txt", "XOXOWitch_1.0.1/pak14_dir.vpk", "XOXOWitch_1.0.1/previews/01-cover.jpg", "XOXOWitch_1.0.1/previews/02-in-game-reload.jpg", "XOXOWitch_1.0.1/previews/03-in-game-fight.jpg", "XOXOWitch_1.0.1/previews/04-park-bench.jpg"]
 }

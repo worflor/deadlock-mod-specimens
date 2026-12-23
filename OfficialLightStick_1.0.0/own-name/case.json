@@ -1,30 +1,34 @@
 {
-  "schema": "deadlock-mod-specimens.made/1",
+  "schema": "deadlock-mod-specimens.case/2",
   "id": "OfficialLightStick_1.0.0/own-name",
-  "mod": "OfficialLightStick_1.0.0",
+  "mods": ["OfficialLightStick_1.0.0"],
   "group": "broken",
   "title": "A pak that is not called pakNN_dir.vpk",
   "truth": {
     "effect": "no-change",
     "fault": "pak-name",
+    "also_wrong": [],
     "game": "The game mounts pak01_dir.vpk to pak99_dir.vpk from the addons folder and leaves every other name alone.",
     "manager": "clean-up-and-install",
+    "also_fine": [],
+    "result": ["OfficialLightStick_1.0.0"],
     "why": "Give it a free number and it works"
   },
   "hazard": null,
   "evidence": {
     "kind": "format",
     "build": null,
-    "how": "it follows from how the files work."
+    "like": null,
+    "how": "It follows from how the files work. This pak was not looked at in game."
   },
   "made": {
     "from_sha256": "2187b600d7dc13fa6a69efbbe1af8af11676414c0151a059d2a7186c547c0bd8",
     "changed": "Renamed pak17_dir.vpk to officiallightstick.vpk.",
-    "command": "magician specimens --mod <release> --out DIR",
-    "version": "0.9.1"
+    "pak_sha256": "596d021e6135a7d9b1f744ab8789c2723d53af19bf88bc2e5696be99f16b4163",
+    "version": "0.10.0"
   },
   "magician": {
-    "build": "6942",
+    "build": "6947",
     "new_codes": [
       {
         "code": "M050",
@@ -32,13 +36,15 @@
       }
     ],
     "stops_with": null,
-    "expected": "M050",
-    "agrees": true
+    "expected": "M050"
   },
-  "zip": {
-    "name": "own-name.zip",
-    "bytes": 20790719,
-    "sha256": "cbe969756d2772c59ea56ff76a7d541b6e885775f583bca770c2217a4a86323c",
-    "members": ["officiallightstick.vpk"]
-  }
+  "paths": ["officiallightstick.vpk"],
+  "downloads": [
+    {
+      "file": "OfficialLightStick_1.0.0/own-name/OfficialLightStick_1.0.0.zip",
+      "bytes": 11276949,
+      "sha256": "d2125a6f7cef6ebb6d573b0b164f45f845697a45fe34a59dd171bced60a9333e"
+    }
+  ],
+  "members": ["OfficialLightStick_1.0.0/CHANGELOG.md", "OfficialLightStick_1.0.0/README.md", "OfficialLightStick_1.0.0/README.txt", "OfficialLightStick_1.0.0/officiallightstick.vpk", "OfficialLightStick_1.0.0/previews/cover.png", "OfficialLightStick_1.0.0/previews/in-game-change.png", "OfficialLightStick_1.0.0/previews/in-game-firing.png"]
 }

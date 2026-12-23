@@ -1,30 +1,34 @@
 {
-  "schema": "deadlock-mod-specimens.made/1",
+  "schema": "deadlock-mod-specimens.case/2",
   "id": "OfficialLightStick_1.0.0/not-compiled",
-  "mod": "OfficialLightStick_1.0.0",
+  "mods": ["OfficialLightStick_1.0.0"],
   "group": "broken",
-  "title": "A file under its source name",
+  "title": "A file without the _c at the end of its name",
   "truth": {
     "effect": "partly",
     "fault": "not-compiled",
-    "game": "The game asks for the compiled file and never looks at this name. It shows its own there, and the rest of the mod works.",
-    "manager": "refuse",
-    "why": "The game can't use a file under this name, and a real source file under it would need its maker to compile it"
+    "also_wrong": [],
+    "game": "The game asks for the name with _c and never looks at this one. It shows its own file there, and the rest of the mod works.",
+    "manager": "clean-up-and-install",
+    "also_fine": ["install-with-warning"],
+    "result": ["OfficialLightStick_1.0.0"],
+    "why": "Its bytes are a compiled file, so the _c is all it lacks. Had they been a source file, only its maker could compile it"
   },
   "hazard": null,
   "evidence": {
     "kind": "game-alike",
-    "build": null,
-    "how": "seen in game with another mod that had the same done to it."
+    "build": "6942",
+    "like": "XOXOWitch_1.0.1/not-compiled",
+    "how": "Another mod with the same done to it, XOXOWitch_1.0.1/not-compiled, was looked at on build 6942. The witch is the game's own, with her cup of coffee where the phone should be. Her shots are still the skin's pink ones. This pak was not looked at."
   },
   "made": {
     "from_sha256": "2187b600d7dc13fa6a69efbbe1af8af11676414c0151a059d2a7186c547c0bd8",
     "changed": "Renamed models/heroes_staging/magician_v2/magician.vmdl_c to models/heroes_staging/magician_v2/magician.vmdl.",
-    "command": "magician specimens --mod <release> --out DIR",
-    "version": "0.9.1"
+    "pak_sha256": "0b5b70cd5f5af644efe448b8f71bc85400cbe7fb10d29e295cd3c6377898ad00",
+    "version": "0.10.0"
   },
   "magician": {
-    "build": "6942",
+    "build": "6947",
     "new_codes": [
       {
         "code": "M010",
@@ -36,13 +40,15 @@
       }
     ],
     "stops_with": null,
-    "expected": "M010",
-    "agrees": true
+    "expected": "M010"
   },
-  "zip": {
-    "name": "not-compiled.zip",
-    "bytes": 20790707,
-    "sha256": "b4ed1eb09945aae7bef4a21bb55ec6423bf169ffdb60ee337f449ad3fcfac988",
-    "members": ["pak17_dir.vpk"]
-  }
+  "paths": ["models/heroes_staging/magician_v2/magician.vmdl"],
+  "downloads": [
+    {
+      "file": "OfficialLightStick_1.0.0/not-compiled/OfficialLightStick_1.0.0.zip",
+      "bytes": 11275865,
+      "sha256": "daba9e95ea0e07aa9a730bfeddf5976c8cf6fb75bdb1ba1251d9c943a6b9f8b5"
+    }
+  ],
+  "members": ["OfficialLightStick_1.0.0/CHANGELOG.md", "OfficialLightStick_1.0.0/README.md", "OfficialLightStick_1.0.0/README.txt", "OfficialLightStick_1.0.0/pak17_dir.vpk", "OfficialLightStick_1.0.0/previews/cover.png", "OfficialLightStick_1.0.0/previews/in-game-change.png", "OfficialLightStick_1.0.0/previews/in-game-firing.png"]
 }

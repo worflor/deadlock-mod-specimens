@@ -1,0 +1,50 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "VenatorGreySweatpants_1.0.0/note-in-the-pak",
+  "mods": ["VenatorGreySweatpants_1.0.0"],
+  "group": "harmless",
+  "title": "A note in the pak, with capital letters in its name",
+  "truth": {
+    "effect": "as-made",
+    "fault": null,
+    "also_wrong": [],
+    "game": "Nothing asks for the file.",
+    "manager": "install",
+    "also_fine": ["clean-up-and-install"],
+    "result": ["VenatorGreySweatpants_1.0.0"],
+    "why": "Capital letters only matter in a path that the game asks for"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "format",
+    "build": null,
+    "like": null,
+    "how": "It follows from how the files work. This pak was not looked at in game."
+  },
+  "made": {
+    "from_sha256": "466dde60c6a6655f95c54c5d149f52fb83d84847a81e0ac3fee67ab07eae5a6f",
+    "changed": "Added Docs/Changelog.txt to the pak.",
+    "pak_sha256": "8a582be63800605dd05297e06bfe81502319fa3761d951efb46254e30a76c88d",
+    "version": "0.10.0"
+  },
+  "magician": {
+    "build": "6947",
+    "new_codes": [
+      {
+        "code": "M012",
+        "severity": "info"
+      }
+    ],
+    "stops_with": null,
+    "expected": null
+  },
+  "paths": ["Docs/Changelog.txt"],
+  "downloads": [
+    {
+      "file": "VenatorGreySweatpants_1.0.0/note-in-the-pak/VenatorGreySweatpants_1.0.0.zip",
+      "bytes": 66731225,
+      "sha256": "e70bd6b90ac6fc0700f2bcc6d7729454a3f62ab115ddfac3c81e35b146c8c815"
+    }
+  ],
+  "members": ["VenatorGreySweatpants_1.0.0/CHANGELOG.md", "VenatorGreySweatpants_1.0.0/README.md", "VenatorGreySweatpants_1.0.0/README.txt", "VenatorGreySweatpants_1.0.0/pak16_dir.vpk", "VenatorGreySweatpants_1.0.0/previews/01-cover.jpg", "VenatorGreySweatpants_1.0.0/previews/02-ingame-run.jpg", "VenatorGreySweatpants_1.0.0/previews/03-checking-the-ash.jpg", "VenatorGreySweatpants_1.0.0/previews/04-ingame-ghost-gun.jpg", "VenatorGreySweatpants_1.0.0/previews/05-ingame-off-duty.jpg", "VenatorGreySweatpants_1.0.0/previews/06-ingame-knockback.jpg", "VenatorGreySweatpants_1.0.0/previews/07-ingame-crouched.jpg", "VenatorGreySweatpants_1.0.0/previews/08-ingame-weapon-swap.jpg", "VenatorGreySweatpants_1.0.0/previews/09-sacred-heart.jpg", "VenatorGreySweatpants_1.0.0/previews/10-holy-card.jpg", "VenatorGreySweatpants_1.0.0/previews/11-chapel.jpg", "VenatorGreySweatpants_1.0.0/previews/12-ingame-hero-select.jpg", "VenatorGreySweatpants_1.0.0/previews/13-ingame-back.jpg"]
+}

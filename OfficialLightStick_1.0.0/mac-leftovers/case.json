@@ -1,39 +1,45 @@
 {
-  "schema": "deadlock-mod-specimens.made/1",
+  "schema": "deadlock-mod-specimens.case/2",
   "id": "OfficialLightStick_1.0.0/mac-leftovers",
-  "mod": "OfficialLightStick_1.0.0",
-  "group": "looks-broken",
-  "title": "The extra files a Mac puts in a zip",
+  "mods": ["OfficialLightStick_1.0.0"],
+  "group": "harmless",
+  "title": "The extra files that a Mac puts in a zip",
   "truth": {
     "effect": "as-made",
     "fault": null,
+    "also_wrong": [],
     "game": "The pak is a normal one.",
     "manager": "install",
-    "why": "Leave out __MACOSX and every name that starts with ._ before looking for paks. A tool that doesn't will find two, and one of them is broken"
+    "also_fine": ["clean-up-and-install"],
+    "result": ["OfficialLightStick_1.0.0"],
+    "why": "Leave out __MACOSX and every name that starts with ._ before looking for paks. A tool that doesn't finds two, and one of them is no pak"
   },
   "hazard": null,
   "evidence": {
-    "kind": "game-alike",
+    "kind": "format",
     "build": null,
-    "how": "seen in game with another mod that had the same done to it."
+    "like": null,
+    "how": "It follows from how the files work. This pak was not looked at in game."
   },
   "made": {
     "from_sha256": "2187b600d7dc13fa6a69efbbe1af8af11676414c0151a059d2a7186c547c0bd8",
-    "changed": "Added the __MACOSX folder that Finder makes.",
-    "command": "magician specimens --mod <release> --out DIR",
-    "version": "0.9.1"
+    "changed": "Added __MACOSX/OfficialLightStick_1.0.0/._pak17_dir.vpk, as Finder does.",
+    "pak_sha256": "596d021e6135a7d9b1f744ab8789c2723d53af19bf88bc2e5696be99f16b4163",
+    "version": "0.10.0"
   },
   "magician": {
-    "build": "6942",
+    "build": "6947",
     "new_codes": [],
     "stops_with": null,
-    "expected": null,
-    "agrees": true
+    "expected": null
   },
-  "zip": {
-    "name": "mac-leftovers.zip",
-    "bytes": 20790833,
-    "sha256": "ad098fc2be3aace16baf4ffa85c090bb4b23700d120a50cb1f7992cfa061b485",
-    "members": ["pak17_dir.vpk", "__MACOSX/._pak17_dir.vpk"]
-  }
+  "paths": ["__MACOSX/OfficialLightStick_1.0.0/._pak17_dir.vpk"],
+  "downloads": [
+    {
+      "file": "OfficialLightStick_1.0.0/mac-leftovers/OfficialLightStick_1.0.0.zip",
+      "bytes": 11277113,
+      "sha256": "42dda92597e44c86a7f48346258e4a42caa047cd485378404585e332404e9626"
+    }
+  ],
+  "members": ["OfficialLightStick_1.0.0/CHANGELOG.md", "OfficialLightStick_1.0.0/README.md", "OfficialLightStick_1.0.0/README.txt", "OfficialLightStick_1.0.0/pak17_dir.vpk", "OfficialLightStick_1.0.0/previews/cover.png", "OfficialLightStick_1.0.0/previews/in-game-change.png", "OfficialLightStick_1.0.0/previews/in-game-firing.png", "__MACOSX/OfficialLightStick_1.0.0/._pak17_dir.vpk"]
 }

@@ -1,11 +1,11 @@
 # XOXOWitch_1.0.1: A checksum that does not match
 
-**What was done to it:** Changed the checksum the pak's list states for models/heroes_wip/baba/baba.vmdl_c. The file is untouched.
+**What was done to it:** Changed the checksum that the pak's list gives for models/heroes_wip/baba/baba.vmdl_c. The file is untouched.
 
-**In game:** the mod shows as its maker meant. The game does not check it.
+**In game:** The mod shows as its maker meant. The game does not check it.
 
-**A mod manager should:** install with a warning. It works as it is. A checksum that is off can also mean a damaged download, so compare it with the source when you can.
+**A mod manager should** install it with a warning. It can also install it. It works as it is. A checksum that is off can also mean a damaged download, so compare it with the source when you can.
 
-**How we know:** seen in game with another mod that had the same done to it.
+**How we know:** Another mod with the same done to it, LoopsViscous_1.0.3/wrong-checksum, was looked at on build 6942. The skin shows and plays exactly as the released one does. This pak was not looked at.
 
-**What Magician says:** It says M020.
+**What Magician's linter says:** It reports M020.

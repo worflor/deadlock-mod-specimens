@@ -1,30 +1,34 @@
 {
-  "schema": "deadlock-mod-specimens.made/1",
+  "schema": "deadlock-mod-specimens.case/2",
   "id": "LashGhostGauntlet_1.0.2/not-compiled",
-  "mod": "LashGhostGauntlet_1.0.2",
+  "mods": ["LashGhostGauntlet_1.0.2"],
   "group": "broken",
-  "title": "A file under its source name",
+  "title": "A file without the _c at the end of its name",
   "truth": {
     "effect": "no-change",
     "fault": "not-compiled",
-    "game": "The game asks for the compiled file and never looks at this name. It shows its own there.",
-    "manager": "refuse",
-    "why": "The game can't use a file under this name, and a real source file under it would need its maker to compile it"
+    "also_wrong": [],
+    "game": "The game asks for the name with _c and never looks at this one. It shows its own file there.",
+    "manager": "clean-up-and-install",
+    "also_fine": [],
+    "result": ["LashGhostGauntlet_1.0.2"],
+    "why": "Its bytes are a compiled file, so the _c is all it lacks. Had they been a source file, only its maker could compile it"
   },
   "hazard": null,
   "evidence": {
     "kind": "game-alike",
-    "build": null,
-    "how": "seen in game with another mod that had the same done to it."
+    "build": "6942",
+    "like": "XOXOWitch_1.0.1/not-compiled",
+    "how": "Another mod with the same done to it, XOXOWitch_1.0.1/not-compiled, was looked at on build 6942. The witch is the game's own, with her cup of coffee where the phone should be. Her shots are still the skin's pink ones. This pak was not looked at."
   },
   "made": {
     "from_sha256": "106aaa7ca18601fd682e5dc3c23643cd417875d61dc294dd325d8297d35e4bf5",
     "changed": "Renamed models/heroes_wip/lash/materials/lash_glove.vmat_c to models/heroes_wip/lash/materials/lash_glove.vmat.",
-    "command": "magician specimens --mod <release> --out DIR",
-    "version": "0.9.1"
+    "pak_sha256": "c4842d34c16656194bb0ae3da12132099d1da08f592a32776e4f21b1827e615c",
+    "version": "0.10.0"
   },
   "magician": {
-    "build": "6942",
+    "build": "6947",
     "new_codes": [
       {
         "code": "M010",
@@ -36,13 +40,15 @@
       }
     ],
     "stops_with": null,
-    "expected": "M010",
-    "agrees": true
+    "expected": "M010"
   },
-  "zip": {
-    "name": "not-compiled.zip",
-    "bytes": 8406893,
-    "sha256": "909bcef8479350eddb67d2142502df22a3cd27b3d5d9c4a60d6f2ca6c60aa211",
-    "members": ["pak09_dir.vpk"]
-  }
+  "paths": ["models/heroes_wip/lash/materials/lash_glove.vmat"],
+  "downloads": [
+    {
+      "file": "LashGhostGauntlet_1.0.2/not-compiled/LashGhostGauntlet_1.0.2.zip",
+      "bytes": 3713335,
+      "sha256": "df6c8e3d931d681d02dc66fbad85d52356e7a89995e0bca326dd57a53ddef473"
+    }
+  ],
+  "members": ["LashGhostGauntlet_1.0.2/CHANGELOG.md", "LashGhostGauntlet_1.0.2/README.md", "LashGhostGauntlet_1.0.2/README.txt", "LashGhostGauntlet_1.0.2/pak09_dir.vpk", "LashGhostGauntlet_1.0.2/previews/01-cover.png", "LashGhostGauntlet_1.0.2/previews/02-in-game-close.png", "LashGhostGauntlet_1.0.2/previews/03-in-game-turn.png"]
 }

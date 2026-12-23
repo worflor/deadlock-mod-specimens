@@ -1,0 +1,42 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "conflicts/XOXOWitch_1.0.0+XOXOWitch_1.0.1",
+  "mods": ["XOXOWitch_1.0.0", "XOXOWitch_1.0.1"],
+  "group": "conflicts",
+  "title": "Two versions of one mod",
+  "truth": {
+    "effect": "partly",
+    "fault": "two-versions",
+    "also_wrong": ["same-pak-number"],
+    "game": "The two differ in 7 files they share, and the pak with the lower number wins each one. Whatever only one of them has shows too, so the player can get the older version or a mix. Both paks come with the same number, so one has to get another first.",
+    "manager": "clean-up-and-install",
+    "also_fine": [],
+    "result": ["XOXOWitch_1.0.1"],
+    "why": "Install the newer one and take the older one out"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "format",
+    "build": null,
+    "like": null,
+    "how": "It follows from the paths and bytes in the two paks, and from the game taking a file from the lowest number that has it. This pair was not looked at in game."
+  },
+  "made": {
+    "changed": "Nothing. These are two real releases.",
+    "version": "0.10.0"
+  },
+  "paths": ["models/heroes_wip/baba/materials/hotline_chrome.vmat_c", "models/heroes_wip/baba/materials/hotline_cloth.vmat_c", "models/heroes_wip/baba/materials/hotline_display.vmat_c", "models/heroes_wip/baba/materials/hotline_gem.vmat_c", "models/heroes_wip/baba/materials/hotline_keypad.vmat_c", "models/heroes_wip/baba/materials/hotline_pink.vmat_c", "models/heroes_wip/baba/materials/hotline_rubber.vmat_c"],
+  "wins": null,
+  "downloads": [
+    {
+      "file": "XOXOWitch_1.0.0/as-released/XOXOWitch_1.0.0.zip",
+      "bytes": 26055456,
+      "sha256": "be27decc8bbb20316ffae628b8bbd9309e9ecfba02a4d3c48e4068f20aae4288"
+    },
+    {
+      "file": "XOXOWitch_1.0.1/as-released/XOXOWitch_1.0.1.zip",
+      "bytes": 26053109,
+      "sha256": "57b358ffa2843daf995ae756b09029ea499c564f9cebf8fe0a4ca7d9473a3e9e"
+    }
+  ]
+}

@@ -1,39 +1,45 @@
 {
-  "schema": "deadlock-mod-specimens.made/1",
+  "schema": "deadlock-mod-specimens.case/2",
   "id": "OfficialLightStick_1.0.0/cut-short",
-  "mod": "OfficialLightStick_1.0.0",
+  "mods": ["OfficialLightStick_1.0.0"],
   "group": "broken",
-  "title": "A pak that was not downloaded to the end",
+  "title": "A pak that ends too early",
   "truth": {
     "effect": "no-change",
     "fault": "cut-short",
-    "game": "The list says that files run past the end of the pak, so the game can't read them.",
+    "also_wrong": [],
+    "game": "The pak's list says that files run past its end, so the game can't read them.",
     "manager": "refuse",
+    "also_fine": [],
+    "result": null,
     "why": "The download is damaged. Fetch it again"
   },
   "hazard": null,
   "evidence": {
     "kind": "format",
     "build": null,
-    "how": "it follows from how the files work."
+    "like": null,
+    "how": "It follows from how the files work. This pak was not looked at in game."
   },
   "made": {
     "from_sha256": "2187b600d7dc13fa6a69efbbe1af8af11676414c0151a059d2a7186c547c0bd8",
-    "changed": "Kept the first 12474345 of its 20790577 bytes.",
-    "command": "magician specimens --mod <release> --out DIR",
-    "version": "0.9.1"
+    "changed": "Kept the first 18711513 of the pak's 20790577 bytes.",
+    "pak_sha256": "0947e356008d124ad6535d2aa5841c7ee3c6eef1a4d1578be03b66c21332f08c",
+    "version": "0.10.0"
   },
   "magician": {
-    "build": "6942",
+    "build": "6947",
     "new_codes": [],
-    "stops_with": "bad vpk: materials/fazclair/fx/stick_badge.vtex_c: 8390708 bytes at offset 10536225 run past the end of the 12474345-byte archive",
-    "expected": null,
-    "agrees": true
+    "stops_with": "bad vpk: materials/fazclair/fx/stick_badge.vtex_c: 8390708 bytes at offset 10536225 run past the end of the 18711513-byte archive",
+    "expected": null
   },
-  "zip": {
-    "name": "cut-short.zip",
-    "bytes": 12474469,
-    "sha256": "252ac3ee29338a5c31fc1711d0825d83c9a472a6d9237f0439b3501935583907",
-    "members": ["pak17_dir.vpk"]
-  }
+  "paths": ["pak17_dir.vpk"],
+  "downloads": [
+    {
+      "file": "OfficialLightStick_1.0.0/cut-short/OfficialLightStick_1.0.0.zip",
+      "bytes": 10954522,
+      "sha256": "430dab5336183de48e957770e3d578c4f5ee4ff370c7c9a3b18b6bffd32e8031"
+    }
+  ],
+  "members": ["OfficialLightStick_1.0.0/CHANGELOG.md", "OfficialLightStick_1.0.0/README.md", "OfficialLightStick_1.0.0/README.txt", "OfficialLightStick_1.0.0/pak17_dir.vpk", "OfficialLightStick_1.0.0/previews/cover.png", "OfficialLightStick_1.0.0/previews/in-game-change.png", "OfficialLightStick_1.0.0/previews/in-game-firing.png"]
 }

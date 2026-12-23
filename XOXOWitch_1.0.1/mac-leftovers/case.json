@@ -1,39 +1,45 @@
 {
-  "schema": "deadlock-mod-specimens.made/1",
+  "schema": "deadlock-mod-specimens.case/2",
   "id": "XOXOWitch_1.0.1/mac-leftovers",
-  "mod": "XOXOWitch_1.0.1",
-  "group": "looks-broken",
-  "title": "The extra files a Mac puts in a zip",
+  "mods": ["XOXOWitch_1.0.1"],
+  "group": "harmless",
+  "title": "The extra files that a Mac puts in a zip",
   "truth": {
     "effect": "as-made",
     "fault": null,
+    "also_wrong": [],
     "game": "The pak is a normal one.",
     "manager": "install",
-    "why": "Leave out __MACOSX and every name that starts with ._ before looking for paks. A tool that doesn't will find two, and one of them is broken"
+    "also_fine": ["clean-up-and-install"],
+    "result": ["XOXOWitch_1.0.1"],
+    "why": "Leave out __MACOSX and every name that starts with ._ before looking for paks. A tool that doesn't finds two, and one of them is no pak"
   },
   "hazard": null,
   "evidence": {
-    "kind": "game-alike",
+    "kind": "format",
     "build": null,
-    "how": "seen in game with another mod that had the same done to it."
+    "like": null,
+    "how": "It follows from how the files work. This pak was not looked at in game."
   },
   "made": {
     "from_sha256": "57b358ffa2843daf995ae756b09029ea499c564f9cebf8fe0a4ca7d9473a3e9e",
-    "changed": "Added the __MACOSX folder that Finder makes.",
-    "command": "magician specimens --mod <release> --out DIR",
-    "version": "0.9.1"
+    "changed": "Added __MACOSX/XOXOWitch_1.0.1/._pak14_dir.vpk, as Finder does.",
+    "pak_sha256": "eee01614e6ced1c0987ec1f2857ac2a47d7d207f964d95865d59203d557468fc",
+    "version": "0.10.0"
   },
   "magician": {
-    "build": "6942",
+    "build": "6947",
     "new_codes": [],
     "stops_with": null,
-    "expected": null,
-    "agrees": true
+    "expected": null
   },
-  "zip": {
-    "name": "mac-leftovers.zip",
-    "bytes": 61502482,
-    "sha256": "f6de38de3443bbd9251956c5b7805fedeab5e44deff3765bd1d0d23840db202b",
-    "members": ["pak14_dir.vpk", "__MACOSX/._pak14_dir.vpk"]
-  }
+  "paths": ["__MACOSX/XOXOWitch_1.0.1/._pak14_dir.vpk"],
+  "downloads": [
+    {
+      "file": "XOXOWitch_1.0.1/mac-leftovers/XOXOWitch_1.0.1.zip",
+      "bytes": 26355339,
+      "sha256": "971e5649c7569c49d0477623032d65be19db1565bb6f966086837ea400ff58a9"
+    }
+  ],
+  "members": ["XOXOWitch_1.0.1/CHANGELOG.md", "XOXOWitch_1.0.1/README.md", "XOXOWitch_1.0.1/README.txt", "XOXOWitch_1.0.1/pak14_dir.vpk", "XOXOWitch_1.0.1/previews/01-cover.jpg", "XOXOWitch_1.0.1/previews/02-in-game-reload.jpg", "XOXOWitch_1.0.1/previews/03-in-game-fight.jpg", "XOXOWitch_1.0.1/previews/04-park-bench.jpg", "__MACOSX/XOXOWitch_1.0.1/._pak14_dir.vpk"]
 }

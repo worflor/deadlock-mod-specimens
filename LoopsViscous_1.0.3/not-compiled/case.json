@@ -1,30 +1,34 @@
 {
-  "schema": "deadlock-mod-specimens.made/1",
+  "schema": "deadlock-mod-specimens.case/2",
   "id": "LoopsViscous_1.0.3/not-compiled",
-  "mod": "LoopsViscous_1.0.3",
+  "mods": ["LoopsViscous_1.0.3"],
   "group": "broken",
-  "title": "A file under its source name",
+  "title": "A file without the _c at the end of its name",
   "truth": {
     "effect": "partly",
     "fault": "not-compiled",
-    "game": "The game asks for the compiled file and never looks at this name. It shows its own there, and the rest of the mod works.",
-    "manager": "refuse",
-    "why": "The game can't use a file under this name, and a real source file under it would need its maker to compile it"
+    "also_wrong": [],
+    "game": "The game asks for the name with _c and never looks at this one. It shows its own file there, and the rest of the mod works.",
+    "manager": "clean-up-and-install",
+    "also_fine": ["install-with-warning"],
+    "result": ["LoopsViscous_1.0.3"],
+    "why": "Its bytes are a compiled file, so the _c is all it lacks. Had they been a source file, only its maker could compile it"
   },
   "hazard": null,
   "evidence": {
     "kind": "game-alike",
-    "build": null,
-    "how": "seen in game with another mod that had the same done to it."
+    "build": "6942",
+    "like": "XOXOWitch_1.0.1/not-compiled",
+    "how": "Another mod with the same done to it, XOXOWitch_1.0.1/not-compiled, was looked at on build 6942. The witch is the game's own, with her cup of coffee where the phone should be. Her shots are still the skin's pink ones. This pak was not looked at."
   },
   "made": {
     "from_sha256": "feea88a21de7c09e1dd6ee7c7be2ffee60d0e0de1537317e2622a4404d6f6372",
     "changed": "Renamed models/abilities/viscous_cube.vmdl_c to models/abilities/viscous_cube.vmdl.",
-    "command": "magician specimens --mod <release> --out DIR",
-    "version": "0.9.1"
+    "pak_sha256": "f0bad1009af1ce942570040d2f94e06612a40ae888b7315503ffaff914d4ad23",
+    "version": "0.10.0"
   },
   "magician": {
-    "build": "6942",
+    "build": "6947",
     "new_codes": [
       {
         "code": "M010",
@@ -36,13 +40,15 @@
       }
     ],
     "stops_with": null,
-    "expected": "M010",
-    "agrees": true
+    "expected": "M010"
   },
-  "zip": {
-    "name": "not-compiled.zip",
-    "bytes": 66851666,
-    "sha256": "ee0ce5b7160b61595aa878e8984a0c5e557bbde84e1cdf5467635a81303d4644",
-    "members": ["pak20_dir.vpk"]
-  }
+  "paths": ["models/abilities/viscous_cube.vmdl"],
+  "downloads": [
+    {
+      "file": "LoopsViscous_1.0.3/not-compiled/LoopsViscous_1.0.3.zip",
+      "bytes": 55550977,
+      "sha256": "45c9a6cfdb73746619c91c0ff6e0d05bdcc1bf2d6c0b976be387b5b7b444f257"
+    }
+  ],
+  "members": ["LoopsViscous_1.0.3/CHANGELOG.md", "LoopsViscous_1.0.3/README.md", "LoopsViscous_1.0.3/README.txt", "LoopsViscous_1.0.3/hero-page-scene.vpk", "LoopsViscous_1.0.3/pak20_dir.vpk", "LoopsViscous_1.0.3/previews/01-cover.jpg", "LoopsViscous_1.0.3/previews/02-the-cat.png", "LoopsViscous_1.0.3/previews/03-viscous-hero.png", "LoopsViscous_1.0.3/previews/04-puddle-punch.png", "LoopsViscous_1.0.3/previews/05-splatter.png", "LoopsViscous_1.0.3/previews/06-cube.png", "LoopsViscous_1.0.3/previews/07-goo-ball.png", "LoopsViscous_1.0.3/previews/08-hud-portrait.png"]
 }

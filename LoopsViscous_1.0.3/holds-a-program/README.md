@@ -1,11 +1,11 @@
 # LoopsViscous_1.0.3: A zip with a program beside the mod
 
-**What was done to it:** Added a text file named Install.exe. It is not a program.
+**What was done to it:** Added a program named LoopsViscous_1.0.3/install.bat. It does nothing.
 
-**In game:** the mod shows as its maker meant. The pak is a normal one.
+**In game:** The mod shows as its maker meant. The pak is a normal one.
 
-**A mod manager should:** install with a warning. Take the pak, never run or unpack the program, and tell the player that it was there. A Deadlock mod has no use for one.
+**A mod manager should** install it with a warning. It can also refuse it, or clean it up and install it. Take the pak, never run or unpack the program, and tell the player that it was there.
 
-**How we know:** it follows from how the files work.
+**How we know:** It follows from how the files work. This pak was not looked at in game.
 
-**What Magician says:** This is not a matter for its linter.
+**What Magician's linter says:** It has nothing to add.

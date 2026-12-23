@@ -1,0 +1,42 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "conflicts/LashGreySweatpants_1.0.5+LashGreySweatpants_1.0.6",
+  "mods": ["LashGreySweatpants_1.0.5", "LashGreySweatpants_1.0.6"],
+  "group": "conflicts",
+  "title": "Two versions of one mod",
+  "truth": {
+    "effect": "partly",
+    "fault": "two-versions",
+    "also_wrong": ["same-pak-number"],
+    "game": "The two differ in 54 files they share, and the pak with the lower number wins each one. Whatever only one of them has shows too, so the player can get the older version or a mix. Both paks come with the same number, so one has to get another first.",
+    "manager": "clean-up-and-install",
+    "also_fine": [],
+    "result": ["LashGreySweatpants_1.0.6"],
+    "why": "Install the newer one and take the older one out"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "format",
+    "build": null,
+    "like": null,
+    "how": "It follows from the paths and bytes in the two paks, and from the game taking a file from the lowest number that has it. This pair was not looked at in game."
+  },
+  "made": {
+    "changed": "Nothing. These are two real releases.",
+    "version": "0.10.0"
+  },
+  "paths": ["models/heroes_staging/lash_v2/clips/ability_deathslam_lift.vnmclip_c", "models/heroes_staging/lash_v2/clips/ability_deathslam_lift_inair.vnmclip_c", "models/heroes_staging/lash_v2/clips/ability_deathslam_throw.vnmclip_c", "models/heroes_staging/lash_v2/clips/ability_deathslam_throw_inair.vnmclip_c", "models/heroes_staging/lash_v2/clips/idle_transition_to_ooc.vnmclip_c", "models/heroes_staging/lash_v2/clips/knockdown_in_air_loop.vnmclip_c", "models/heroes_staging/lash_v2/clips/knockdown_in_air_start.vnmclip_c", "models/heroes_staging/lash_v2/clips/knockdown_large_getup.vnmclip_c", "models/heroes_staging/lash_v2/clips/knockdown_medium_start.vnmclip_c", "models/heroes_staging/lash_v2/clips/knockdown_small.vnmclip_c", "models/heroes_staging/lash_v2/clips/landing_impact.vnmclip+non_additive.vnmclip_c", "models/heroes_staging/lash_v2/clips/landing_impact.vnmclip_c", "models/heroes_staging/lash_v2/clips/melee_dash.vnmclip_c", "models/heroes_staging/lash_v2/clips/melee_dash_down.vnmclip_c", "models/heroes_staging/lash_v2/clips/melee_dash_up.vnmclip_c", "models/heroes_staging/lash_v2/clips/melee_in_air_dash.vnmclip_c", "models/heroes_staging/lash_v2/clips/melee_in_air_dash_down.vnmclip_c", "models/heroes_staging/lash_v2/clips/melee_in_air_dash_up.vnmclip_c", "models/heroes_staging/lash_v2/clips/melee_in_air_start.vnmclip_c", "models/heroes_staging/lash_v2/clips/melee_in_air_start_down.vnmclip_c", "models/heroes_staging/lash_v2/clips/melee_in_air_start_up.vnmclip_c", "models/heroes_staging/lash_v2/clips/melee_start_down.vnmclip_c", "models/heroes_staging/lash_v2/clips/out_of_combat_crouch_idle.vnmclip_c", "models/heroes_staging/lash_v2/clips/out_of_combat_stand_idle.vnmclip_c", "models/heroes_staging/lash_v2/clips/parry.vnmclip_c", "models/heroes_staging/lash_v2/clips/parry_in_air.vnmclip_c", "models/heroes_staging/lash_v2/clips/parry_in_air_success.vnmclip_c", "models/heroes_staging/lash_v2/clips/parry_success.vnmclip_c", "models/heroes_staging/lash_v2/clips/reload_crouch_idle.vnmclip_c", "models/heroes_staging/lash_v2/clips/reload_crouch_run.vnmclip_c", "models/heroes_staging/lash_v2/clips/reload_idle.vnmclip_c", "models/heroes_staging/lash_v2/clips/reload_in_air.vnmclip_c", "models/heroes_staging/lash_v2/clips/reload_quick_crouch_idle.vnmclip_c", "models/heroes_staging/lash_v2/clips/reload_quick_crouch_run.vnmclip_c", "models/heroes_staging/lash_v2/clips/reload_quick_idle.vnmclip_c", "models/heroes_staging/lash_v2/clips/reload_quick_run.vnmclip_c", "models/heroes_staging/lash_v2/clips/reload_run.vnmclip_c", "models/heroes_staging/lash_v2/clips/reload_slide.vnmclip_c", "models/heroes_staging/lash_v2/clips/run_to_stop_stand.vnmclip+non_additive.vnmclip_c", "models/heroes_staging/lash_v2/clips/run_to_stop_stand.vnmclip_c", "models/heroes_staging/lash_v2/clips/shoot_crouch_idle.vnmclip+non_additive.vnmclip_c", "models/heroes_staging/lash_v2/clips/shoot_crouch_idle.vnmclip_c", "models/heroes_staging/lash_v2/clips/shoot_crouch_run.vnmclip+non_additive.vnmclip_c", "models/heroes_staging/lash_v2/clips/shoot_crouch_run.vnmclip_c", "models/heroes_staging/lash_v2/clips/shoot_idle.vnmclip+non_additive.vnmclip_c", "models/heroes_staging/lash_v2/clips/shoot_idle.vnmclip_c", "models/heroes_staging/lash_v2/clips/shoot_run.vnmclip+non_additive.vnmclip_c", "models/heroes_staging/lash_v2/clips/shoot_run.vnmclip_c", "models/heroes_staging/lash_v2/clips/shoot_slide.vnmclip+non_additive.vnmclip_c", "models/heroes_staging/lash_v2/clips/shoot_slide.vnmclip_c", "models/heroes_staging/lash_v2/clips/shopping_idle.vnmclip_c", "models/heroes_staging/lash_v2/clips/sleep_idle.vnmclip_c", "models/heroes_staging/lash_v2/clips/ui_hero_emote_02.vnmclip_c", "models/heroes_staging/lash_v2/clips/ui_shop_idle.vnmclip_c"],
+  "wins": null,
+  "downloads": [
+    {
+      "file": "LashGreySweatpants_1.0.5/as-released/LashGreySweatpants_1.0.5.zip",
+      "bytes": 31909890,
+      "sha256": "fe7b0739d15dae7598e3183f85533dfc0d565eeaa0170a3e0b014bf793250343"
+    },
+    {
+      "file": "LashGreySweatpants_1.0.6/as-released/LashGreySweatpants_1.0.6.zip",
+      "bytes": 31907182,
+      "sha256": "ec1b9e65b3a1ab3d702cbd221f3ee6db36f347afbc5b19e4658df5b3fce60c72"
+    }
+  ]
+}

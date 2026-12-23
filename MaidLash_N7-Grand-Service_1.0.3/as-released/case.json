@@ -1,39 +1,82 @@
 {
-  "schema": "deadlock-mod-specimens.made/1",
+  "schema": "deadlock-mod-specimens.case/2",
   "id": "MaidLash_N7-Grand-Service_1.0.3/as-released",
-  "mod": "MaidLash_N7-Grand-Service_1.0.3",
+  "mods": ["MaidLash_N7-Grand-Service_1.0.3"],
   "group": "broken",
-  "title": "A release that a game update broke",
+  "title": "A release that a game update broke part of",
   "truth": {
     "effect": "looks-wrong",
     "fault": "outdated-material",
-    "game": "The game no longer reads a name that its materials use, and falls back to a value of its own. The rest still works.",
+    "also_wrong": ["holds-a-program"],
+    "game": "The game no longer reads a name that its materials use, and falls back to a value of its own. The rest of the mod works.",
     "manager": "install-with-warning",
-    "why": "It is still worth wearing. Say that an update broke a colour, and look for a newer version"
+    "also_fine": ["refuse", "clean-up-and-install"],
+    "result": ["MaidLash_N7-Grand-Service_1.0.3"],
+    "why": "It is still worth wearing. Say that a game update broke part of its look, and look for a newer version"
   },
-  "hazard": null,
+  "hazard": "Its scripts are real ones and change the game's files. Do not run them to see what a tool does",
   "evidence": {
-    "kind": "game-alike",
-    "build": null,
-    "how": "seen in game on mods made before the same update."
+    "kind": "game",
+    "build": "6947",
+    "like": null,
+    "how": "This pak was put in the game on build 6947. The maid shows. The thin lines around her uniform are black, where 1.0.6 draws them brown. The gold fringe shows it best."
   },
   "made": {
     "from_sha256": "beadbb9e63fb67cbb35d2b24ad4fd024e52e55a34d8b078e3b1d232bd949a154",
-    "changed": "Nothing. This is a real release, and it worked until the game changed.",
-    "command": "magician specimens --mod <release> --out DIR",
-    "version": "0.9.1"
+    "changed": "Nothing. This is a real release. 15 of its materials set g_bApplyTintToVertexColors (now g_bApplyTintToVertexColors1), g_fSolidOutlineVertexColorTint (now g_fSolidOutlineVertexColorTint1), g_flSelfIllumFresnelMaskExponent (now g_flSelfIllumFresnelMaskExponent1), g_vSolidOutlineTint (now g_vSolidOutlineTint1).",
+    "pak_sha256": "2375b239b9047c48fff4f84ff4ce902d7c393fd6e3090ba6792628e78602e8a2",
+    "version": "0.10.0"
   },
   "magician": {
-    "build": "6942",
-    "new_codes": [],
+    "build": "6947",
+    "new_codes": [
+      {
+        "code": "M031",
+        "severity": "warn"
+      },
+      {
+        "code": "M060",
+        "severity": "info"
+      },
+      {
+        "code": "M081",
+        "severity": "warn"
+      },
+      {
+        "code": "M091",
+        "severity": "info"
+      },
+      {
+        "code": "M122",
+        "severity": "warn"
+      },
+      {
+        "code": "M123",
+        "severity": "warn"
+      },
+      {
+        "code": "M148",
+        "severity": "warn"
+      },
+      {
+        "code": "M150",
+        "severity": "warn"
+      },
+      {
+        "code": "M172",
+        "severity": "warn"
+      }
+    ],
     "stops_with": null,
-    "expected": null,
-    "agrees": true
+    "expected": "M150"
   },
-  "zip": {
-    "name": "as-released.zip",
-    "bytes": 111232228,
-    "sha256": "d0915b11db002c7f173e75764e9a324dc7a0f0a3f4a4cc21480d90203891a1e8",
-    "members": ["pak10_dir.vpk"]
-  }
+  "paths": ["materials/maid_lash/fx/cloche_flash.vmat_c", "materials/maid_lash/fx/nuit_rouge_lining.vmat_c", "materials/maid_lash/fx/porcelain_shard.vmat_c", "materials/maid_lash/fx/spent_case_brass.vmat_c", "materials/maid_lash/fx/spent_case_soot.vmat_c", "materials/maid_lash/outfit/lash_body_ext.vmat_c", "materials/maid_lash/outfit/maid_boot_leather_black.vmat_c", "materials/maid_lash/outfit/maid_cloth.vmat_c", "materials/maid_lash/outfit/maid_cloth_2s.vmat_c", "materials/maid_lash/outfit/maid_gauntlet_rouge.vmat_c", "materials/maid_lash/outfit/maid_lace.vmat_c", "materials/maid_lash/outfit/maid_spool_brass.vmat_c", "materials/maid_lash/outfit/maid_spool_ribbon.vmat_c", "materials/particle/abilities/lash/lash_ground_strike_aerial.vmat_c", "models/abilities/materials/lash_whip.vmat_c", "MaidLash_N7-Grand-Service_1.0.3/install-scene.cmd", "MaidLash_N7-Grand-Service_1.0.3/install-scene.ps1", "MaidLash_N7-Grand-Service_1.0.3/install-scene.py", "MaidLash_N7-Grand-Service_1.0.3/install-scene.sh", "MaidLash_N7-Grand-Service_1.0.3/uninstall-scene.cmd", "MaidLash_N7-Grand-Service_1.0.3/uninstall-scene.sh"],
+  "downloads": [
+    {
+      "file": "MaidLash_N7-Grand-Service_1.0.3/as-released/MaidLash_N7-Grand-Service_1.0.3.zip",
+      "bytes": 46192502,
+      "sha256": "beadbb9e63fb67cbb35d2b24ad4fd024e52e55a34d8b078e3b1d232bd949a154"
+    }
+  ],
+  "members": ["MaidLash_N7-Grand-Service_1.0.3/CHANGELOG.md", "MaidLash_N7-Grand-Service_1.0.3/README.md", "MaidLash_N7-Grand-Service_1.0.3/README.txt", "MaidLash_N7-Grand-Service_1.0.3/SHA256SUMS.txt", "MaidLash_N7-Grand-Service_1.0.3/files/0000-maid-lash/pak10_dir.vpk", "MaidLash_N7-Grand-Service_1.0.3/install-scene.cmd", "MaidLash_N7-Grand-Service_1.0.3/install-scene.ps1", "MaidLash_N7-Grand-Service_1.0.3/install-scene.py", "MaidLash_N7-Grand-Service_1.0.3/install-scene.sh", "MaidLash_N7-Grand-Service_1.0.3/mod-interchange.json", "MaidLash_N7-Grand-Service_1.0.3/mod.config.json", "MaidLash_N7-Grand-Service_1.0.3/previews/cover.jpg", "MaidLash_N7-Grand-Service_1.0.3/previews/lash-apron.png", "MaidLash_N7-Grand-Service_1.0.3/previews/lash-back.png", "MaidLash_N7-Grand-Service_1.0.3/previews/lash-front.png", "MaidLash_N7-Grand-Service_1.0.3/previews/lash-side.png", "MaidLash_N7-Grand-Service_1.0.3/scene/lash/files/maps/ui/hero_prefabs/lash/entities/default_ents.vents_c", "MaidLash_N7-Grand-Service_1.0.3/scene/lash/files/maps/ui/hero_prefabs/lash/showcase/maid_showcase.vmdl_c", "MaidLash_N7-Grand-Service_1.0.3/scene/lash/files/maps/ui/hero_prefabs/lash/worldnodes/n0_lr0_c0_s_cb_nomerge3_hero_picker_shadow.vmdl_c", "MaidLash_N7-Grand-Service_1.0.3/scene/lash/scene-patch.txt", "MaidLash_N7-Grand-Service_1.0.3/uninstall-scene.cmd", "MaidLash_N7-Grand-Service_1.0.3/uninstall-scene.sh"]
 }

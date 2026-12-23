@@ -1,11 +1,11 @@
-# VenatorGreySweatpants_1.0.0: A material whose texture was left out
+# VenatorGreySweatpants_1.0.0: A material whose colour texture was left out
 
-**What was done to it:** Took out materials/venator_grey_sweatpants/smoke_drift_png_9646d0e7.vtex_c, which materials/venator_grey_sweatpants/ghost_gun.vmat_c and 1 more ask for.
+**What was done to it:** Took out materials/venator_grey_sweatpants/sweatpants_terry_color_png_4106b221.vtex_c, which materials/venator_grey_sweatpants/sweatpants_terry.vmat_c asks for.
 
-**In game:** something is drawn or heard, and it is wrong. The material loads and its texture does not.
+**In game:** Something is drawn, and it is wrong. The material loads and its texture does not. What it covers is drawn wrong or not at all.
 
-**A mod manager should:** refuse. A piece is missing, and only the maker has it.
+**A mod manager should** install it with a warning. It can also refuse it. The rest of the mod works, and only its maker has the missing piece. A strict tool can refuse it.
 
-**How we know:** these files were put in the game on build 6942. The skin shows. Pieces of both see-through guns are gone, where the missing picture was what filled them. The game's log says the file was not found.
+**How we know:** This pak was put in the game on build 6947. His trousers are a bright pink and black pattern, and the rest of him is as it was made. The game's log says the file was not found.
 
-**What Magician says:** It says M030.
+**What Magician's linter says:** It reports M030.

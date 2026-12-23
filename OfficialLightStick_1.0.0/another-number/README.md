@@ -1,11 +1,11 @@
 # OfficialLightStick_1.0.0: The pak under another number
 
-**What was done to it:** Renamed pak17_dir.vpk to pak77_dir.vpk.
+**What was done to it:** Renamed pak17_dir.vpk to pak58_dir.vpk.
 
-**In game:** the mod shows as its maker meant. Any number from 01 to 99 is read.
+**In game:** The mod shows as its maker meant. Any number from 01 to 99 is read.
 
-**A mod manager should:** install. Players and managers renumber paks all the time. Know a mod by its files, not by its number.
+**A mod manager should** install it. Players and managers renumber paks all the time. Know a mod by its files, not by its number.
 
-**How we know:** it follows from how the files work.
+**How we know:** It follows from how the files work. This pak was not looked at in game.
 
-**What Magician says:** This is not a matter for its linter.
+**What Magician's linter says:** It has nothing to add.

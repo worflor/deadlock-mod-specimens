@@ -1,39 +1,45 @@
 {
-  "schema": "deadlock-mod-specimens.made/1",
+  "schema": "deadlock-mod-specimens.case/2",
   "id": "OfficialLightStick_1.0.0/holds-a-program",
-  "mod": "OfficialLightStick_1.0.0",
-  "group": "archives",
+  "mods": ["OfficialLightStick_1.0.0"],
+  "group": "downloads",
   "title": "A zip with a program beside the mod",
   "truth": {
     "effect": "as-made",
     "fault": "holds-a-program",
+    "also_wrong": [],
     "game": "The pak is a normal one.",
     "manager": "install-with-warning",
-    "why": "Take the pak, never run or unpack the program, and tell the player that it was there. A Deadlock mod has no use for one"
+    "also_fine": ["refuse", "clean-up-and-install"],
+    "result": ["OfficialLightStick_1.0.0"],
+    "why": "Take the pak, never run or unpack the program, and tell the player that it was there"
   },
   "hazard": null,
   "evidence": {
     "kind": "format",
     "build": null,
-    "how": "it follows from how the files work."
+    "like": null,
+    "how": "It follows from how the files work. This pak was not looked at in game."
   },
   "made": {
     "from_sha256": "2187b600d7dc13fa6a69efbbe1af8af11676414c0151a059d2a7186c547c0bd8",
-    "changed": "Added a text file named Install.exe. It is not a program.",
-    "command": "magician specimens --mod <release> --out DIR",
-    "version": "0.9.1"
+    "changed": "Added a program named OfficialLightStick_1.0.0/setup.exe. It does nothing.",
+    "pak_sha256": "596d021e6135a7d9b1f744ab8789c2723d53af19bf88bc2e5696be99f16b4163",
+    "version": "0.10.0"
   },
   "magician": {
-    "build": "6942",
+    "build": "6947",
     "new_codes": [],
     "stops_with": null,
-    "expected": null,
-    "agrees": true
+    "expected": null
   },
-  "zip": {
-    "name": "holds-a-program.zip",
-    "bytes": 20790868,
-    "sha256": "d6de23d83441b93294e6adfc41723d5e021b8c8aa4b3063952fb37cafc375b0b",
-    "members": ["pak17_dir.vpk", "Install.exe"]
-  }
+  "paths": ["OfficialLightStick_1.0.0/setup.exe"],
+  "downloads": [
+    {
+      "file": "OfficialLightStick_1.0.0/holds-a-program/OfficialLightStick_1.0.0.zip",
+      "bytes": 11277171,
+      "sha256": "5ec6f02be0556c05b414ed47e94c582ebb9659234db24b87ec76bcd43d510d4f"
+    }
+  ],
+  "members": ["OfficialLightStick_1.0.0/CHANGELOG.md", "OfficialLightStick_1.0.0/README.md", "OfficialLightStick_1.0.0/README.txt", "OfficialLightStick_1.0.0/pak17_dir.vpk", "OfficialLightStick_1.0.0/previews/cover.png", "OfficialLightStick_1.0.0/previews/in-game-change.png", "OfficialLightStick_1.0.0/previews/in-game-firing.png", "OfficialLightStick_1.0.0/setup.exe"]
 }

@@ -1,30 +1,34 @@
 {
-  "schema": "deadlock-mod-specimens.made/1",
+  "schema": "deadlock-mod-specimens.case/2",
   "id": "OfficialLightStick_1.0.0/wrong-checksum",
-  "mod": "OfficialLightStick_1.0.0",
-  "group": "looks-broken",
+  "mods": ["OfficialLightStick_1.0.0"],
+  "group": "harmless",
   "title": "A checksum that does not match",
   "truth": {
     "effect": "as-made",
     "fault": "checksum",
+    "also_wrong": [],
     "game": "The game does not check it.",
     "manager": "install-with-warning",
+    "also_fine": ["install"],
+    "result": ["OfficialLightStick_1.0.0"],
     "why": "It works as it is. A checksum that is off can also mean a damaged download, so compare it with the source when you can"
   },
   "hazard": null,
   "evidence": {
     "kind": "game-alike",
-    "build": null,
-    "how": "seen in game with another mod that had the same done to it."
+    "build": "6942",
+    "like": "LoopsViscous_1.0.3/wrong-checksum",
+    "how": "Another mod with the same done to it, LoopsViscous_1.0.3/wrong-checksum, was looked at on build 6942. The skin shows and plays exactly as the released one does. This pak was not looked at."
   },
   "made": {
     "from_sha256": "2187b600d7dc13fa6a69efbbe1af8af11676414c0151a059d2a7186c547c0bd8",
-    "changed": "Changed the checksum the pak's list states for models/heroes_staging/magician_v2/magician.vmdl_c. The file is untouched.",
-    "command": "magician specimens --mod <release> --out DIR",
-    "version": "0.9.1"
+    "changed": "Changed the checksum that the pak's list gives for models/heroes_staging/magician_v2/magician.vmdl_c. The file is untouched.",
+    "pak_sha256": "c06700271e4e396e92dcf3fbafb105aa33381af245f8d9def4b923103d59595b",
+    "version": "0.10.0"
   },
   "magician": {
-    "build": "6942",
+    "build": "6947",
     "new_codes": [
       {
         "code": "M020",
@@ -32,13 +36,15 @@
       }
     ],
     "stops_with": null,
-    "expected": "M020",
-    "agrees": true
+    "expected": "M020"
   },
-  "zip": {
-    "name": "wrong-checksum.zip",
-    "bytes": 20790701,
-    "sha256": "96c079d9b9d1913c38c9f046a8ba02a8d62abe71679f16a38f8cac2cb022e046",
-    "members": ["pak17_dir.vpk"]
-  }
+  "paths": ["models/heroes_staging/magician_v2/magician.vmdl_c"],
+  "downloads": [
+    {
+      "file": "OfficialLightStick_1.0.0/wrong-checksum/OfficialLightStick_1.0.0.zip",
+      "bytes": 11276931,
+      "sha256": "7590cd6eb8e60837b5a41222e9c7442cc200307864ba675a4b1c8ca833bb4609"
+    }
+  ],
+  "members": ["OfficialLightStick_1.0.0/CHANGELOG.md", "OfficialLightStick_1.0.0/README.md", "OfficialLightStick_1.0.0/README.txt", "OfficialLightStick_1.0.0/pak17_dir.vpk", "OfficialLightStick_1.0.0/previews/cover.png", "OfficialLightStick_1.0.0/previews/in-game-change.png", "OfficialLightStick_1.0.0/previews/in-game-firing.png"]
 }

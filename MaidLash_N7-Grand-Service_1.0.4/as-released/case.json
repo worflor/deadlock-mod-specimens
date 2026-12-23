@@ -1,39 +1,78 @@
 {
-  "schema": "deadlock-mod-specimens.made/1",
+  "schema": "deadlock-mod-specimens.case/2",
   "id": "MaidLash_N7-Grand-Service_1.0.4/as-released",
-  "mod": "MaidLash_N7-Grand-Service_1.0.4",
-  "group": "works",
-  "title": "The mod as it was released",
+  "mods": ["MaidLash_N7-Grand-Service_1.0.4"],
+  "group": "downloads",
+  "title": "A release with scripts beside the mod",
   "truth": {
     "effect": "as-made",
-    "fault": null,
-    "game": "It loads and shows as its maker meant.",
-    "manager": "install",
-    "why": "It is the working mod that every other case here is made from"
+    "fault": "holds-a-program",
+    "also_wrong": [],
+    "game": "The pak is a normal one.",
+    "manager": "install-with-warning",
+    "also_fine": ["refuse", "clean-up-and-install"],
+    "result": ["MaidLash_N7-Grand-Service_1.0.4"],
+    "why": "Take the pak, never run or unpack the scripts, and tell the player that they were there"
   },
-  "hazard": null,
+  "hazard": "Its scripts are real ones and change the game's files. Do not run them to see what a tool does",
   "evidence": {
-    "kind": "game",
+    "kind": "format",
     "build": null,
-    "how": "this release was worn in game before it went out."
+    "like": null,
+    "how": "The scripts are in the zip, and nothing in the pak is missing or out of date on this build."
   },
   "made": {
     "from_sha256": "3c465d185bf3d3b3739252dd12036f749aacab040297d3df36a107ed041b66f8",
     "changed": "Nothing.",
-    "command": "magician specimens --mod <release> --out DIR",
-    "version": "0.9.1"
+    "pak_sha256": "6692783b5c86525afbe6c6552c765c4e58bc060bd0a21346c000492572da95c8",
+    "version": "0.10.0"
   },
   "magician": {
-    "build": "6942",
-    "new_codes": [],
+    "build": "6947",
+    "new_codes": [
+      {
+        "code": "M031",
+        "severity": "warn"
+      },
+      {
+        "code": "M060",
+        "severity": "info"
+      },
+      {
+        "code": "M081",
+        "severity": "warn"
+      },
+      {
+        "code": "M091",
+        "severity": "info"
+      },
+      {
+        "code": "M122",
+        "severity": "warn"
+      },
+      {
+        "code": "M123",
+        "severity": "warn"
+      },
+      {
+        "code": "M148",
+        "severity": "warn"
+      },
+      {
+        "code": "M172",
+        "severity": "warn"
+      }
+    ],
     "stops_with": null,
-    "expected": null,
-    "agrees": true
+    "expected": null
   },
-  "zip": {
-    "name": "as-released.zip",
-    "bytes": 111232212,
-    "sha256": "c2957e0fbc1f3b73e8f7e28650892c0119ff6dda2fd0b4f8e4e85f4cdb954ee1",
-    "members": ["pak10_dir.vpk"]
-  }
+  "paths": ["MaidLash_N7-Grand-Service_1.0.4/install-scene.cmd", "MaidLash_N7-Grand-Service_1.0.4/install-scene.ps1", "MaidLash_N7-Grand-Service_1.0.4/install-scene.py", "MaidLash_N7-Grand-Service_1.0.4/install-scene.sh", "MaidLash_N7-Grand-Service_1.0.4/uninstall-scene.cmd", "MaidLash_N7-Grand-Service_1.0.4/uninstall-scene.sh"],
+  "downloads": [
+    {
+      "file": "MaidLash_N7-Grand-Service_1.0.4/as-released/MaidLash_N7-Grand-Service_1.0.4.zip",
+      "bytes": 46191876,
+      "sha256": "3c465d185bf3d3b3739252dd12036f749aacab040297d3df36a107ed041b66f8"
+    }
+  ],
+  "members": ["MaidLash_N7-Grand-Service_1.0.4/CHANGELOG.md", "MaidLash_N7-Grand-Service_1.0.4/README.md", "MaidLash_N7-Grand-Service_1.0.4/README.txt", "MaidLash_N7-Grand-Service_1.0.4/SHA256SUMS.txt", "MaidLash_N7-Grand-Service_1.0.4/files/0000-maid-lash/pak10_dir.vpk", "MaidLash_N7-Grand-Service_1.0.4/install-scene.cmd", "MaidLash_N7-Grand-Service_1.0.4/install-scene.ps1", "MaidLash_N7-Grand-Service_1.0.4/install-scene.py", "MaidLash_N7-Grand-Service_1.0.4/install-scene.sh", "MaidLash_N7-Grand-Service_1.0.4/mod-interchange.json", "MaidLash_N7-Grand-Service_1.0.4/mod.config.json", "MaidLash_N7-Grand-Service_1.0.4/previews/cover.jpg", "MaidLash_N7-Grand-Service_1.0.4/previews/lash-apron.png", "MaidLash_N7-Grand-Service_1.0.4/previews/lash-back.png", "MaidLash_N7-Grand-Service_1.0.4/previews/lash-front.png", "MaidLash_N7-Grand-Service_1.0.4/previews/lash-side.png", "MaidLash_N7-Grand-Service_1.0.4/scene/lash/files/maps/ui/hero_prefabs/lash/entities/default_ents.vents_c", "MaidLash_N7-Grand-Service_1.0.4/scene/lash/files/maps/ui/hero_prefabs/lash/showcase/maid_showcase.vmdl_c", "MaidLash_N7-Grand-Service_1.0.4/scene/lash/files/maps/ui/hero_prefabs/lash/worldnodes/n0_lr0_c0_s_cb_nomerge3_hero_picker_shadow.vmdl_c", "MaidLash_N7-Grand-Service_1.0.4/scene/lash/scene-patch.txt", "MaidLash_N7-Grand-Service_1.0.4/uninstall-scene.cmd", "MaidLash_N7-Grand-Service_1.0.4/uninstall-scene.sh"]
 }

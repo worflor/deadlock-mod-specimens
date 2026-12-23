@@ -1,30 +1,34 @@
 {
-  "schema": "deadlock-mod-specimens.made/1",
+  "schema": "deadlock-mod-specimens.case/2",
   "id": "LoopsViscous_1.0.3/texture-left-out",
-  "mod": "LoopsViscous_1.0.3",
+  "mods": ["LoopsViscous_1.0.3"],
   "group": "broken",
-  "title": "A material whose texture was left out",
+  "title": "A material whose colour texture was left out",
   "truth": {
     "effect": "looks-wrong",
     "fault": "file-left-out",
-    "game": "The material loads and its texture does not.",
-    "manager": "refuse",
-    "why": "A piece is missing, and only the maker has it"
+    "also_wrong": [],
+    "game": "The material loads and its texture does not. What it covers is drawn wrong or not at all.",
+    "manager": "install-with-warning",
+    "also_fine": ["refuse"],
+    "result": ["LoopsViscous_1.0.3/texture-left-out"],
+    "why": "The rest of the mod works, and only its maker has the missing piece. A strict tool can refuse it"
   },
   "hazard": null,
   "evidence": {
-    "kind": "game-alike",
-    "build": null,
-    "how": "seen in game with another mod that had the same done to it."
+    "kind": "game",
+    "build": "6947",
+    "like": null,
+    "how": "This pak was put in the game on build 6947. The collar of the helmet, the gloves and the cuffs are bright pink and black. The rest of the skin is as it was made."
   },
   "made": {
     "from_sha256": "feea88a21de7c09e1dd6ee7c7be2ffee60d0e0de1537317e2622a4404d6f6372",
-    "changed": "Took out materials/loops_viscous/fx/milk_fx_normal_png_cbf710f7.vtex_c, which materials/particle/abilities/viscous/viscous_base_projectile.vmat_c and 3 more ask for.",
-    "command": "magician specimens --mod <release> --out DIR",
-    "version": "0.9.1"
+    "changed": "Took out models/heroes_staging/viscous/materials/loops_kit_color_png_be19d204.vtex_c, which models/heroes_staging/viscous/materials/loops_kit.vmat_c asks for.",
+    "pak_sha256": "4f858cf934b29772087a70f6f4dcfb6afe631dd9b178f5e2cfa1c8a81326a187",
+    "version": "0.10.0"
   },
   "magician": {
-    "build": "6942",
+    "build": "6947",
     "new_codes": [
       {
         "code": "M030",
@@ -32,13 +36,15 @@
       }
     ],
     "stops_with": null,
-    "expected": "M030",
-    "agrees": true
+    "expected": "M030"
   },
-  "zip": {
-    "name": "texture-left-out.zip",
-    "bytes": 66762074,
-    "sha256": "1684a72cfde96b16acc801a2fb7829adcdd96debb4a50cde11fcc09994ef8ffe",
-    "members": ["pak20_dir.vpk"]
-  }
+  "paths": ["models/heroes_staging/viscous/materials/loops_kit_color_png_be19d204.vtex_c"],
+  "downloads": [
+    {
+      "file": "LoopsViscous_1.0.3/texture-left-out/LoopsViscous_1.0.3.zip",
+      "bytes": 53527239,
+      "sha256": "9eebb94579fc7d357d214c6396057ade7fcfc2f0c7a4ea5a3ef1919aa1590cb7"
+    }
+  ],
+  "members": ["LoopsViscous_1.0.3/CHANGELOG.md", "LoopsViscous_1.0.3/README.md", "LoopsViscous_1.0.3/README.txt", "LoopsViscous_1.0.3/hero-page-scene.vpk", "LoopsViscous_1.0.3/pak20_dir.vpk", "LoopsViscous_1.0.3/previews/01-cover.jpg", "LoopsViscous_1.0.3/previews/02-the-cat.png", "LoopsViscous_1.0.3/previews/03-viscous-hero.png", "LoopsViscous_1.0.3/previews/04-puddle-punch.png", "LoopsViscous_1.0.3/previews/05-splatter.png", "LoopsViscous_1.0.3/previews/06-cube.png", "LoopsViscous_1.0.3/previews/07-goo-ball.png", "LoopsViscous_1.0.3/previews/08-hud-portrait.png"]
 }

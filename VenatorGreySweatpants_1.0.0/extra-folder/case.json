@@ -1,30 +1,34 @@
 {
-  "schema": "deadlock-mod-specimens.made/1",
+  "schema": "deadlock-mod-specimens.case/2",
   "id": "VenatorGreySweatpants_1.0.0/extra-folder",
-  "mod": "VenatorGreySweatpants_1.0.0",
+  "mods": ["VenatorGreySweatpants_1.0.0"],
   "group": "broken",
   "title": "The files sit one folder too deep",
   "truth": {
     "effect": "no-change",
     "fault": "path-depth",
-    "game": "No path matches one the game asks for.",
+    "also_wrong": [],
+    "game": "No path in the pak is one the game asks for.",
     "manager": "clean-up-and-install",
+    "also_fine": [],
+    "result": ["VenatorGreySweatpants_1.0.0"],
     "why": "Drop the first folder when the paths under it are ones the game has"
   },
   "hazard": null,
   "evidence": {
     "kind": "game-alike",
-    "build": null,
-    "how": "seen in game with another mod that had the same done to it."
+    "build": "6947",
+    "like": "OfficialLightStick_1.0.0/extra-folder",
+    "how": "Another mod with the same done to it, OfficialLightStick_1.0.0/extra-folder, was looked at on build 6947. He holds his own cane. Nothing of the light stick shows. This pak was not looked at."
   },
   "made": {
     "from_sha256": "466dde60c6a6655f95c54c5d149f52fb83d84847a81e0ac3fee67ab07eae5a6f",
-    "changed": "Put all 228 files inside a folder called addon.",
-    "command": "magician specimens --mod <release> --out DIR",
-    "version": "0.9.1"
+    "changed": "Put all 228 files of the pak inside a folder called pak01_dir.",
+    "pak_sha256": "a3ccf34fca248d42a17a14989956315fccc5a40e7e2b98497e4a589366941db0",
+    "version": "0.10.0"
   },
   "magician": {
-    "build": "6942",
+    "build": "6947",
     "new_codes": [
       {
         "code": "M030",
@@ -36,13 +40,15 @@
       }
     ],
     "stops_with": null,
-    "expected": "M031",
-    "agrees": true
+    "expected": "M031"
   },
-  "zip": {
-    "name": "extra-folder.zip",
-    "bytes": 115646490,
-    "sha256": "73404492071754ea7994f1bac02880ada08b75bbec7132f1d93fdb18b4b9301f",
-    "members": ["pak16_dir.vpk"]
-  }
+  "paths": ["pak01_dir/"],
+  "downloads": [
+    {
+      "file": "VenatorGreySweatpants_1.0.0/extra-folder/VenatorGreySweatpants_1.0.0.zip",
+      "bytes": 66731155,
+      "sha256": "8bc80e9dde5b8b46c2880f42f2b46f6e9c38d0c3e75979b374ab4c573f4e732c"
+    }
+  ],
+  "members": ["VenatorGreySweatpants_1.0.0/CHANGELOG.md", "VenatorGreySweatpants_1.0.0/README.md", "VenatorGreySweatpants_1.0.0/README.txt", "VenatorGreySweatpants_1.0.0/pak16_dir.vpk", "VenatorGreySweatpants_1.0.0/previews/01-cover.jpg", "VenatorGreySweatpants_1.0.0/previews/02-ingame-run.jpg", "VenatorGreySweatpants_1.0.0/previews/03-checking-the-ash.jpg", "VenatorGreySweatpants_1.0.0/previews/04-ingame-ghost-gun.jpg", "VenatorGreySweatpants_1.0.0/previews/05-ingame-off-duty.jpg", "VenatorGreySweatpants_1.0.0/previews/06-ingame-knockback.jpg", "VenatorGreySweatpants_1.0.0/previews/07-ingame-crouched.jpg", "VenatorGreySweatpants_1.0.0/previews/08-ingame-weapon-swap.jpg", "VenatorGreySweatpants_1.0.0/previews/09-sacred-heart.jpg", "VenatorGreySweatpants_1.0.0/previews/10-holy-card.jpg", "VenatorGreySweatpants_1.0.0/previews/11-chapel.jpg", "VenatorGreySweatpants_1.0.0/previews/12-ingame-hero-select.jpg", "VenatorGreySweatpants_1.0.0/previews/13-ingame-back.jpg"]
 }

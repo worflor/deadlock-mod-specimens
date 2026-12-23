@@ -1,39 +1,78 @@
 {
-  "schema": "deadlock-mod-specimens.made/1",
+  "schema": "deadlock-mod-specimens.case/2",
   "id": "MaidLash_N7-Grand-Service_1.0.5/as-released",
-  "mod": "MaidLash_N7-Grand-Service_1.0.5",
+  "mods": ["MaidLash_N7-Grand-Service_1.0.5"],
   "group": "works",
   "title": "The mod as it was released",
   "truth": {
     "effect": "as-made",
     "fault": null,
+    "also_wrong": [],
     "game": "It loads and shows as its maker meant.",
     "manager": "install",
-    "why": "It is the working mod that every other case here is made from"
+    "also_fine": [],
+    "result": ["MaidLash_N7-Grand-Service_1.0.5"],
+    "why": "It is the working mod that the other cases here are made from"
   },
   "hazard": null,
   "evidence": {
-    "kind": "game",
-    "build": null,
-    "how": "this release was worn in game before it went out."
+    "kind": "released",
+    "build": "6909",
+    "like": null,
+    "how": "Its own notes say that it was made for build 6909. Nothing in it is missing or out of date on this one. This pak was not looked at again."
   },
   "made": {
     "from_sha256": "48898e633a368c6edde7b9bcc5e20f6bcdcfa4f2c72d2945b77cefd1f313a1ae",
     "changed": "Nothing.",
-    "command": "magician specimens --mod <release> --out DIR",
-    "version": "0.9.1"
+    "pak_sha256": "794eb63a3ce19772ac8eaa8493d0354c4dc07cd7c29419dafedfea28bc4e4322",
+    "version": "0.10.0"
   },
   "magician": {
-    "build": "6942",
-    "new_codes": [],
+    "build": "6947",
+    "new_codes": [
+      {
+        "code": "M031",
+        "severity": "warn"
+      },
+      {
+        "code": "M060",
+        "severity": "info"
+      },
+      {
+        "code": "M081",
+        "severity": "warn"
+      },
+      {
+        "code": "M091",
+        "severity": "info"
+      },
+      {
+        "code": "M122",
+        "severity": "warn"
+      },
+      {
+        "code": "M123",
+        "severity": "warn"
+      },
+      {
+        "code": "M148",
+        "severity": "warn"
+      },
+      {
+        "code": "M172",
+        "severity": "warn"
+      }
+    ],
     "stops_with": null,
-    "expected": null,
-    "agrees": true
+    "expected": null
   },
-  "zip": {
-    "name": "as-released.zip",
-    "bytes": 111241015,
-    "sha256": "3c69b7950749d72e3e92d39378771a759ffef2988088895f3dc73c143edcfd41",
-    "members": ["pak10_dir.vpk"]
-  }
+  "paths": [],
+  "downloads": [
+    {
+      "file": "MaidLash_N7-Grand-Service_1.0.5/as-released/MaidLash_N7-Grand-Service_1.0.5.zip",
+      "bytes": 46347372,
+      "sha256": "48898e633a368c6edde7b9bcc5e20f6bcdcfa4f2c72d2945b77cefd1f313a1ae"
+    }
+  ],
+  "members": ["MaidLash_N7-Grand-Service_1.0.5/CHANGELOG.md", "MaidLash_N7-Grand-Service_1.0.5/README.md", "MaidLash_N7-Grand-Service_1.0.5/README.txt", "MaidLash_N7-Grand-Service_1.0.5/hero-page-scene.vpk", "MaidLash_N7-Grand-Service_1.0.5/pak10_dir.vpk", "MaidLash_N7-Grand-Service_1.0.5/previews/01-cover.jpg", "MaidLash_N7-Grand-Service_1.0.5/previews/02-hero-closeup.jpg", "MaidLash_N7-Grand-Service_1.0.5/previews/03-lash-front.png", "MaidLash_N7-Grand-Service_1.0.5/previews/04-lash-back.png", "MaidLash_N7-Grand-Service_1.0.5/previews/05-lash-side.png", "MaidLash_N7-Grand-Service_1.0.5/previews/06-lash-apron.png"]
 }

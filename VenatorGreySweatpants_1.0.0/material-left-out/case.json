@@ -1,30 +1,34 @@
 {
-  "schema": "deadlock-mod-specimens.made/1",
+  "schema": "deadlock-mod-specimens.case/2",
   "id": "VenatorGreySweatpants_1.0.0/material-left-out",
-  "mod": "VenatorGreySweatpants_1.0.0",
+  "mods": ["VenatorGreySweatpants_1.0.0"],
   "group": "broken",
   "title": "A model whose material was left out",
   "truth": {
     "effect": "looks-wrong",
     "fault": "file-left-out",
+    "also_wrong": [],
     "game": "The model loads and one of its materials does not. Everything it covered is bright red.",
-    "manager": "refuse",
-    "why": "A piece is missing, and only the maker has it"
+    "manager": "install-with-warning",
+    "also_fine": ["refuse"],
+    "result": ["VenatorGreySweatpants_1.0.0/material-left-out"],
+    "why": "The rest of the mod works, and only its maker has the missing piece. A strict tool can refuse it"
   },
   "hazard": null,
   "evidence": {
     "kind": "game",
     "build": "6942",
-    "how": "these files were put in the game on build 6942. The skin shows, and the gun in his right hand is solid bright red from every side. The game's log says the file was not found."
+    "like": null,
+    "how": "This pak was put in the game on build 6942. The skin shows, and the gun in his right hand is solid bright red from every side. The game's log says the file was not found."
   },
   "made": {
     "from_sha256": "466dde60c6a6655f95c54c5d149f52fb83d84847a81e0ac3fee67ab07eae5a6f",
     "changed": "Took out materials/venator_grey_sweatpants/ghost_gun.vmat_c, which models/heroes_wip/priest/priest.vmdl_c asks for.",
-    "command": "magician specimens --mod <release> --out DIR",
-    "version": "0.9.1"
+    "pak_sha256": "cf21784f28379733f6dd29459c1408d66d337dcc159f38fa9bf1bd49b6f75bef",
+    "version": "0.10.0"
   },
   "magician": {
-    "build": "6942",
+    "build": "6947",
     "new_codes": [
       {
         "code": "M030",
@@ -36,13 +40,15 @@
       }
     ],
     "stops_with": null,
-    "expected": "M030",
-    "agrees": true
+    "expected": "M030"
   },
-  "zip": {
-    "name": "material-left-out.zip",
-    "bytes": 115640747,
-    "sha256": "494d724095f0ccfbc9f50ab6d8badce9a61d9375c0a3a25fe6e94ef01b096664",
-    "members": ["pak16_dir.vpk"]
-  }
+  "paths": ["materials/venator_grey_sweatpants/ghost_gun.vmat_c"],
+  "downloads": [
+    {
+      "file": "VenatorGreySweatpants_1.0.0/material-left-out/VenatorGreySweatpants_1.0.0.zip",
+      "bytes": 66730483,
+      "sha256": "b1a4d48c4892f5d265929f3b071729ba40b8a84a0991606fe0579a8906bc31bc"
+    }
+  ],
+  "members": ["VenatorGreySweatpants_1.0.0/CHANGELOG.md", "VenatorGreySweatpants_1.0.0/README.md", "VenatorGreySweatpants_1.0.0/README.txt", "VenatorGreySweatpants_1.0.0/pak16_dir.vpk", "VenatorGreySweatpants_1.0.0/previews/01-cover.jpg", "VenatorGreySweatpants_1.0.0/previews/02-ingame-run.jpg", "VenatorGreySweatpants_1.0.0/previews/03-checking-the-ash.jpg", "VenatorGreySweatpants_1.0.0/previews/04-ingame-ghost-gun.jpg", "VenatorGreySweatpants_1.0.0/previews/05-ingame-off-duty.jpg", "VenatorGreySweatpants_1.0.0/previews/06-ingame-knockback.jpg", "VenatorGreySweatpants_1.0.0/previews/07-ingame-crouched.jpg", "VenatorGreySweatpants_1.0.0/previews/08-ingame-weapon-swap.jpg", "VenatorGreySweatpants_1.0.0/previews/09-sacred-heart.jpg", "VenatorGreySweatpants_1.0.0/previews/10-holy-card.jpg", "VenatorGreySweatpants_1.0.0/previews/11-chapel.jpg", "VenatorGreySweatpants_1.0.0/previews/12-ingame-hero-select.jpg", "VenatorGreySweatpants_1.0.0/previews/13-ingame-back.jpg"]
 }

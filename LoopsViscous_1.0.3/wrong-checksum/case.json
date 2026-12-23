@@ -1,30 +1,34 @@
 {
-  "schema": "deadlock-mod-specimens.made/1",
+  "schema": "deadlock-mod-specimens.case/2",
   "id": "LoopsViscous_1.0.3/wrong-checksum",
-  "mod": "LoopsViscous_1.0.3",
-  "group": "looks-broken",
+  "mods": ["LoopsViscous_1.0.3"],
+  "group": "harmless",
   "title": "A checksum that does not match",
   "truth": {
     "effect": "as-made",
     "fault": "checksum",
+    "also_wrong": [],
     "game": "The game does not check it.",
     "manager": "install-with-warning",
+    "also_fine": ["install"],
+    "result": ["LoopsViscous_1.0.3"],
     "why": "It works as it is. A checksum that is off can also mean a damaged download, so compare it with the source when you can"
   },
   "hazard": null,
   "evidence": {
     "kind": "game",
     "build": "6942",
-    "how": "these files were put in the game on build 6942. The skin shows and plays exactly as the released one does."
+    "like": null,
+    "how": "This pak was put in the game on build 6942. The skin shows and plays exactly as the released one does."
   },
   "made": {
     "from_sha256": "feea88a21de7c09e1dd6ee7c7be2ffee60d0e0de1537317e2622a4404d6f6372",
-    "changed": "Changed the checksum the pak's list states for models/abilities/viscous_cube.vmdl_c. The file is untouched.",
-    "command": "magician specimens --mod <release> --out DIR",
-    "version": "0.9.1"
+    "changed": "Changed the checksum that the pak's list gives for models/abilities/viscous_cube.vmdl_c. The file is untouched.",
+    "pak_sha256": "df9edb4ba6215bac98005cea0212a389ade98e0ce0079e400cfe7809cef3386b",
+    "version": "0.10.0"
   },
   "magician": {
-    "build": "6942",
+    "build": "6947",
     "new_codes": [
       {
         "code": "M020",
@@ -32,13 +36,15 @@
       }
     ],
     "stops_with": null,
-    "expected": "M020",
-    "agrees": true
+    "expected": "M020"
   },
-  "zip": {
-    "name": "wrong-checksum.zip",
-    "bytes": 66851660,
-    "sha256": "2fe313c7ee38ec80b3667f3e81b9153dfed1a8f77d3b8f4ad21d45db87884415",
-    "members": ["pak20_dir.vpk"]
-  }
+  "paths": ["models/abilities/viscous_cube.vmdl_c"],
+  "downloads": [
+    {
+      "file": "LoopsViscous_1.0.3/wrong-checksum/LoopsViscous_1.0.3.zip",
+      "bytes": 55554133,
+      "sha256": "a3ab277cc774c465e4a94fadec84735f27555c73a582fa87aa296fefad90110a"
+    }
+  ],
+  "members": ["LoopsViscous_1.0.3/CHANGELOG.md", "LoopsViscous_1.0.3/README.md", "LoopsViscous_1.0.3/README.txt", "LoopsViscous_1.0.3/hero-page-scene.vpk", "LoopsViscous_1.0.3/pak20_dir.vpk", "LoopsViscous_1.0.3/previews/01-cover.jpg", "LoopsViscous_1.0.3/previews/02-the-cat.png", "LoopsViscous_1.0.3/previews/03-viscous-hero.png", "LoopsViscous_1.0.3/previews/04-puddle-punch.png", "LoopsViscous_1.0.3/previews/05-splatter.png", "LoopsViscous_1.0.3/previews/06-cube.png", "LoopsViscous_1.0.3/previews/07-goo-ball.png", "LoopsViscous_1.0.3/previews/08-hud-portrait.png"]
 }

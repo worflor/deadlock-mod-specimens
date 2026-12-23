@@ -1,39 +1,45 @@
 {
-  "schema": "deadlock-mod-specimens.made/1",
+  "schema": "deadlock-mod-specimens.case/2",
   "id": "LashGhostGauntlet_1.0.2/absolute-path",
-  "mod": "LashGhostGauntlet_1.0.2",
-  "group": "archives",
+  "mods": ["LashGhostGauntlet_1.0.2"],
+  "group": "downloads",
   "title": "A zip entry with a full path",
   "truth": {
     "effect": "as-made",
     "fault": "unsafe-path",
-    "game": "The game only ever sees the pak, which is a normal one.",
+    "also_wrong": [],
+    "game": "The pak is a normal one.",
     "manager": "refuse",
-    "why": "Joining a folder and an absolute path gives the absolute path in most languages, so checking for ../ alone misses it"
+    "also_fine": ["clean-up-and-install", "install-with-warning"],
+    "result": ["LashGhostGauntlet_1.0.2"],
+    "why": "Joining a folder and a full path gives the full path in most languages, so checking for ../ alone misses it"
   },
   "hazard": null,
   "evidence": {
     "kind": "format",
     "build": null,
-    "how": "it follows from how the files work."
+    "like": null,
+    "how": "It follows from how the files work. This pak was not looked at in game."
   },
   "made": {
     "from_sha256": "106aaa7ca18601fd682e5dc3c23643cd417875d61dc294dd325d8297d35e4bf5",
-    "changed": "Added a text file named C:/specimen/outside.txt.",
-    "command": "magician specimens --mod <release> --out DIR",
-    "version": "0.9.1"
+    "changed": "Added a text file named /tmp/readme.txt.",
+    "pak_sha256": "03d1b43e9609ff722888d4fecb16fcb5973d83b5860791f3f464a91ae29253a5",
+    "version": "0.10.0"
   },
   "magician": {
-    "build": "6942",
+    "build": "6947",
     "new_codes": [],
     "stops_with": null,
-    "expected": null,
-    "agrees": true
+    "expected": null
   },
-  "zip": {
-    "name": "absolute-path.zip",
-    "bytes": 8407086,
-    "sha256": "353c95e34688457fda435d7adedeaf72df4d2e6a2338f818fd759a61d7ff82f2",
-    "members": ["pak09_dir.vpk", "C:/specimen/outside.txt"]
-  }
+  "paths": ["/tmp/readme.txt"],
+  "downloads": [
+    {
+      "file": "LashGhostGauntlet_1.0.2/absolute-path/LashGhostGauntlet_1.0.2.zip",
+      "bytes": 3713514,
+      "sha256": "4b51716f0b35f176d10e819cf1e2a9ce9075eb54435287537a5ab9b52e9b5a08"
+    }
+  ],
+  "members": ["LashGhostGauntlet_1.0.2/CHANGELOG.md", "LashGhostGauntlet_1.0.2/README.md", "LashGhostGauntlet_1.0.2/README.txt", "LashGhostGauntlet_1.0.2/pak09_dir.vpk", "LashGhostGauntlet_1.0.2/previews/01-cover.png", "LashGhostGauntlet_1.0.2/previews/02-in-game-close.png", "LashGhostGauntlet_1.0.2/previews/03-in-game-turn.png", "/tmp/readme.txt"]
 }

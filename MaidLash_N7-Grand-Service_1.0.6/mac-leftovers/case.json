@@ -1,39 +1,45 @@
 {
-  "schema": "deadlock-mod-specimens.made/1",
+  "schema": "deadlock-mod-specimens.case/2",
   "id": "MaidLash_N7-Grand-Service_1.0.6/mac-leftovers",
-  "mod": "MaidLash_N7-Grand-Service_1.0.6",
-  "group": "looks-broken",
-  "title": "The extra files a Mac puts in a zip",
+  "mods": ["MaidLash_N7-Grand-Service_1.0.6"],
+  "group": "harmless",
+  "title": "The extra files that a Mac puts in a zip",
   "truth": {
     "effect": "as-made",
     "fault": null,
+    "also_wrong": [],
     "game": "The pak is a normal one.",
     "manager": "install",
-    "why": "Leave out __MACOSX and every name that starts with ._ before looking for paks. A tool that doesn't will find two, and one of them is broken"
+    "also_fine": ["clean-up-and-install"],
+    "result": ["MaidLash_N7-Grand-Service_1.0.6"],
+    "why": "Leave out __MACOSX and every name that starts with ._ before looking for paks. A tool that doesn't finds two, and one of them is no pak"
   },
   "hazard": null,
   "evidence": {
-    "kind": "game-alike",
+    "kind": "format",
     "build": null,
-    "how": "seen in game with another mod that had the same done to it."
+    "like": null,
+    "how": "It follows from how the files work. This pak was not looked at in game."
   },
   "made": {
     "from_sha256": "da27032986a79ed54e6b0f10a3bed833a647116b816bd2405413e6cc42e1257f",
-    "changed": "Added the __MACOSX folder that Finder makes.",
-    "command": "magician specimens --mod <release> --out DIR",
-    "version": "0.9.1"
+    "changed": "Added __MACOSX/MaidLash_N7-Grand-Service_1.0.6/._pak10_dir.vpk, as Finder does.",
+    "pak_sha256": "f9db48770f80db1434ae316398a07ab1d0c28e64c7ca7fd263931c5c83dbec70",
+    "version": "0.10.0"
   },
   "magician": {
-    "build": "6942",
+    "build": "6947",
     "new_codes": [],
     "stops_with": null,
-    "expected": null,
-    "agrees": true
+    "expected": null
   },
-  "zip": {
-    "name": "mac-leftovers.zip",
-    "bytes": 117851644,
-    "sha256": "70fb234290d1df4f886bb7acdf8148b79516fdbcc56649911e32aa08e058dd19",
-    "members": ["pak10_dir.vpk", "__MACOSX/._pak10_dir.vpk"]
-  }
+  "paths": ["__MACOSX/MaidLash_N7-Grand-Service_1.0.6/._pak10_dir.vpk"],
+  "downloads": [
+    {
+      "file": "MaidLash_N7-Grand-Service_1.0.6/mac-leftovers/MaidLash_N7-Grand-Service_1.0.6.zip",
+      "bytes": 49819147,
+      "sha256": "a5b01f6807c3effc2fa6115d661d049eda907840f9e3fd42f83a6237370c9e45"
+    }
+  ],
+  "members": ["MaidLash_N7-Grand-Service_1.0.6/CHANGELOG.md", "MaidLash_N7-Grand-Service_1.0.6/README.md", "MaidLash_N7-Grand-Service_1.0.6/README.txt", "MaidLash_N7-Grand-Service_1.0.6/hero-page-scene.vpk", "MaidLash_N7-Grand-Service_1.0.6/pak10_dir.vpk", "MaidLash_N7-Grand-Service_1.0.6/previews/01-cover.jpg", "MaidLash_N7-Grand-Service_1.0.6/previews/02-hero-closeup.jpg", "MaidLash_N7-Grand-Service_1.0.6/previews/03-lash-front.png", "MaidLash_N7-Grand-Service_1.0.6/previews/04-lash-back.png", "MaidLash_N7-Grand-Service_1.0.6/previews/05-lash-side.png", "MaidLash_N7-Grand-Service_1.0.6/previews/06-lash-apron.png", "__MACOSX/MaidLash_N7-Grand-Service_1.0.6/._pak10_dir.vpk"]
 }

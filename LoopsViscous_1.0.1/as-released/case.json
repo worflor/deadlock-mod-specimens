@@ -1,39 +1,70 @@
 {
-  "schema": "deadlock-mod-specimens.made/1",
+  "schema": "deadlock-mod-specimens.case/2",
   "id": "LoopsViscous_1.0.1/as-released",
-  "mod": "LoopsViscous_1.0.1",
+  "mods": ["LoopsViscous_1.0.1"],
   "group": "broken",
-  "title": "A release that a game update broke",
+  "title": "A release that a game update broke part of",
   "truth": {
     "effect": "looks-wrong",
     "fault": "outdated-material",
-    "game": "The game no longer reads a name that its materials use, and falls back to a value of its own. The rest still works.",
+    "also_wrong": [],
+    "game": "The game no longer reads a name that its materials use, and falls back to a value of its own. The rest of the mod works.",
     "manager": "install-with-warning",
-    "why": "It is still worth wearing. Say that an update broke a colour, and look for a newer version"
+    "also_fine": [],
+    "result": ["LoopsViscous_1.0.1"],
+    "why": "It is still worth wearing. Say that a game update broke part of its look, and look for a newer version"
   },
   "hazard": null,
   "evidence": {
-    "kind": "game-alike",
-    "build": null,
-    "how": "seen in game on mods made before the same update."
+    "kind": "game",
+    "build": "6947",
+    "like": null,
+    "how": "This pak was put in the game on build 6947. The skin shows, but the suit no longer blurs what is in it: the cereal and the fur are sharp through the milk, where 1.0.3 is cloudy."
   },
   "made": {
     "from_sha256": "341382aab822612eccfce5a9171c9ede44cb61cfc9f6b7960443f66cec395ffb",
-    "changed": "Nothing. This is a real release, and it worked until the game changed.",
-    "command": "magician specimens --mod <release> --out DIR",
-    "version": "0.9.1"
+    "changed": "Nothing. This is a real release. 5 of its materials set TextureJitterMask (now TextureJitterMask1), g_flCloakBlurAmount (now g_flCloakBlurAmount1), g_flCloakBlurFactorMaxRoughness (now g_flCloakBlurFactorMaxRoughness1), g_flCloakBlurFactorMinRoughness (now g_flCloakBlurFactorMinRoughness1), g_flCloakBlurNoiseAmount (now g_flCloakBlurNoiseAmount1), g_flCloakRefractAmount (now g_flCloakRefractAmount1), g_flSelfIllumFresnelMaskExponent (now g_flSelfIllumFresnelMaskExponent1).",
+    "pak_sha256": "815512dd53dbf5ffe1f872d5772d38b026183ec7782af8c0166c74364a16877c",
+    "version": "0.10.0"
   },
   "magician": {
-    "build": "6942",
-    "new_codes": [],
+    "build": "6947",
+    "new_codes": [
+      {
+        "code": "M060",
+        "severity": "info"
+      },
+      {
+        "code": "M091",
+        "severity": "info"
+      },
+      {
+        "code": "M122",
+        "severity": "warn"
+      },
+      {
+        "code": "M123",
+        "severity": "warn"
+      },
+      {
+        "code": "M150",
+        "severity": "warn"
+      },
+      {
+        "code": "M172",
+        "severity": "warn"
+      }
+    ],
     "stops_with": null,
-    "expected": null,
-    "agrees": true
+    "expected": "M150"
   },
-  "zip": {
-    "name": "as-released.zip",
-    "bytes": 62530026,
-    "sha256": "18acfcbfe5fa7f0336ae28b38903acb7aea6db178d1d52ec9e4e5d9e3bb82f6b",
-    "members": ["pak20_dir.vpk"]
-  }
+  "paths": ["materials/particle/abilities/viscous/viscous_base_projectile.vmat_c", "materials/particle/abilities/viscous/viscous_goo_projectile.vmat_c", "models/abilities/materials/viscous_cube.vmat_c", "models/heroes_staging/viscous/materials/viscous_ball.vmat_c", "models/heroes_staging/viscous/materials/viscous_body.vmat_c"],
+  "downloads": [
+    {
+      "file": "LoopsViscous_1.0.1/as-released/LoopsViscous_1.0.1.zip",
+      "bytes": 54249188,
+      "sha256": "341382aab822612eccfce5a9171c9ede44cb61cfc9f6b7960443f66cec395ffb"
+    }
+  ],
+  "members": ["LoopsViscous_1.0.1/CHANGELOG.md", "LoopsViscous_1.0.1/README.md", "LoopsViscous_1.0.1/README.txt", "LoopsViscous_1.0.1/SHA256SUMS.txt", "LoopsViscous_1.0.1/files/0000-loops-viscous/pak20_dir.vpk", "LoopsViscous_1.0.1/mod-interchange.json", "LoopsViscous_1.0.1/mod.config.json", "LoopsViscous_1.0.1/previews/cover.png", "LoopsViscous_1.0.1/previews/viscous-cube.png", "LoopsViscous_1.0.1/previews/viscous-goo-ball.png", "LoopsViscous_1.0.1/previews/viscous-hero.png", "LoopsViscous_1.0.1/previews/viscous-hud-portrait.png", "LoopsViscous_1.0.1/previews/viscous-puddle-punch.png", "LoopsViscous_1.0.1/previews/viscous-splatter.png"]
 }

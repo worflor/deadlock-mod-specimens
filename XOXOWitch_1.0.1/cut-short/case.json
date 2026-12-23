@@ -1,39 +1,45 @@
 {
-  "schema": "deadlock-mod-specimens.made/1",
+  "schema": "deadlock-mod-specimens.case/2",
   "id": "XOXOWitch_1.0.1/cut-short",
-  "mod": "XOXOWitch_1.0.1",
+  "mods": ["XOXOWitch_1.0.1"],
   "group": "broken",
-  "title": "A pak that was not downloaded to the end",
+  "title": "A pak that ends too early",
   "truth": {
     "effect": "no-change",
     "fault": "cut-short",
-    "game": "The list says that files run past the end of the pak, so the game can't read them.",
+    "also_wrong": [],
+    "game": "The pak's list says that files run past its end, so the game can't read them.",
     "manager": "refuse",
+    "also_fine": [],
+    "result": null,
     "why": "The download is damaged. Fetch it again"
   },
   "hazard": null,
   "evidence": {
     "kind": "format",
     "build": null,
-    "how": "it follows from how the files work."
+    "like": null,
+    "how": "It follows from how the files work. This pak was not looked at in game."
   },
   "made": {
     "from_sha256": "57b358ffa2843daf995ae756b09029ea499c564f9cebf8fe0a4ca7d9473a3e9e",
-    "changed": "Kept the first 36901335 of its 61502226 bytes.",
-    "command": "magician specimens --mod <release> --out DIR",
-    "version": "0.9.1"
+    "changed": "Kept the first 12300444 of the pak's 61502226 bytes.",
+    "pak_sha256": "9a69dd0cc44ff8a0a862fcbc320b0c4e19dd819ae53832fd5c09f4160bbd70a0",
+    "version": "0.10.0"
   },
   "magician": {
-    "build": "6942",
+    "build": "6947",
     "new_codes": [],
-    "stops_with": "bad vpk: models/heroes_wip/baba/materials/hotline_gem_color_png_af75ba81.vtex_c: 1400244 bytes at offset 36244282 run past the end of the 36901335-byte archive",
-    "expected": null,
-    "agrees": true
+    "stops_with": "bad vpk: sounds/weapons/baba/baba_wpn_tail_buffed_02.vsnd_c: 248574 bytes at offset 12206087 run past the end of the 12300444-byte archive",
+    "expected": null
   },
-  "zip": {
-    "name": "cut-short.zip",
-    "bytes": 36901459,
-    "sha256": "d27ff9664065dd32ce461ebe12cb23db3e2e815d65130f21661879b319c6e562",
-    "members": ["pak14_dir.vpk"]
-  }
+  "paths": ["pak14_dir.vpk"],
+  "downloads": [
+    {
+      "file": "XOXOWitch_1.0.1/cut-short/XOXOWitch_1.0.1.zip",
+      "bytes": 11151159,
+      "sha256": "fca816ce036fab69d3c467797782e87759da2f695e33962f59762c2cb317738f"
+    }
+  ],
+  "members": ["XOXOWitch_1.0.1/CHANGELOG.md", "XOXOWitch_1.0.1/README.md", "XOXOWitch_1.0.1/README.txt", "XOXOWitch_1.0.1/pak14_dir.vpk", "XOXOWitch_1.0.1/previews/01-cover.jpg", "XOXOWitch_1.0.1/previews/02-in-game-reload.jpg", "XOXOWitch_1.0.1/previews/03-in-game-fight.jpg", "XOXOWitch_1.0.1/previews/04-park-bench.jpg"]
 }
