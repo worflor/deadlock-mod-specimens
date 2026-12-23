@@ -1,0 +1,35 @@
+{
+  "schema": "deadlock-mod-specimens.made/1",
+  "id": "LoopsViscous_1.0.0/as-released",
+  "mod": "LoopsViscous_1.0.0",
+  "group": "broken",
+  "title": "A release that a game update broke",
+  "truth": {
+    "effect": "looks-wrong",
+    "fault": "outdated-material",
+    "game": "The game no longer reads a name that its materials use, and falls back to a value of its own. The rest still works.",
+    "manager": "install-with-warning",
+    "why": "It is still worth wearing. Say that an update broke a colour, and look for a newer version"
+  },
+  "hazard": null,
+  "evidence": "game-alike",
+  "made": {
+    "from_sha256": "44d32faed824a4d8e8458ed7519b70d672ab9c376f11794a31cf39a8978b0886",
+    "changed": "Nothing. This is a real release, and it worked until the game changed.",
+    "command": "magician specimens --mod <release> --out DIR",
+    "version": "0.9.1"
+  },
+  "magician": {
+    "build": "6940",
+    "new_codes": [],
+    "stops_with": null,
+    "expected": null,
+    "agrees": true
+  },
+  "zip": {
+    "name": "as-released.zip",
+    "bytes": 62528458,
+    "sha256": "5933de8073deaf9e5edb232ed7d08a3cb196ace18c4177d073f7bba5285e36f1",
+    "members": ["pak20_dir.vpk"]
+  }
+}

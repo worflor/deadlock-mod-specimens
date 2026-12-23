@@ -1,0 +1,40 @@
+{
+  "schema": "deadlock-mod-specimens.made/1",
+  "id": "XOXOWitch_1.0.1/texture-left-out",
+  "mod": "XOXOWitch_1.0.1",
+  "group": "broken",
+  "title": "A material whose texture was left out",
+  "truth": {
+    "effect": "looks-wrong",
+    "fault": "file-left-out",
+    "game": "The material loads and its texture does not.",
+    "manager": "refuse",
+    "why": "A piece is missing, and only the maker has it"
+  },
+  "hazard": null,
+  "evidence": "game-alike",
+  "made": {
+    "from_sha256": "57b358ffa2843daf995ae756b09029ea499c564f9cebf8fe0a4ca7d9473a3e9e",
+    "changed": "Took out models/heroes_wip/baba/materials/hotline_chrome_ao_png_19937b52.vtex_c, which models/heroes_wip/baba/materials/hotline_chrome.vmat_c asks for.",
+    "command": "magician specimens --mod <release> --out DIR",
+    "version": "0.9.1"
+  },
+  "magician": {
+    "build": "6940",
+    "new_codes": [
+      {
+        "code": "M030",
+        "severity": "error"
+      }
+    ],
+    "stops_with": null,
+    "expected": "M030",
+    "agrees": true
+  },
+  "zip": {
+    "name": "texture-left-out.zip",
+    "bytes": 61497513,
+    "sha256": "fef7c3c665f1301d1318d6a131a13cd2b036e476f4ac45fcbf9312e5f760dd59",
+    "members": ["pak14_dir.vpk"]
+  }
+}

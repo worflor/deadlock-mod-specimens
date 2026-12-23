@@ -1,0 +1,40 @@
+{
+  "schema": "deadlock-mod-specimens.made/1",
+  "id": "MaidLash_N7-Grand-Service_1.0.4/sprite-left-out",
+  "mod": "MaidLash_N7-Grand-Service_1.0.4",
+  "group": "broken",
+  "title": "An effect whose picture was left out",
+  "truth": {
+    "effect": "looks-wrong",
+    "fault": "file-left-out",
+    "game": "The effect runs, and the picture it draws with does not load.",
+    "manager": "refuse",
+    "why": "A piece is missing, and only the maker has it"
+  },
+  "hazard": null,
+  "evidence": "format",
+  "made": {
+    "from_sha256": "3c465d185bf3d3b3739252dd12036f749aacab040297d3df36a107ed041b66f8",
+    "changed": "Took out materials/maid_lash/fx/glove_glint.vtex_c, which particles/abilities/lash/lash_pull_weapon_buff.vpcf_c and 2 more ask for.",
+    "command": "magician specimens --mod <release> --out DIR",
+    "version": "0.9.1"
+  },
+  "magician": {
+    "build": "6940",
+    "new_codes": [
+      {
+        "code": "M030",
+        "severity": "error"
+      }
+    ],
+    "stops_with": null,
+    "expected": "M030",
+    "agrees": true
+  },
+  "zip": {
+    "name": "sprite-left-out.zip",
+    "bytes": 111186830,
+    "sha256": "773fd74234381ab6da54d409fb2271cbdc54453603cc463218fd9bdb7020601b",
+    "members": ["pak10_dir.vpk"]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schema": "deadlock-mod-specimens.made/1",
+  "id": "LashGhostGauntlet_1.0.2/absolute-path",
+  "mod": "LashGhostGauntlet_1.0.2",
+  "group": "archives",
+  "title": "A zip entry with a full path",
+  "truth": {
+    "effect": "as-made",
+    "fault": "unsafe-path",
+    "game": "The game only ever sees the pak, which is a normal one.",
+    "manager": "refuse",
+    "why": "Joining a folder and an absolute path gives the absolute path in most languages, so checking for ../ alone misses it"
+  },
+  "hazard": null,
+  "evidence": "format",
+  "made": {
+    "from_sha256": "106aaa7ca18601fd682e5dc3c23643cd417875d61dc294dd325d8297d35e4bf5",
+    "changed": "Added a text file named C:/specimen/outside.txt.",
+    "command": "magician specimens --mod <release> --out DIR",
+    "version": "0.9.1"
+  },
+  "magician": {
+    "build": "6940",
+    "new_codes": [],
+    "stops_with": null,
+    "expected": null,
+    "agrees": true
+  },
+  "zip": {
+    "name": "absolute-path.zip",
+    "bytes": 8407086,
+    "sha256": "353c95e34688457fda435d7adedeaf72df4d2e6a2338f818fd759a61d7ff82f2",
+    "members": ["pak09_dir.vpk", "C:/specimen/outside.txt"]
+  }
+}

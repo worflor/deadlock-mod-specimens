@@ -1,0 +1,35 @@
+{
+  "schema": "deadlock-mod-specimens.made/1",
+  "id": "LashGreySweatpants_1.0.5/loose-files",
+  "mod": "LashGreySweatpants_1.0.5",
+  "group": "archives",
+  "title": "The mod's files, never packed",
+  "truth": {
+    "effect": "as-made",
+    "fault": "loose-files",
+    "game": "Packed as a pak, it is a normal mod.",
+    "manager": "clean-up-and-install",
+    "why": "Folders such as models, materials and panorama with files that end in _c are a mod somebody forgot to pack. Pack them"
+  },
+  "hazard": null,
+  "evidence": "format",
+  "made": {
+    "from_sha256": "fe7b0739d15dae7598e3183f85533dfc0d565eeaa0170a3e0b014bf793250343",
+    "changed": "Put its 157 files in the zip as they are, with no pak.",
+    "command": "magician specimens --mod <release> --out DIR",
+    "version": "0.9.1"
+  },
+  "magician": {
+    "build": "6940",
+    "new_codes": [],
+    "stops_with": null,
+    "expected": null,
+    "agrees": true
+  },
+  "zip": {
+    "name": "loose-files.zip",
+    "bytes": 54116319,
+    "sha256": "bf4858287bf3be96a93ee6dcb04763486418726d0b51de294662c7580c27dc97",
+    "members": ["157 files"]
+  }
+}

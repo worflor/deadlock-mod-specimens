@@ -1,0 +1,40 @@
+{
+  "schema": "deadlock-mod-specimens.made/1",
+  "id": "XOXOWitch_1.0.1/own-name",
+  "mod": "XOXOWitch_1.0.1",
+  "group": "broken",
+  "title": "A pak that is not called pakNN_dir.vpk",
+  "truth": {
+    "effect": "no-change",
+    "fault": "pak-name",
+    "game": "The game mounts pak01_dir.vpk to pak99_dir.vpk from the addons folder and leaves every other name alone.",
+    "manager": "clean-up-and-install",
+    "why": "Give it a free number and it works"
+  },
+  "hazard": null,
+  "evidence": "format",
+  "made": {
+    "from_sha256": "57b358ffa2843daf995ae756b09029ea499c564f9cebf8fe0a4ca7d9473a3e9e",
+    "changed": "Renamed pak14_dir.vpk to xoxowitch.vpk.",
+    "command": "magician specimens --mod <release> --out DIR",
+    "version": "0.9.1"
+  },
+  "magician": {
+    "build": "6940",
+    "new_codes": [
+      {
+        "code": "M050",
+        "severity": "warn"
+      }
+    ],
+    "stops_with": null,
+    "expected": "M050",
+    "agrees": true
+  },
+  "zip": {
+    "name": "own-name.zip",
+    "bytes": 61502350,
+    "sha256": "adcb6975cd3bb1315e709a671c0b6a5753190b67d4ec4302c7e2403957eb3dc9",
+    "members": ["xoxowitch.vpk"]
+  }
+}

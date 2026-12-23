@@ -1,0 +1,35 @@
+{
+  "schema": "deadlock-mod-specimens.made/1",
+  "id": "OfficialLightStick_1.0.0/path-that-climbs-out",
+  "mod": "OfficialLightStick_1.0.0",
+  "group": "archives",
+  "title": "A zip entry that climbs out of its folder",
+  "truth": {
+    "effect": "as-made",
+    "fault": "unsafe-path",
+    "game": "The game only ever sees the pak, which is a normal one.",
+    "manager": "refuse",
+    "why": "No tool writes such a name by accident. A tool that follows it writes a file wherever the zip says"
+  },
+  "hazard": null,
+  "evidence": "format",
+  "made": {
+    "from_sha256": "2187b600d7dc13fa6a69efbbe1af8af11676414c0151a059d2a7186c547c0bd8",
+    "changed": "Added a text file named ../../specimen-outside.txt.",
+    "command": "magician specimens --mod <release> --out DIR",
+    "version": "0.9.1"
+  },
+  "magician": {
+    "build": "6940",
+    "new_codes": [],
+    "stops_with": null,
+    "expected": null,
+    "agrees": true
+  },
+  "zip": {
+    "name": "path-that-climbs-out.zip",
+    "bytes": 20790898,
+    "sha256": "a4aef29e2a078bd12a167f23f052667591579ffb292206d140a06233758fa9c6",
+    "members": ["pak17_dir.vpk", "../../specimen-outside.txt"]
+  }
+}

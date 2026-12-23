@@ -1,0 +1,44 @@
+{
+  "schema": "deadlock-mod-specimens.made/1",
+  "id": "LashGreySweatpants_1.0.4/material-left-out",
+  "mod": "LashGreySweatpants_1.0.4",
+  "group": "broken",
+  "title": "A model whose material was left out",
+  "truth": {
+    "effect": "looks-wrong",
+    "fault": "file-left-out",
+    "game": "The model loads and one of its materials does not.",
+    "manager": "refuse",
+    "why": "A piece is missing, and only the maker has it"
+  },
+  "hazard": null,
+  "evidence": "format",
+  "made": {
+    "from_sha256": "34b577ff6d3a8fb2ba6d1e3260d3c69dab6b96a68419cb4961c75a7b5f0f00fc",
+    "changed": "Took out materials/lash_grey_sweatpants/ghost_frame.vmat_c, which models/heroes_wip/lash/lash.vmdl_c asks for.",
+    "command": "magician specimens --mod <release> --out DIR",
+    "version": "0.9.1"
+  },
+  "magician": {
+    "build": "6940",
+    "new_codes": [
+      {
+        "code": "M030",
+        "severity": "error"
+      },
+      {
+        "code": "M031",
+        "severity": "warn"
+      }
+    ],
+    "stops_with": null,
+    "expected": "M030",
+    "agrees": true
+  },
+  "zip": {
+    "name": "material-left-out.zip",
+    "bytes": 48701555,
+    "sha256": "e2c5d0048a2a083c37a2b0363c2601b0a508b05fdf552085a568b1c646954395",
+    "members": ["pak10_dir.vpk"]
+  }
+}

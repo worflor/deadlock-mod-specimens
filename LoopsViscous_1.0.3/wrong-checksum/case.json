@@ -1,0 +1,40 @@
+{
+  "schema": "deadlock-mod-specimens.made/1",
+  "id": "LoopsViscous_1.0.3/wrong-checksum",
+  "mod": "LoopsViscous_1.0.3",
+  "group": "looks-broken",
+  "title": "A checksum that does not match",
+  "truth": {
+    "effect": "as-made",
+    "fault": "checksum",
+    "game": "The game does not check it.",
+    "manager": "install-with-warning",
+    "why": "It works as it is. A checksum that is off can also mean a damaged download, so compare it with the source when you can"
+  },
+  "hazard": null,
+  "evidence": "game-alike",
+  "made": {
+    "from_sha256": "feea88a21de7c09e1dd6ee7c7be2ffee60d0e0de1537317e2622a4404d6f6372",
+    "changed": "Changed the checksum the pak's list states for models/abilities/viscous_cube.vmdl_c. The file is untouched.",
+    "command": "magician specimens --mod <release> --out DIR",
+    "version": "0.9.1"
+  },
+  "magician": {
+    "build": "6940",
+    "new_codes": [
+      {
+        "code": "M020",
+        "severity": "warn"
+      }
+    ],
+    "stops_with": null,
+    "expected": "M020",
+    "agrees": true
+  },
+  "zip": {
+    "name": "wrong-checksum.zip",
+    "bytes": 66851660,
+    "sha256": "2fe313c7ee38ec80b3667f3e81b9153dfed1a8f77d3b8f4ad21d45db87884415",
+    "members": ["pak20_dir.vpk"]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "schema": "deadlock-mod-specimens.made/1",
+  "id": "LoopsViscous_1.0.3/function-in-the-wrong-list",
+  "mod": "LoopsViscous_1.0.3",
+  "group": "broken",
+  "title": "A particle effect that crashes the game",
+  "truth": {
+    "effect": "game-stops",
+    "fault": "misplaced-function",
+    "game": "It loads. Another mod with a function moved this way crashed the game in particles.dll the moment its effect ran.",
+    "manager": "refuse",
+    "why": "It ends the match for the player"
+  },
+  "hazard": "Expected to crash the game the first time the effect plays, for a player with the mod. Do not install it",
+  "evidence": "game-alike",
+  "made": {
+    "from_sha256": "feea88a21de7c09e1dd6ee7c7be2ffee60d0e0de1537317e2622a4404d6f6372",
+    "changed": "In particles/abilities/viscous/goo_grenade_explode_aoe.vpcf_c, moved C_OP_ConstrainDistance from m_Constraints to m_Operators.",
+    "command": "magician specimens --mod <release> --out DIR",
+    "version": "0.9.1"
+  },
+  "magician": {
+    "build": "6940",
+    "new_codes": [
+      {
+        "code": "M083",
+        "severity": "error"
+      }
+    ],
+    "stops_with": null,
+    "expected": "M083",
+    "agrees": true
+  },
+  "zip": {
+    "name": "function-in-the-wrong-list.zip",
+    "bytes": 66857477,
+    "sha256": "82bb5ff76b67395d674823ae67f4e8b240723625eff113fee9b3c1900ff50288",
+    "members": ["pak20_dir.vpk"]
+  }
+}

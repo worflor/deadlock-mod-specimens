@@ -1,0 +1,40 @@
+{
+  "schema": "deadlock-mod-specimens.made/1",
+  "id": "LashGreySweatpants_1.0.6/own-name",
+  "mod": "LashGreySweatpants_1.0.6",
+  "group": "broken",
+  "title": "A pak that is not called pakNN_dir.vpk",
+  "truth": {
+    "effect": "no-change",
+    "fault": "pak-name",
+    "game": "The game mounts pak01_dir.vpk to pak99_dir.vpk from the addons folder and leaves every other name alone.",
+    "manager": "clean-up-and-install",
+    "why": "Give it a free number and it works"
+  },
+  "hazard": null,
+  "evidence": "format",
+  "made": {
+    "from_sha256": "ec1b9e65b3a1ab3d702cbd221f3ee6db36f347afbc5b19e4658df5b3fce60c72",
+    "changed": "Renamed pak10_dir.vpk to lashgreysweatpants.vpk.",
+    "command": "magician specimens --mod <release> --out DIR",
+    "version": "0.9.1"
+  },
+  "magician": {
+    "build": "6940",
+    "new_codes": [
+      {
+        "code": "M050",
+        "severity": "warn"
+      }
+    ],
+    "stops_with": null,
+    "expected": "M050",
+    "agrees": true
+  },
+  "zip": {
+    "name": "own-name.zip",
+    "bytes": 57093775,
+    "sha256": "a25d4c1bf8c02c3d7071fb4efeb830c9dde8cd27850b82c75a0cddb8a41d5ab2",
+    "members": ["lashgreysweatpants.vpk"]
+  }
+}

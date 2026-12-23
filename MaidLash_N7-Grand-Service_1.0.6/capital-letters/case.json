@@ -1,0 +1,44 @@
+{
+  "schema": "deadlock-mod-specimens.made/1",
+  "id": "MaidLash_N7-Grand-Service_1.0.6/capital-letters",
+  "mod": "MaidLash_N7-Grand-Service_1.0.6",
+  "group": "broken",
+  "title": "Capital letters in a path",
+  "truth": {
+    "effect": "no-change",
+    "fault": "path-case",
+    "game": "The game looks paths up in lowercase and never finds this one. It shows its own file there.",
+    "manager": "clean-up-and-install",
+    "why": "Lowercase every path in the pak and it works"
+  },
+  "hazard": null,
+  "evidence": "game-alike",
+  "made": {
+    "from_sha256": "da27032986a79ed54e6b0f10a3bed833a647116b816bd2405413e6cc42e1257f",
+    "changed": "Renamed models/heroes_wip/lash/lash.vmdl_c to models/heroes_wip/lash/Lash.vmdl_c.",
+    "command": "magician specimens --mod <release> --out DIR",
+    "version": "0.9.1"
+  },
+  "magician": {
+    "build": "6940",
+    "new_codes": [
+      {
+        "code": "M001",
+        "severity": "error"
+      },
+      {
+        "code": "M031",
+        "severity": "warn"
+      }
+    ],
+    "stops_with": null,
+    "expected": "M001",
+    "agrees": true
+  },
+  "zip": {
+    "name": "capital-letters.zip",
+    "bytes": 117851512,
+    "sha256": "d59f2f5ed01eeb8fcc4bb72cede7e210832591d6240f8c2d2055722d766864d7",
+    "members": ["pak10_dir.vpk"]
+  }
+}

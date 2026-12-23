@@ -1,0 +1,40 @@
+{
+  "schema": "deadlock-mod-specimens.made/1",
+  "id": "LoopsViscous_1.0.2/texture-left-out",
+  "mod": "LoopsViscous_1.0.2",
+  "group": "broken",
+  "title": "A material whose texture was left out",
+  "truth": {
+    "effect": "looks-wrong",
+    "fault": "file-left-out",
+    "game": "The material loads and its texture does not.",
+    "manager": "refuse",
+    "why": "A piece is missing, and only the maker has it"
+  },
+  "hazard": null,
+  "evidence": "game-alike",
+  "made": {
+    "from_sha256": "dc073e84a3a0f60340b7ab8f3da5035654854073fbc9d663807b6f787377c72b",
+    "changed": "Took out materials/loops_viscous/fx/milk_fx_normal_png_cbf710f7.vtex_c, which materials/particle/abilities/viscous/viscous_base_projectile.vmat_c and 3 more ask for.",
+    "command": "magician specimens --mod <release> --out DIR",
+    "version": "0.9.1"
+  },
+  "magician": {
+    "build": "6940",
+    "new_codes": [
+      {
+        "code": "M030",
+        "severity": "error"
+      }
+    ],
+    "stops_with": null,
+    "expected": "M030",
+    "agrees": true
+  },
+  "zip": {
+    "name": "texture-left-out.zip",
+    "bytes": 62440504,
+    "sha256": "1a09663b913871b110e14c50480edc6b0d101e3cb34b2f052f6581956bd99afc",
+    "members": ["pak20_dir.vpk"]
+  }
+}

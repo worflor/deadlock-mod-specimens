@@ -1,0 +1,48 @@
+{
+  "schema": "deadlock-mod-specimens.made/1",
+  "id": "MaidLash_N7-Grand-Service_1.0.6/extra-folder",
+  "mod": "MaidLash_N7-Grand-Service_1.0.6",
+  "group": "broken",
+  "title": "The files sit one folder too deep",
+  "truth": {
+    "effect": "no-change",
+    "fault": "path-depth",
+    "game": "No path matches one the game asks for.",
+    "manager": "clean-up-and-install",
+    "why": "Drop the first folder when the paths under it are ones the game has"
+  },
+  "hazard": null,
+  "evidence": "game-alike",
+  "made": {
+    "from_sha256": "da27032986a79ed54e6b0f10a3bed833a647116b816bd2405413e6cc42e1257f",
+    "changed": "Put all 770 files inside a folder called addon.",
+    "command": "magician specimens --mod <release> --out DIR",
+    "version": "0.9.1"
+  },
+  "magician": {
+    "build": "6940",
+    "new_codes": [
+      {
+        "code": "M030",
+        "severity": "warn"
+      },
+      {
+        "code": "M031",
+        "severity": "warn"
+      },
+      {
+        "code": "M073",
+        "severity": "warn"
+      }
+    ],
+    "stops_with": null,
+    "expected": "M031",
+    "agrees": true
+  },
+  "zip": {
+    "name": "extra-folder.zip",
+    "bytes": 117851728,
+    "sha256": "83771cc501a52009e27f9580f9d030f7c6440729e90aa00e993b1bb6f95ac444",
+    "members": ["pak10_dir.vpk"]
+  }
+}

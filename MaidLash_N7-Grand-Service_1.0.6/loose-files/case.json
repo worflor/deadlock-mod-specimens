@@ -1,0 +1,35 @@
+{
+  "schema": "deadlock-mod-specimens.made/1",
+  "id": "MaidLash_N7-Grand-Service_1.0.6/loose-files",
+  "mod": "MaidLash_N7-Grand-Service_1.0.6",
+  "group": "archives",
+  "title": "The mod's files, never packed",
+  "truth": {
+    "effect": "as-made",
+    "fault": "loose-files",
+    "game": "Packed as a pak, it is a normal mod.",
+    "manager": "clean-up-and-install",
+    "why": "Folders such as models, materials and panorama with files that end in _c are a mod somebody forgot to pack. Pack them"
+  },
+  "hazard": null,
+  "evidence": "format",
+  "made": {
+    "from_sha256": "da27032986a79ed54e6b0f10a3bed833a647116b816bd2405413e6cc42e1257f",
+    "changed": "Put its 770 files in the zip as they are, with no pak.",
+    "command": "magician specimens --mod <release> --out DIR",
+    "version": "0.9.1"
+  },
+  "magician": {
+    "build": "6940",
+    "new_codes": [],
+    "stops_with": null,
+    "expected": null,
+    "agrees": true
+  },
+  "zip": {
+    "name": "loose-files.zip",
+    "bytes": 94614432,
+    "sha256": "793d0789338419b20d5e1d9acf70ed1de1ce4788ee0f241e73f3b11d694bd430",
+    "members": ["770 files"]
+  }
+}

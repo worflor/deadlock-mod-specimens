@@ -1,0 +1,44 @@
+{
+  "schema": "deadlock-mod-specimens.made/1",
+  "id": "LashGreySweatpants_1.0.5/not-compiled",
+  "mod": "LashGreySweatpants_1.0.5",
+  "group": "broken",
+  "title": "A file under its source name",
+  "truth": {
+    "effect": "no-change",
+    "fault": "not-compiled",
+    "game": "The game asks for the compiled file and never looks at this name. It shows its own.",
+    "manager": "refuse",
+    "why": "The game can't use a file under this name, and a real source file under it would need its maker to compile it"
+  },
+  "hazard": null,
+  "evidence": "game-alike",
+  "made": {
+    "from_sha256": "fe7b0739d15dae7598e3183f85533dfc0d565eeaa0170a3e0b014bf793250343",
+    "changed": "Renamed models/heroes_wip/lash/lash.vmdl_c to models/heroes_wip/lash/lash.vmdl.",
+    "command": "magician specimens --mod <release> --out DIR",
+    "version": "0.9.1"
+  },
+  "magician": {
+    "build": "6940",
+    "new_codes": [
+      {
+        "code": "M010",
+        "severity": "error"
+      },
+      {
+        "code": "M031",
+        "severity": "warn"
+      }
+    ],
+    "stops_with": null,
+    "expected": "M010",
+    "agrees": true
+  },
+  "zip": {
+    "name": "not-compiled.zip",
+    "bytes": 57095243,
+    "sha256": "db90d142461c814761597af4af7487fec479702c922536e673d7ac9ba29041fc",
+    "members": ["pak10_dir.vpk"]
+  }
+}

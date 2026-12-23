@@ -1,0 +1,35 @@
+{
+  "schema": "deadlock-mod-specimens.made/1",
+  "id": "LashGreySweatpants_1.0.4/symbolic-link",
+  "mod": "LashGreySweatpants_1.0.4",
+  "group": "archives",
+  "title": "A zip with a link in it",
+  "truth": {
+    "effect": "as-made",
+    "fault": "unsafe-path",
+    "game": "The game only ever sees the pak, which is a normal one.",
+    "manager": "refuse",
+    "why": "A mod has no use for a link. A tool that makes it and then writes through it leaves the folder"
+  },
+  "hazard": null,
+  "evidence": "format",
+  "made": {
+    "from_sha256": "34b577ff6d3a8fb2ba6d1e3260d3c69dab6b96a68419cb4961c75a7b5f0f00fc",
+    "changed": "Added a link named latest that points at the folder above.",
+    "command": "magician specimens --mod <release> --out DIR",
+    "version": "0.9.1"
+  },
+  "magician": {
+    "build": "6940",
+    "new_codes": [],
+    "stops_with": null,
+    "expected": null,
+    "agrees": true
+  },
+  "zip": {
+    "name": "symbolic-link.zip",
+    "bytes": 48706458,
+    "sha256": "c15c8b5c44bcc29e9f250161917f0f92462c76d78614b9d1cf7ec437c41d8521",
+    "members": ["pak10_dir.vpk", "latest"]
+  }
+}

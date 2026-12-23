@@ -1,0 +1,35 @@
+{
+  "schema": "deadlock-mod-specimens.made/1",
+  "id": "LashGhostGauntlet_1.0.2/holds-a-program",
+  "mod": "LashGhostGauntlet_1.0.2",
+  "group": "archives",
+  "title": "A zip with a program beside the mod",
+  "truth": {
+    "effect": "as-made",
+    "fault": "holds-a-program",
+    "game": "The pak is a normal one.",
+    "manager": "install-with-warning",
+    "why": "Take the pak, never run or unpack the program, and tell the player that it was there. A Deadlock mod has no use for one"
+  },
+  "hazard": null,
+  "evidence": "format",
+  "made": {
+    "from_sha256": "106aaa7ca18601fd682e5dc3c23643cd417875d61dc294dd325d8297d35e4bf5",
+    "changed": "Added a text file named Install.exe. It is not a program.",
+    "command": "magician specimens --mod <release> --out DIR",
+    "version": "0.9.1"
+  },
+  "magician": {
+    "build": "6940",
+    "new_codes": [],
+    "stops_with": null,
+    "expected": null,
+    "agrees": true
+  },
+  "zip": {
+    "name": "holds-a-program.zip",
+    "bytes": 8407062,
+    "sha256": "2e77b7881790d8a3ab7a2990d75bce447d5a78d592bc13a28937b98094442d28",
+    "members": ["pak09_dir.vpk", "Install.exe"]
+  }
+}

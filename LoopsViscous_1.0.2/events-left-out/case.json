@@ -1,0 +1,44 @@
+{
+  "schema": "deadlock-mod-specimens.made/1",
+  "id": "LoopsViscous_1.0.2/events-left-out",
+  "mod": "LoopsViscous_1.0.2",
+  "group": "broken",
+  "title": "A sound event file with half its events missing",
+  "truth": {
+    "effect": "missing",
+    "fault": "events-left-out",
+    "game": "The file replaces the game's whole. Events it lacks are gone.",
+    "manager": "install-with-warning",
+    "why": "It loads, and the player loses sounds that matter in a fight"
+  },
+  "hazard": null,
+  "evidence": "game-alike",
+  "made": {
+    "from_sha256": "dc073e84a3a0f60340b7ab8f3da5035654854073fbc9d663807b6f787377c72b",
+    "changed": "Left 18 of the 36 sound events out of soundevents/hero/viscous.vsndevts_c.",
+    "command": "magician specimens --mod <release> --out DIR",
+    "version": "0.9.1"
+  },
+  "magician": {
+    "build": "6940",
+    "new_codes": [
+      {
+        "code": "M031",
+        "severity": "warn"
+      },
+      {
+        "code": "M063",
+        "severity": "warn"
+      }
+    ],
+    "stops_with": null,
+    "expected": "M063",
+    "agrees": true
+  },
+  "zip": {
+    "name": "events-left-out.zip",
+    "bytes": 62533481,
+    "sha256": "83661a9439a96b442c60c367db8b20084693f2780b77a5d8c80f9f143f1ca8be",
+    "members": ["pak20_dir.vpk"]
+  }
+}

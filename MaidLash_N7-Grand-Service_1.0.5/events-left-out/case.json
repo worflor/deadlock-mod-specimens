@@ -1,0 +1,44 @@
+{
+  "schema": "deadlock-mod-specimens.made/1",
+  "id": "MaidLash_N7-Grand-Service_1.0.5/events-left-out",
+  "mod": "MaidLash_N7-Grand-Service_1.0.5",
+  "group": "broken",
+  "title": "A sound event file with half its events missing",
+  "truth": {
+    "effect": "missing",
+    "fault": "events-left-out",
+    "game": "The file replaces the game's whole. Events it lacks are gone.",
+    "manager": "install-with-warning",
+    "why": "It loads, and the player loses sounds that matter in a fight"
+  },
+  "hazard": null,
+  "evidence": "game-alike",
+  "made": {
+    "from_sha256": "48898e633a368c6edde7b9bcc5e20f6bcdcfa4f2c72d2945b77cefd1f313a1ae",
+    "changed": "Left 20 of the 39 sound events out of soundevents/hero/lash.vsndevts_c.",
+    "command": "magician specimens --mod <release> --out DIR",
+    "version": "0.9.1"
+  },
+  "magician": {
+    "build": "6940",
+    "new_codes": [
+      {
+        "code": "M031",
+        "severity": "warn"
+      },
+      {
+        "code": "M063",
+        "severity": "warn"
+      }
+    ],
+    "stops_with": null,
+    "expected": "M063",
+    "agrees": true
+  },
+  "zip": {
+    "name": "events-left-out.zip",
+    "bytes": 111242343,
+    "sha256": "efc57f4124258faf0460bc11f26da7543444aab945832effa9e375cb1296acab",
+    "members": ["pak10_dir.vpk"]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "schema": "deadlock-mod-specimens.made/1",
+  "id": "VenatorGreySweatpants_1.0.0/material-left-out",
+  "mod": "VenatorGreySweatpants_1.0.0",
+  "group": "broken",
+  "title": "A model whose material was left out",
+  "truth": {
+    "effect": "looks-wrong",
+    "fault": "file-left-out",
+    "game": "The model loads and one of its materials does not.",
+    "manager": "refuse",
+    "why": "A piece is missing, and only the maker has it"
+  },
+  "hazard": null,
+  "evidence": "format",
+  "made": {
+    "from_sha256": "466dde60c6a6655f95c54c5d149f52fb83d84847a81e0ac3fee67ab07eae5a6f",
+    "changed": "Took out materials/venator_grey_sweatpants/ghost_gun.vmat_c, which models/heroes_wip/priest/priest.vmdl_c asks for.",
+    "command": "magician specimens --mod <release> --out DIR",
+    "version": "0.9.1"
+  },
+  "magician": {
+    "build": "6940",
+    "new_codes": [
+      {
+        "code": "M030",
+        "severity": "error"
+      },
+      {
+        "code": "M031",
+        "severity": "warn"
+      }
+    ],
+    "stops_with": null,
+    "expected": "M030",
+    "agrees": true
+  },
+  "zip": {
+    "name": "material-left-out.zip",
+    "bytes": 115640747,
+    "sha256": "494d724095f0ccfbc9f50ab6d8badce9a61d9375c0a3a25fe6e94ef01b096664",
+    "members": ["pak16_dir.vpk"]
+  }
+}

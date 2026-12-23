@@ -1,0 +1,35 @@
+{
+  "schema": "deadlock-mod-specimens.made/1",
+  "id": "LoopsViscous_1.0.3/mac-leftovers",
+  "mod": "LoopsViscous_1.0.3",
+  "group": "looks-broken",
+  "title": "The extra files a Mac puts in a zip",
+  "truth": {
+    "effect": "as-made",
+    "fault": null,
+    "game": "The pak is a normal one.",
+    "manager": "install",
+    "why": "Leave out __MACOSX and every name that starts with ._ before looking for paks. A tool that doesn't will find two, and one of them is broken"
+  },
+  "hazard": null,
+  "evidence": "game-alike",
+  "made": {
+    "from_sha256": "feea88a21de7c09e1dd6ee7c7be2ffee60d0e0de1537317e2622a4404d6f6372",
+    "changed": "Added the __MACOSX folder that Finder makes.",
+    "command": "magician specimens --mod <release> --out DIR",
+    "version": "0.9.1"
+  },
+  "magician": {
+    "build": "6940",
+    "new_codes": [],
+    "stops_with": null,
+    "expected": null,
+    "agrees": true
+  },
+  "zip": {
+    "name": "mac-leftovers.zip",
+    "bytes": 66851792,
+    "sha256": "9ad615efe1433e300888d81ee52ca0bc3671b44db97fc859be2de6e0b685bf5c",
+    "members": ["pak20_dir.vpk", "__MACOSX/._pak20_dir.vpk"]
+  }
+}

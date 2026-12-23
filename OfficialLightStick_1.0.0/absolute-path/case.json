@@ -1,0 +1,35 @@
+{
+  "schema": "deadlock-mod-specimens.made/1",
+  "id": "OfficialLightStick_1.0.0/absolute-path",
+  "mod": "OfficialLightStick_1.0.0",
+  "group": "archives",
+  "title": "A zip entry with a full path",
+  "truth": {
+    "effect": "as-made",
+    "fault": "unsafe-path",
+    "game": "The game only ever sees the pak, which is a normal one.",
+    "manager": "refuse",
+    "why": "Joining a folder and an absolute path gives the absolute path in most languages, so checking for ../ alone misses it"
+  },
+  "hazard": null,
+  "evidence": "format",
+  "made": {
+    "from_sha256": "2187b600d7dc13fa6a69efbbe1af8af11676414c0151a059d2a7186c547c0bd8",
+    "changed": "Added a text file named C:/specimen/outside.txt.",
+    "command": "magician specimens --mod <release> --out DIR",
+    "version": "0.9.1"
+  },
+  "magician": {
+    "build": "6940",
+    "new_codes": [],
+    "stops_with": null,
+    "expected": null,
+    "agrees": true
+  },
+  "zip": {
+    "name": "absolute-path.zip",
+    "bytes": 20790892,
+    "sha256": "21a5c8e52a1023840a47b7ba880576e6f2f1786201c87bddc785c79613ebcddf",
+    "members": ["pak17_dir.vpk", "C:/specimen/outside.txt"]
+  }
+}

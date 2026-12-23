@@ -1,0 +1,11 @@
+# LashGreySweatpants_1.0.3: An effect whose other half was left out
+
+**What was done to it:** Took out particles/lash_grey_sweatpants/chalk_slam.vpcf_c, which particles/abilities/lash/final_strike_impact.vpcf_c asks for.
+
+**In game:** something is drawn or heard, and it is wrong. The effect runs without the part that is missing.
+
+**A mod manager should:** refuse. A piece is missing, and only the maker has it.
+
+**How we know:** it follows from how the files work.
+
+**What Magician says:** It says M030.

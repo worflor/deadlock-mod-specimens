@@ -1,0 +1,44 @@
+{
+  "schema": "deadlock-mod-specimens.made/1",
+  "id": "VenatorGreySweatpants_1.0.0/not-compiled",
+  "mod": "VenatorGreySweatpants_1.0.0",
+  "group": "broken",
+  "title": "A file under its source name",
+  "truth": {
+    "effect": "no-change",
+    "fault": "not-compiled",
+    "game": "The game asks for the compiled file and never looks at this name. It shows its own.",
+    "manager": "refuse",
+    "why": "The game can't use a file under this name, and a real source file under it would need its maker to compile it"
+  },
+  "hazard": null,
+  "evidence": "game-alike",
+  "made": {
+    "from_sha256": "466dde60c6a6655f95c54c5d149f52fb83d84847a81e0ac3fee67ab07eae5a6f",
+    "changed": "Renamed models/heroes_wip/priest/priest.vmdl_c to models/heroes_wip/priest/priest.vmdl.",
+    "command": "magician specimens --mod <release> --out DIR",
+    "version": "0.9.1"
+  },
+  "magician": {
+    "build": "6940",
+    "new_codes": [
+      {
+        "code": "M010",
+        "severity": "error"
+      },
+      {
+        "code": "M031",
+        "severity": "warn"
+      }
+    ],
+    "stops_with": null,
+    "expected": "M010",
+    "agrees": true
+  },
+  "zip": {
+    "name": "not-compiled.zip",
+    "bytes": 115646452,
+    "sha256": "47c2064879a8a486508e2818d1cc873d94b8e8609fa75aa0947869c9b1403c4d",
+    "members": ["pak16_dir.vpk"]
+  }
+}

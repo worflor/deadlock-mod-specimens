@@ -1,0 +1,40 @@
+{
+  "schema": "deadlock-mod-specimens.made/1",
+  "id": "LashGreySweatpants_1.0.6/wrong-checksum",
+  "mod": "LashGreySweatpants_1.0.6",
+  "group": "looks-broken",
+  "title": "A checksum that does not match",
+  "truth": {
+    "effect": "as-made",
+    "fault": "checksum",
+    "game": "The game does not check it.",
+    "manager": "install-with-warning",
+    "why": "It works as it is. A checksum that is off can also mean a damaged download, so compare it with the source when you can"
+  },
+  "hazard": null,
+  "evidence": "game-alike",
+  "made": {
+    "from_sha256": "ec1b9e65b3a1ab3d702cbd221f3ee6db36f347afbc5b19e4658df5b3fce60c72",
+    "changed": "Changed the checksum the pak's list states for models/heroes_wip/lash/lash.vmdl_c. The file is untouched.",
+    "command": "magician specimens --mod <release> --out DIR",
+    "version": "0.9.1"
+  },
+  "magician": {
+    "build": "6940",
+    "new_codes": [
+      {
+        "code": "M020",
+        "severity": "warn"
+      }
+    ],
+    "stops_with": null,
+    "expected": "M020",
+    "agrees": true
+  },
+  "zip": {
+    "name": "wrong-checksum.zip",
+    "bytes": 57093757,
+    "sha256": "8228e1825209f2f86f1a0be6aa9a200814e2e69ca61ee498e21daae0b474899d",
+    "members": ["pak10_dir.vpk"]
+  }
+}

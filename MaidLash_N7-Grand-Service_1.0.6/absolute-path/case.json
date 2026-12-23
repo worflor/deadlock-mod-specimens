@@ -1,0 +1,35 @@
+{
+  "schema": "deadlock-mod-specimens.made/1",
+  "id": "MaidLash_N7-Grand-Service_1.0.6/absolute-path",
+  "mod": "MaidLash_N7-Grand-Service_1.0.6",
+  "group": "archives",
+  "title": "A zip entry with a full path",
+  "truth": {
+    "effect": "as-made",
+    "fault": "unsafe-path",
+    "game": "The game only ever sees the pak, which is a normal one.",
+    "manager": "refuse",
+    "why": "Joining a folder and an absolute path gives the absolute path in most languages, so checking for ../ alone misses it"
+  },
+  "hazard": null,
+  "evidence": "format",
+  "made": {
+    "from_sha256": "da27032986a79ed54e6b0f10a3bed833a647116b816bd2405413e6cc42e1257f",
+    "changed": "Added a text file named C:/specimen/outside.txt.",
+    "command": "magician specimens --mod <release> --out DIR",
+    "version": "0.9.1"
+  },
+  "magician": {
+    "build": "6940",
+    "new_codes": [],
+    "stops_with": null,
+    "expected": null,
+    "agrees": true
+  },
+  "zip": {
+    "name": "absolute-path.zip",
+    "bytes": 117851703,
+    "sha256": "d551f9df83a5977de4e33d125ae8c503c45722f9b672d2f8b8c3e61d8014b1b2",
+    "members": ["pak10_dir.vpk", "C:/specimen/outside.txt"]
+  }
+}

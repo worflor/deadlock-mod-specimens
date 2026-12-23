@@ -1,0 +1,35 @@
+{
+  "schema": "deadlock-mod-specimens.made/1",
+  "id": "MaidLash_N7-Grand-Service_1.0.4/zip-in-a-zip",
+  "mod": "MaidLash_N7-Grand-Service_1.0.4",
+  "group": "archives",
+  "title": "The mod in a zip inside the zip",
+  "truth": {
+    "effect": "as-made",
+    "fault": "zip-in-a-zip",
+    "game": "The pak is a normal one.",
+    "manager": "clean-up-and-install",
+    "why": "Open one zip further and no more, with the same limits on size as the first"
+  },
+  "hazard": null,
+  "evidence": "game-alike",
+  "made": {
+    "from_sha256": "3c465d185bf3d3b3739252dd12036f749aacab040297d3df36a107ed041b66f8",
+    "changed": "Put the download in a second zip.",
+    "command": "magician specimens --mod <release> --out DIR",
+    "version": "0.9.1"
+  },
+  "magician": {
+    "build": "6940",
+    "new_codes": [],
+    "stops_with": null,
+    "expected": null,
+    "agrees": true
+  },
+  "zip": {
+    "name": "zip-in-a-zip.zip",
+    "bytes": 111232380,
+    "sha256": "ead16f1f639ee157206cb50c16d8ab099306511e4f7aba0ebfe11903868664c7",
+    "members": ["MaidLash_N7-Grand-Service_1.0.4.zip"]
+  }
+}

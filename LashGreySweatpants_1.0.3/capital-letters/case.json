@@ -1,0 +1,44 @@
+{
+  "schema": "deadlock-mod-specimens.made/1",
+  "id": "LashGreySweatpants_1.0.3/capital-letters",
+  "mod": "LashGreySweatpants_1.0.3",
+  "group": "broken",
+  "title": "Capital letters in a path",
+  "truth": {
+    "effect": "no-change",
+    "fault": "path-case",
+    "game": "The game looks paths up in lowercase and never finds this one. It shows its own file there.",
+    "manager": "clean-up-and-install",
+    "why": "Lowercase every path in the pak and it works"
+  },
+  "hazard": null,
+  "evidence": "game-alike",
+  "made": {
+    "from_sha256": "98d7e8938caf6b93457cd43a9bcc0a8e29901217b6b172d16f32f832af301150",
+    "changed": "Renamed models/heroes_wip/lash/lash.vmdl_c to models/heroes_wip/lash/Lash.vmdl_c.",
+    "command": "magician specimens --mod <release> --out DIR",
+    "version": "0.9.1"
+  },
+  "magician": {
+    "build": "6940",
+    "new_codes": [
+      {
+        "code": "M001",
+        "severity": "error"
+      },
+      {
+        "code": "M031",
+        "severity": "warn"
+      }
+    ],
+    "stops_with": null,
+    "expected": "M001",
+    "agrees": true
+  },
+  "zip": {
+    "name": "capital-letters.zip",
+    "bytes": 48163556,
+    "sha256": "4476e5afae9d23bf4d2d2a94a8947c3f05bd3cb33cbe5d36bc97553aa5256ddb",
+    "members": ["pak10_dir.vpk"]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "schema": "deadlock-mod-specimens.made/1",
+  "id": "LoopsViscous_1.0.3/extra-folder",
+  "mod": "LoopsViscous_1.0.3",
+  "group": "broken",
+  "title": "The files sit one folder too deep",
+  "truth": {
+    "effect": "no-change",
+    "fault": "path-depth",
+    "game": "No path matches one the game asks for.",
+    "manager": "clean-up-and-install",
+    "why": "Drop the first folder when the paths under it are ones the game has"
+  },
+  "hazard": null,
+  "evidence": "game-alike",
+  "made": {
+    "from_sha256": "feea88a21de7c09e1dd6ee7c7be2ffee60d0e0de1537317e2622a4404d6f6372",
+    "changed": "Put all 480 files inside a folder called addon.",
+    "command": "magician specimens --mod <release> --out DIR",
+    "version": "0.9.1"
+  },
+  "magician": {
+    "build": "6940",
+    "new_codes": [
+      {
+        "code": "M030",
+        "severity": "warn"
+      },
+      {
+        "code": "M031",
+        "severity": "warn"
+      },
+      {
+        "code": "M073",
+        "severity": "warn"
+      }
+    ],
+    "stops_with": null,
+    "expected": "M031",
+    "agrees": true
+  },
+  "zip": {
+    "name": "extra-folder.zip",
+    "bytes": 66851882,
+    "sha256": "01e7fa09d5ab613224b1e2ac57c0229957a4d09bf1bec7b299faf4b7253af2bf",
+    "members": ["pak20_dir.vpk"]
+  }
+}

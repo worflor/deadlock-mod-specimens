@@ -1,0 +1,40 @@
+{
+  "schema": "deadlock-mod-specimens.made/1",
+  "id": "LoopsViscous_1.0.3/sprite-left-out",
+  "mod": "LoopsViscous_1.0.3",
+  "group": "broken",
+  "title": "An effect whose picture was left out",
+  "truth": {
+    "effect": "looks-wrong",
+    "fault": "file-left-out",
+    "game": "The effect runs, and the picture it draws with does not load.",
+    "manager": "refuse",
+    "why": "A piece is missing, and only the maker has it"
+  },
+  "hazard": null,
+  "evidence": "format",
+  "made": {
+    "from_sha256": "feea88a21de7c09e1dd6ee7c7be2ffee60d0e0de1537317e2622a4404d6f6372",
+    "changed": "Took out materials/loops_viscous/fx/milk_drop_sprite.vtex_c, which particles/abilities/viscous/goo_grenade_explode_bits.vpcf_c and 2 more ask for.",
+    "command": "magician specimens --mod <release> --out DIR",
+    "version": "0.9.1"
+  },
+  "magician": {
+    "build": "6940",
+    "new_codes": [
+      {
+        "code": "M030",
+        "severity": "error"
+      }
+    ],
+    "stops_with": null,
+    "expected": "M030",
+    "agrees": true
+  },
+  "zip": {
+    "name": "sprite-left-out.zip",
+    "bytes": 66827685,
+    "sha256": "9df79bbf1ec1de915c68b71adefb8332fb802ebf088865b3fc1d5b90efe0797a",
+    "members": ["pak20_dir.vpk"]
+  }
+}

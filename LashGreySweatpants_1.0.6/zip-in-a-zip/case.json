@@ -1,0 +1,35 @@
+{
+  "schema": "deadlock-mod-specimens.made/1",
+  "id": "LashGreySweatpants_1.0.6/zip-in-a-zip",
+  "mod": "LashGreySweatpants_1.0.6",
+  "group": "archives",
+  "title": "The mod in a zip inside the zip",
+  "truth": {
+    "effect": "as-made",
+    "fault": "zip-in-a-zip",
+    "game": "The pak is a normal one.",
+    "manager": "clean-up-and-install",
+    "why": "Open one zip further and no more, with the same limits on size as the first"
+  },
+  "hazard": null,
+  "evidence": "game-alike",
+  "made": {
+    "from_sha256": "ec1b9e65b3a1ab3d702cbd221f3ee6db36f347afbc5b19e4658df5b3fce60c72",
+    "changed": "Put the download in a second zip.",
+    "command": "magician specimens --mod <release> --out DIR",
+    "version": "0.9.1"
+  },
+  "magician": {
+    "build": "6940",
+    "new_codes": [],
+    "stops_with": null,
+    "expected": null,
+    "agrees": true
+  },
+  "zip": {
+    "name": "zip-in-a-zip.zip",
+    "bytes": 57093911,
+    "sha256": "aab86b32d5eba8177d6ff51378d6e4b22c3c2626f4fbacda97787e202457821f",
+    "members": ["LashGreySweatpants_1.0.6.zip"]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "schema": "deadlock-mod-specimens.made/1",
+  "id": "XOXOWitch_1.0.1/wrong-checksum",
+  "mod": "XOXOWitch_1.0.1",
+  "group": "looks-broken",
+  "title": "A checksum that does not match",
+  "truth": {
+    "effect": "as-made",
+    "fault": "checksum",
+    "game": "The game does not check it.",
+    "manager": "install-with-warning",
+    "why": "It works as it is. A checksum that is off can also mean a damaged download, so compare it with the source when you can"
+  },
+  "hazard": null,
+  "evidence": "game-alike",
+  "made": {
+    "from_sha256": "57b358ffa2843daf995ae756b09029ea499c564f9cebf8fe0a4ca7d9473a3e9e",
+    "changed": "Changed the checksum the pak's list states for models/heroes_wip/baba/baba.vmdl_c. The file is untouched.",
+    "command": "magician specimens --mod <release> --out DIR",
+    "version": "0.9.1"
+  },
+  "magician": {
+    "build": "6940",
+    "new_codes": [
+      {
+        "code": "M020",
+        "severity": "warn"
+      }
+    ],
+    "stops_with": null,
+    "expected": "M020",
+    "agrees": true
+  },
+  "zip": {
+    "name": "wrong-checksum.zip",
+    "bytes": 61502350,
+    "sha256": "3b3bd3fcb450dafab87b46dd627ece84c2da03669675e99ba2aaff8db3c1ec75",
+    "members": ["pak14_dir.vpk"]
+  }
+}

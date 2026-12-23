@@ -1,0 +1,35 @@
+{
+  "schema": "deadlock-mod-specimens.made/1",
+  "id": "LoopsViscous_1.0.3/as-released",
+  "mod": "LoopsViscous_1.0.3",
+  "group": "works",
+  "title": "The mod as it was released",
+  "truth": {
+    "effect": "as-made",
+    "fault": null,
+    "game": "It loads and shows as its maker meant.",
+    "manager": "install",
+    "why": "It is the working mod that every other case here is made from"
+  },
+  "hazard": null,
+  "evidence": "game",
+  "made": {
+    "from_sha256": "feea88a21de7c09e1dd6ee7c7be2ffee60d0e0de1537317e2622a4404d6f6372",
+    "changed": "Nothing.",
+    "command": "magician specimens --mod <release> --out DIR",
+    "version": "0.9.1"
+  },
+  "magician": {
+    "build": "6940",
+    "new_codes": [],
+    "stops_with": null,
+    "expected": null,
+    "agrees": true
+  },
+  "zip": {
+    "name": "as-released.zip",
+    "bytes": 66851660,
+    "sha256": "3f74a13054d8988018a720797a061b349633e8eec602056ee11dd3e6b54b294d",
+    "members": ["pak20_dir.vpk"]
+  }
+}

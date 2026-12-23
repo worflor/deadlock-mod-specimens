@@ -1,0 +1,40 @@
+{
+  "schema": "deadlock-mod-specimens.made/1",
+  "id": "VenatorGreySweatpants_1.0.0/function-in-the-wrong-list",
+  "mod": "VenatorGreySweatpants_1.0.0",
+  "group": "broken",
+  "title": "A particle effect that crashes the game",
+  "truth": {
+    "effect": "game-stops",
+    "fault": "misplaced-function",
+    "game": "It loads. Another mod with a function moved this way crashed the game in particles.dll the moment its effect ran.",
+    "manager": "refuse",
+    "why": "It ends the match for the player"
+  },
+  "hazard": "Expected to crash the game the first time the effect plays, for a player with the mod. Do not install it",
+  "evidence": "game-alike",
+  "made": {
+    "from_sha256": "466dde60c6a6655f95c54c5d149f52fb83d84847a81e0ac3fee67ab07eae5a6f",
+    "changed": "In particles/abilities/priest/priest_flashbang_burnaura.vpcf_c, moved C_OP_ConstrainDistance from m_Constraints to m_Operators.",
+    "command": "magician specimens --mod <release> --out DIR",
+    "version": "0.9.1"
+  },
+  "magician": {
+    "build": "6940",
+    "new_codes": [
+      {
+        "code": "M083",
+        "severity": "error"
+      }
+    ],
+    "stops_with": null,
+    "expected": "M083",
+    "agrees": true
+  },
+  "zip": {
+    "name": "function-in-the-wrong-list.zip",
+    "bytes": 115652286,
+    "sha256": "0ea08abd1ee7a6e1f1a14ed9b2eacdb0e13fcdba1480152dab14f6c06672fb1c",
+    "members": ["pak16_dir.vpk"]
+  }
+}

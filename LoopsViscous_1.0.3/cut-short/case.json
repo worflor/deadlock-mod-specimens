@@ -1,0 +1,35 @@
+{
+  "schema": "deadlock-mod-specimens.made/1",
+  "id": "LoopsViscous_1.0.3/cut-short",
+  "mod": "LoopsViscous_1.0.3",
+  "group": "broken",
+  "title": "A pak that was not downloaded to the end",
+  "truth": {
+    "effect": "no-change",
+    "fault": "cut-short",
+    "game": "The list says that files run past the end of the pak, so the game can't read them.",
+    "manager": "refuse",
+    "why": "The download is damaged. Fetch it again"
+  },
+  "hazard": null,
+  "evidence": "format",
+  "made": {
+    "from_sha256": "feea88a21de7c09e1dd6ee7c7be2ffee60d0e0de1537317e2622a4404d6f6372",
+    "changed": "Kept the first 40110921 of its 66851536 bytes.",
+    "command": "magician specimens --mod <release> --out DIR",
+    "version": "0.9.1"
+  },
+  "magician": {
+    "build": "6940",
+    "new_codes": [],
+    "stops_with": "bad vpk: models/heroes_staging/viscous/materials/loops_kit_color_png_be19d204.vtex_c: 5594548 bytes at offset 36365672 run past the end of the 40110921-byte archive",
+    "expected": null,
+    "agrees": true
+  },
+  "zip": {
+    "name": "cut-short.zip",
+    "bytes": 40111045,
+    "sha256": "09fb8451df61676765f66982a56a6c41816e4d21b18e05645d80a64058c22ad8",
+    "members": ["pak20_dir.vpk"]
+  }
+}

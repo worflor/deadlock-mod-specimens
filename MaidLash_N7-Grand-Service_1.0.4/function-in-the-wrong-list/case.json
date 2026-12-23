@@ -1,0 +1,40 @@
+{
+  "schema": "deadlock-mod-specimens.made/1",
+  "id": "MaidLash_N7-Grand-Service_1.0.4/function-in-the-wrong-list",
+  "mod": "MaidLash_N7-Grand-Service_1.0.4",
+  "group": "broken",
+  "title": "A particle effect that crashes the game",
+  "truth": {
+    "effect": "game-stops",
+    "fault": "misplaced-function",
+    "game": "It loads. Another mod with a function moved this way crashed the game in particles.dll the moment its effect ran.",
+    "manager": "refuse",
+    "why": "It ends the match for the player"
+  },
+  "hazard": "Expected to crash the game the first time the effect plays, for a player with the mod. Do not install it",
+  "evidence": "game-alike",
+  "made": {
+    "from_sha256": "3c465d185bf3d3b3739252dd12036f749aacab040297d3df36a107ed041b66f8",
+    "changed": "In particles/abilities/lash/lash_final_strike_cast_cable.vpcf_c, moved C_OP_RopeSpringConstraint from m_Constraints to m_Operators.",
+    "command": "magician specimens --mod <release> --out DIR",
+    "version": "0.9.1"
+  },
+  "magician": {
+    "build": "6940",
+    "new_codes": [
+      {
+        "code": "M083",
+        "severity": "error"
+      }
+    ],
+    "stops_with": null,
+    "expected": "M083",
+    "agrees": true
+  },
+  "zip": {
+    "name": "function-in-the-wrong-list.zip",
+    "bytes": 111244833,
+    "sha256": "ef19a38526b4efcc107ae921956197450ab63bd2cb8c0c1a842e31d5cbdc0b37",
+    "members": ["pak10_dir.vpk"]
+  }
+}

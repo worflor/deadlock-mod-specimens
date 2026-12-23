@@ -1,0 +1,35 @@
+{
+  "schema": "deadlock-mod-specimens.made/1",
+  "id": "LashGreySweatpants_1.0.6/cut-short",
+  "mod": "LashGreySweatpants_1.0.6",
+  "group": "broken",
+  "title": "A pak that was not downloaded to the end",
+  "truth": {
+    "effect": "no-change",
+    "fault": "cut-short",
+    "game": "The list says that files run past the end of the pak, so the game can't read them.",
+    "manager": "refuse",
+    "why": "The download is damaged. Fetch it again"
+  },
+  "hazard": null,
+  "evidence": "format",
+  "made": {
+    "from_sha256": "ec1b9e65b3a1ab3d702cbd221f3ee6db36f347afbc5b19e4658df5b3fce60c72",
+    "changed": "Kept the first 34256178 of its 57093633 bytes.",
+    "command": "magician specimens --mod <release> --out DIR",
+    "version": "0.9.1"
+  },
+  "magician": {
+    "build": "6940",
+    "new_codes": [],
+    "stops_with": "bad vpk: materials/lash_grey_sweatpants/warmups_color_png_8985c381.vtex_c: 11186884 bytes at offset 31042485 run past the end of the 34256178-byte archive",
+    "expected": null,
+    "agrees": true
+  },
+  "zip": {
+    "name": "cut-short.zip",
+    "bytes": 34256302,
+    "sha256": "1c776f551dc85dfb7a6b1fbd49f2399a219b3e442797a4efd0d3b3f9890898d5",
+    "members": ["pak10_dir.vpk"]
+  }
+}

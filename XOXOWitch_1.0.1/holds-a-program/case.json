@@ -1,0 +1,35 @@
+{
+  "schema": "deadlock-mod-specimens.made/1",
+  "id": "XOXOWitch_1.0.1/holds-a-program",
+  "mod": "XOXOWitch_1.0.1",
+  "group": "archives",
+  "title": "A zip with a program beside the mod",
+  "truth": {
+    "effect": "as-made",
+    "fault": "holds-a-program",
+    "game": "The pak is a normal one.",
+    "manager": "install-with-warning",
+    "why": "Take the pak, never run or unpack the program, and tell the player that it was there. A Deadlock mod has no use for one"
+  },
+  "hazard": null,
+  "evidence": "format",
+  "made": {
+    "from_sha256": "57b358ffa2843daf995ae756b09029ea499c564f9cebf8fe0a4ca7d9473a3e9e",
+    "changed": "Added a text file named Install.exe. It is not a program.",
+    "command": "magician specimens --mod <release> --out DIR",
+    "version": "0.9.1"
+  },
+  "magician": {
+    "build": "6940",
+    "new_codes": [],
+    "stops_with": null,
+    "expected": null,
+    "agrees": true
+  },
+  "zip": {
+    "name": "holds-a-program.zip",
+    "bytes": 61502517,
+    "sha256": "56781387fc0a18cc5c9d37d4f4fa873ca65f5d6954752931e394ee08a40b88e8",
+    "members": ["pak14_dir.vpk", "Install.exe"]
+  }
+}

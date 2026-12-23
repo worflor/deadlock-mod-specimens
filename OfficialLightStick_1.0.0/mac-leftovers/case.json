@@ -1,0 +1,35 @@
+{
+  "schema": "deadlock-mod-specimens.made/1",
+  "id": "OfficialLightStick_1.0.0/mac-leftovers",
+  "mod": "OfficialLightStick_1.0.0",
+  "group": "looks-broken",
+  "title": "The extra files a Mac puts in a zip",
+  "truth": {
+    "effect": "as-made",
+    "fault": null,
+    "game": "The pak is a normal one.",
+    "manager": "install",
+    "why": "Leave out __MACOSX and every name that starts with ._ before looking for paks. A tool that doesn't will find two, and one of them is broken"
+  },
+  "hazard": null,
+  "evidence": "game-alike",
+  "made": {
+    "from_sha256": "2187b600d7dc13fa6a69efbbe1af8af11676414c0151a059d2a7186c547c0bd8",
+    "changed": "Added the __MACOSX folder that Finder makes.",
+    "command": "magician specimens --mod <release> --out DIR",
+    "version": "0.9.1"
+  },
+  "magician": {
+    "build": "6940",
+    "new_codes": [],
+    "stops_with": null,
+    "expected": null,
+    "agrees": true
+  },
+  "zip": {
+    "name": "mac-leftovers.zip",
+    "bytes": 20790833,
+    "sha256": "ad098fc2be3aace16baf4ffa85c090bb4b23700d120a50cb1f7992cfa061b485",
+    "members": ["pak17_dir.vpk", "__MACOSX/._pak17_dir.vpk"]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schema": "deadlock-mod-specimens.made/1",
+  "id": "LoopsViscous_1.0.2/holds-a-program",
+  "mod": "LoopsViscous_1.0.2",
+  "group": "archives",
+  "title": "A zip with a program beside the mod",
+  "truth": {
+    "effect": "as-made",
+    "fault": "holds-a-program",
+    "game": "The pak is a normal one.",
+    "manager": "install-with-warning",
+    "why": "Take the pak, never run or unpack the program, and tell the player that it was there. A Deadlock mod has no use for one"
+  },
+  "hazard": null,
+  "evidence": "format",
+  "made": {
+    "from_sha256": "dc073e84a3a0f60340b7ab8f3da5035654854073fbc9d663807b6f787377c72b",
+    "changed": "Added a text file named Install.exe. It is not a program.",
+    "command": "magician specimens --mod <release> --out DIR",
+    "version": "0.9.1"
+  },
+  "magician": {
+    "build": "6940",
+    "new_codes": [],
+    "stops_with": null,
+    "expected": null,
+    "agrees": true
+  },
+  "zip": {
+    "name": "holds-a-program.zip",
+    "bytes": 62530257,
+    "sha256": "81b5c1ea67d487fcd95e56d8c2e57fc718e8ca3700f0b3d89f45e5727c944757",
+    "members": ["pak20_dir.vpk", "Install.exe"]
+  }
+}

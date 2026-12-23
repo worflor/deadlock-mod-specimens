@@ -1,0 +1,40 @@
+{
+  "schema": "deadlock-mod-specimens.made/1",
+  "id": "LashGhostGauntlet_1.0.2/own-name",
+  "mod": "LashGhostGauntlet_1.0.2",
+  "group": "broken",
+  "title": "A pak that is not called pakNN_dir.vpk",
+  "truth": {
+    "effect": "no-change",
+    "fault": "pak-name",
+    "game": "The game mounts pak01_dir.vpk to pak99_dir.vpk from the addons folder and leaves every other name alone.",
+    "manager": "clean-up-and-install",
+    "why": "Give it a free number and it works"
+  },
+  "hazard": null,
+  "evidence": "format",
+  "made": {
+    "from_sha256": "106aaa7ca18601fd682e5dc3c23643cd417875d61dc294dd325d8297d35e4bf5",
+    "changed": "Renamed pak09_dir.vpk to lashghostgauntlet.vpk.",
+    "command": "magician specimens --mod <release> --out DIR",
+    "version": "0.9.1"
+  },
+  "magician": {
+    "build": "6940",
+    "new_codes": [
+      {
+        "code": "M050",
+        "severity": "warn"
+      }
+    ],
+    "stops_with": null,
+    "expected": "M050",
+    "agrees": true
+  },
+  "zip": {
+    "name": "own-name.zip",
+    "bytes": 8406911,
+    "sha256": "e470d1e500b7c256429e9a9da229e86573edfee01df09cf9a2d71753e05969bf",
+    "members": ["lashghostgauntlet.vpk"]
+  }
+}

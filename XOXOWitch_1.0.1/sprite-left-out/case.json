@@ -1,0 +1,40 @@
+{
+  "schema": "deadlock-mod-specimens.made/1",
+  "id": "XOXOWitch_1.0.1/sprite-left-out",
+  "mod": "XOXOWitch_1.0.1",
+  "group": "broken",
+  "title": "An effect whose picture was left out",
+  "truth": {
+    "effect": "looks-wrong",
+    "fault": "file-left-out",
+    "game": "The effect runs, and the picture it draws with does not load.",
+    "manager": "refuse",
+    "why": "A piece is missing, and only the maker has it"
+  },
+  "hazard": null,
+  "evidence": "format",
+  "made": {
+    "from_sha256": "57b358ffa2843daf995ae756b09029ea499c564f9cebf8fe0a4ca7d9473a3e9e",
+    "changed": "Took out materials/particle/xoxo/xoxo_sparkle.vtex_c, which particles/weapon_fx/baba/baba_tracer_magic.vpcf_c and 3 more ask for.",
+    "command": "magician specimens --mod <release> --out DIR",
+    "version": "0.9.1"
+  },
+  "magician": {
+    "build": "6940",
+    "new_codes": [
+      {
+        "code": "M030",
+        "severity": "error"
+      }
+    ],
+    "stops_with": null,
+    "expected": "M030",
+    "agrees": true
+  },
+  "zip": {
+    "name": "sprite-left-out.zip",
+    "bytes": 61413751,
+    "sha256": "c8c0a338bfb36abcd9e0f718362278e1c6072189e533476a65f6dbf9eb4cf65d",
+    "members": ["pak14_dir.vpk"]
+  }
+}

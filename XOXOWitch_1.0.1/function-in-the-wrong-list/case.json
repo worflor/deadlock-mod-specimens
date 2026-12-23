@@ -1,0 +1,40 @@
+{
+  "schema": "deadlock-mod-specimens.made/1",
+  "id": "XOXOWitch_1.0.1/function-in-the-wrong-list",
+  "mod": "XOXOWitch_1.0.1",
+  "group": "broken",
+  "title": "A particle effect that crashes the game",
+  "truth": {
+    "effect": "game-stops",
+    "fault": "misplaced-function",
+    "game": "It loads. Another mod with a function moved this way crashed the game in particles.dll the moment its effect ran.",
+    "manager": "refuse",
+    "why": "It ends the match for the player"
+  },
+  "hazard": "Expected to crash the game the first time the effect plays, for a player with the mod. Do not install it",
+  "evidence": "game-alike",
+  "made": {
+    "from_sha256": "57b358ffa2843daf995ae756b09029ea499c564f9cebf8fe0a4ca7d9473a3e9e",
+    "changed": "In particles/weapon_fx/baba/baba_muzzle_flash_charged_magic.vpcf_c, moved C_OP_ConstrainDistance from m_Constraints to m_Operators.",
+    "command": "magician specimens --mod <release> --out DIR",
+    "version": "0.9.1"
+  },
+  "magician": {
+    "build": "6940",
+    "new_codes": [
+      {
+        "code": "M083",
+        "severity": "error"
+      }
+    ],
+    "stops_with": null,
+    "expected": "M083",
+    "agrees": true
+  },
+  "zip": {
+    "name": "function-in-the-wrong-list.zip",
+    "bytes": 61518321,
+    "sha256": "32d30d80c0918e4c8c7f86604c4ad4530962c5d3e392ebed73e5e673d55f6788",
+    "members": ["pak14_dir.vpk"]
+  }
+}

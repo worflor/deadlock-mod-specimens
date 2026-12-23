@@ -1,0 +1,40 @@
+{
+  "schema": "deadlock-mod-specimens.made/1",
+  "id": "XOXOWitch_1.0.1/old-outline-name",
+  "mod": "XOXOWitch_1.0.1",
+  "group": "broken",
+  "title": "A material that worked before build 6909",
+  "truth": {
+    "effect": "looks-wrong",
+    "fault": "outdated-material",
+    "game": "The game no longer reads the old name, and uses its own near-black. The rest of the material still works.",
+    "manager": "install-with-warning",
+    "why": "It is still worth wearing. Say that an update broke a colour, and look for a newer version"
+  },
+  "hazard": null,
+  "evidence": "game-alike",
+  "made": {
+    "from_sha256": "57b358ffa2843daf995ae756b09029ea499c564f9cebf8fe0a4ca7d9473a3e9e",
+    "changed": "In models/heroes_wip/baba/materials/hotline_chrome.vmat_c, gave the outline's colour the name it had before build 6909: g_vSolidOutlineTint, now g_vSolidOutlineTint1.",
+    "command": "magician specimens --mod <release> --out DIR",
+    "version": "0.9.1"
+  },
+  "magician": {
+    "build": "6940",
+    "new_codes": [
+      {
+        "code": "M150",
+        "severity": "warn"
+      }
+    ],
+    "stops_with": null,
+    "expected": "M150",
+    "agrees": true
+  },
+  "zip": {
+    "name": "old-outline-name.zip",
+    "bytes": 61504014,
+    "sha256": "93d4100aa520aaeb303cec941167db839453352bdd2514842d7a5908ee35d98d",
+    "members": ["pak14_dir.vpk"]
+  }
+}

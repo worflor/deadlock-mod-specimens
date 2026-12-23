@@ -1,0 +1,40 @@
+{
+  "schema": "deadlock-mod-specimens.made/1",
+  "id": "LashGreySweatpants_1.0.4/old-outline-name",
+  "mod": "LashGreySweatpants_1.0.4",
+  "group": "broken",
+  "title": "A material that worked before build 6909",
+  "truth": {
+    "effect": "looks-wrong",
+    "fault": "outdated-material",
+    "game": "The game no longer reads the old name, and uses its own near-black. The rest of the material still works.",
+    "manager": "install-with-warning",
+    "why": "It is still worth wearing. Say that an update broke a colour, and look for a newer version"
+  },
+  "hazard": null,
+  "evidence": "game-alike",
+  "made": {
+    "from_sha256": "34b577ff6d3a8fb2ba6d1e3260d3c69dab6b96a68419cb4961c75a7b5f0f00fc",
+    "changed": "In materials/lash_grey_sweatpants/ghost_frame.vmat_c, gave the outline's colour the name it had before build 6909: g_vSolidOutlineTint, now g_vSolidOutlineTint1.",
+    "command": "magician specimens --mod <release> --out DIR",
+    "version": "0.9.1"
+  },
+  "magician": {
+    "build": "6940",
+    "new_codes": [
+      {
+        "code": "M150",
+        "severity": "warn"
+      }
+    ],
+    "stops_with": null,
+    "expected": "M150",
+    "agrees": true
+  },
+  "zip": {
+    "name": "old-outline-name.zip",
+    "bytes": 48707280,
+    "sha256": "422e6a94a0102e9eab5d0a43b3f8703a06e796371b9033261d644a20824a4b4a",
+    "members": ["pak10_dir.vpk"]
+  }
+}

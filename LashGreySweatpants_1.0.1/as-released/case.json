@@ -1,0 +1,35 @@
+{
+  "schema": "deadlock-mod-specimens.made/1",
+  "id": "LashGreySweatpants_1.0.1/as-released",
+  "mod": "LashGreySweatpants_1.0.1",
+  "group": "broken",
+  "title": "A release that a game update broke",
+  "truth": {
+    "effect": "looks-wrong",
+    "fault": "outdated-material",
+    "game": "The game no longer reads a name that its materials use, and falls back to a value of its own. The rest still works.",
+    "manager": "install-with-warning",
+    "why": "It is still worth wearing. Say that an update broke a colour, and look for a newer version"
+  },
+  "hazard": null,
+  "evidence": "game-alike",
+  "made": {
+    "from_sha256": "415eddd964ca73d0ddb450605e0edc2d6cbdd29c2567bcabf02016685232dfff",
+    "changed": "Nothing. This is a real release, and it worked until the game changed.",
+    "command": "magician specimens --mod <release> --out DIR",
+    "version": "0.9.1"
+  },
+  "magician": {
+    "build": "6940",
+    "new_codes": [],
+    "stops_with": null,
+    "expected": null,
+    "agrees": true
+  },
+  "zip": {
+    "name": "as-released.zip",
+    "bytes": 48227908,
+    "sha256": "01a821012b0f89bcd50026d86cb4049bbdc862ac91532f5d7efa9b0372ffa32c",
+    "members": ["pak10_dir.vpk"]
+  }
+}

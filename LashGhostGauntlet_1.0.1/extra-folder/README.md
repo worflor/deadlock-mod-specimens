@@ -1,0 +1,11 @@
+# LashGhostGauntlet_1.0.1: The files sit one folder too deep
+
+**What was done to it:** Put all 7 files inside a folder called addon.
+
+**In game:** the game looks as if the mod were not there. No path matches one the game asks for.
+
+**A mod manager should:** clean up and install. Drop the first folder when the paths under it are ones the game has.
+
+**How we know:** seen in game with another mod that had the same done to it.
+
+**What Magician says:** It says M031.

@@ -1,0 +1,35 @@
+{
+  "schema": "deadlock-mod-specimens.made/1",
+  "id": "LashGhostGauntlet_1.0.2/symbolic-link",
+  "mod": "LashGhostGauntlet_1.0.2",
+  "group": "archives",
+  "title": "A zip with a link in it",
+  "truth": {
+    "effect": "as-made",
+    "fault": "unsafe-path",
+    "game": "The game only ever sees the pak, which is a normal one.",
+    "manager": "refuse",
+    "why": "A mod has no use for a link. A tool that makes it and then writes through it leaves the folder"
+  },
+  "hazard": null,
+  "evidence": "format",
+  "made": {
+    "from_sha256": "106aaa7ca18601fd682e5dc3c23643cd417875d61dc294dd325d8297d35e4bf5",
+    "changed": "Added a link named latest that points at the folder above.",
+    "command": "magician specimens --mod <release> --out DIR",
+    "version": "0.9.1"
+  },
+  "magician": {
+    "build": "6940",
+    "new_codes": [],
+    "stops_with": null,
+    "expected": null,
+    "agrees": true
+  },
+  "zip": {
+    "name": "symbolic-link.zip",
+    "bytes": 8406985,
+    "sha256": "6c9c719d4436bb9e199048beb172dcd7d8f60127251f891d1eccd1862c373c40",
+    "members": ["pak09_dir.vpk", "latest"]
+  }
+}

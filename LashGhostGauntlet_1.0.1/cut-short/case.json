@@ -1,0 +1,35 @@
+{
+  "schema": "deadlock-mod-specimens.made/1",
+  "id": "LashGhostGauntlet_1.0.1/cut-short",
+  "mod": "LashGhostGauntlet_1.0.1",
+  "group": "broken",
+  "title": "A pak that was not downloaded to the end",
+  "truth": {
+    "effect": "no-change",
+    "fault": "cut-short",
+    "game": "The list says that files run past the end of the pak, so the game can't read them.",
+    "manager": "refuse",
+    "why": "The download is damaged. Fetch it again"
+  },
+  "hazard": null,
+  "evidence": "format",
+  "made": {
+    "from_sha256": "f20b77ecd8b7953a004bd398ca76e8712e84d410c48c59ca092ec750f371d6e8",
+    "changed": "Kept the first 5044071 of its 8406787 bytes.",
+    "command": "magician specimens --mod <release> --out DIR",
+    "version": "0.9.1"
+  },
+  "magician": {
+    "build": "6940",
+    "new_codes": [],
+    "stops_with": "bad vpk: materials/lash_ghost_gauntlet/ghost_glove_color_png_50c75f96.vtex_c: 5594548 bytes at offset 5683 run past the end of the 5044071-byte archive",
+    "expected": null,
+    "agrees": true
+  },
+  "zip": {
+    "name": "cut-short.zip",
+    "bytes": 5044195,
+    "sha256": "51db956566811481ed73cde898e6bf4024e37f8e8cf262649a381ec00e55ceef",
+    "members": ["pak09_dir.vpk"]
+  }
+}

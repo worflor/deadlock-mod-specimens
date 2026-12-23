@@ -1,0 +1,40 @@
+{
+  "schema": "deadlock-mod-specimens.made/1",
+  "id": "OfficialLightStick_1.0.0/own-name",
+  "mod": "OfficialLightStick_1.0.0",
+  "group": "broken",
+  "title": "A pak that is not called pakNN_dir.vpk",
+  "truth": {
+    "effect": "no-change",
+    "fault": "pak-name",
+    "game": "The game mounts pak01_dir.vpk to pak99_dir.vpk from the addons folder and leaves every other name alone.",
+    "manager": "clean-up-and-install",
+    "why": "Give it a free number and it works"
+  },
+  "hazard": null,
+  "evidence": "format",
+  "made": {
+    "from_sha256": "2187b600d7dc13fa6a69efbbe1af8af11676414c0151a059d2a7186c547c0bd8",
+    "changed": "Renamed pak17_dir.vpk to officiallightstick.vpk.",
+    "command": "magician specimens --mod <release> --out DIR",
+    "version": "0.9.1"
+  },
+  "magician": {
+    "build": "6940",
+    "new_codes": [
+      {
+        "code": "M050",
+        "severity": "warn"
+      }
+    ],
+    "stops_with": null,
+    "expected": "M050",
+    "agrees": true
+  },
+  "zip": {
+    "name": "own-name.zip",
+    "bytes": 20790719,
+    "sha256": "cbe969756d2772c59ea56ff76a7d541b6e885775f583bca770c2217a4a86323c",
+    "members": ["officiallightstick.vpk"]
+  }
+}

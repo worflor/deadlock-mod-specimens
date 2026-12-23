@@ -1,0 +1,35 @@
+{
+  "schema": "deadlock-mod-specimens.made/1",
+  "id": "LashGreySweatpants_1.0.3/as-released",
+  "mod": "LashGreySweatpants_1.0.3",
+  "group": "works",
+  "title": "The mod as it was released",
+  "truth": {
+    "effect": "as-made",
+    "fault": null,
+    "game": "It loads and shows as its maker meant.",
+    "manager": "install",
+    "why": "It is the working mod that every other case here is made from"
+  },
+  "hazard": null,
+  "evidence": "game",
+  "made": {
+    "from_sha256": "98d7e8938caf6b93457cd43a9bcc0a8e29901217b6b172d16f32f832af301150",
+    "changed": "Nothing.",
+    "command": "magician specimens --mod <release> --out DIR",
+    "version": "0.9.1"
+  },
+  "magician": {
+    "build": "6940",
+    "new_codes": [],
+    "stops_with": null,
+    "expected": null,
+    "agrees": true
+  },
+  "zip": {
+    "name": "as-released.zip",
+    "bytes": 48163556,
+    "sha256": "22ccf815348c725c6526b9f2985997a9b2a6b655f534e10d4915b40433647a27",
+    "members": ["pak10_dir.vpk"]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schema": "deadlock-mod-specimens.made/1",
+  "id": "XOXOWitch_1.0.1/another-number",
+  "mod": "XOXOWitch_1.0.1",
+  "group": "looks-broken",
+  "title": "The pak under another number",
+  "truth": {
+    "effect": "as-made",
+    "fault": null,
+    "game": "Any number from 01 to 99 is read.",
+    "manager": "install",
+    "why": "Players and managers renumber paks all the time. Know a mod by its files, not by its number"
+  },
+  "hazard": null,
+  "evidence": "format",
+  "made": {
+    "from_sha256": "57b358ffa2843daf995ae756b09029ea499c564f9cebf8fe0a4ca7d9473a3e9e",
+    "changed": "Renamed pak14_dir.vpk to pak77_dir.vpk.",
+    "command": "magician specimens --mod <release> --out DIR",
+    "version": "0.9.1"
+  },
+  "magician": {
+    "build": "6940",
+    "new_codes": [],
+    "stops_with": null,
+    "expected": null,
+    "agrees": true
+  },
+  "zip": {
+    "name": "another-number.zip",
+    "bytes": 61502350,
+    "sha256": "16ecd8f6fb39f1f71c9b05cac49cdf33c167c0ab6c90e31b200e92442e8b844b",
+    "members": ["pak77_dir.vpk"]
+  }
+}

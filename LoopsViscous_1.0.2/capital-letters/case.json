@@ -1,0 +1,44 @@
+{
+  "schema": "deadlock-mod-specimens.made/1",
+  "id": "LoopsViscous_1.0.2/capital-letters",
+  "mod": "LoopsViscous_1.0.2",
+  "group": "broken",
+  "title": "Capital letters in a path",
+  "truth": {
+    "effect": "no-change",
+    "fault": "path-case",
+    "game": "The game looks paths up in lowercase and never finds this one. It shows its own file there.",
+    "manager": "clean-up-and-install",
+    "why": "Lowercase every path in the pak and it works"
+  },
+  "hazard": null,
+  "evidence": "game-alike",
+  "made": {
+    "from_sha256": "dc073e84a3a0f60340b7ab8f3da5035654854073fbc9d663807b6f787377c72b",
+    "changed": "Renamed models/abilities/viscous_cube.vmdl_c to models/abilities/Viscous_cube.vmdl_c.",
+    "command": "magician specimens --mod <release> --out DIR",
+    "version": "0.9.1"
+  },
+  "magician": {
+    "build": "6940",
+    "new_codes": [
+      {
+        "code": "M001",
+        "severity": "error"
+      },
+      {
+        "code": "M031",
+        "severity": "warn"
+      }
+    ],
+    "stops_with": null,
+    "expected": "M001",
+    "agrees": true
+  },
+  "zip": {
+    "name": "capital-letters.zip",
+    "bytes": 62530090,
+    "sha256": "d1025b8fcb03e92301de2d77aa3d9f95ae09605d2b4e5f6ca4de573ae46627af",
+    "members": ["pak20_dir.vpk"]
+  }
+}

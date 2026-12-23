@@ -1,0 +1,35 @@
+{
+  "schema": "deadlock-mod-specimens.made/1",
+  "id": "MaidLash_N7-Grand-Service_1.0.1/as-released",
+  "mod": "MaidLash_N7-Grand-Service_1.0.1",
+  "group": "broken",
+  "title": "A release that a game update broke",
+  "truth": {
+    "effect": "looks-wrong",
+    "fault": "outdated-material",
+    "game": "The game no longer reads a name that its materials use, and falls back to a value of its own. The rest still works.",
+    "manager": "install-with-warning",
+    "why": "It is still worth wearing. Say that an update broke a colour, and look for a newer version"
+  },
+  "hazard": null,
+  "evidence": "game-alike",
+  "made": {
+    "from_sha256": "868978c7b6afd86d907582e1de4a80f90e3d2d21bea60ed09191593fc1863b17",
+    "changed": "Nothing. This is a real release, and it worked until the game changed.",
+    "command": "magician specimens --mod <release> --out DIR",
+    "version": "0.9.1"
+  },
+  "magician": {
+    "build": "6940",
+    "new_codes": [],
+    "stops_with": null,
+    "expected": null,
+    "agrees": true
+  },
+  "zip": {
+    "name": "as-released.zip",
+    "bytes": 111234616,
+    "sha256": "bacfed2f18c37e19a63efd50901a6fb5b2ecd982e7cf849b064f1f85d228d9e9",
+    "members": ["pak10_dir.vpk"]
+  }
+}

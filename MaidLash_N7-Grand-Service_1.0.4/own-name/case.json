@@ -1,0 +1,40 @@
+{
+  "schema": "deadlock-mod-specimens.made/1",
+  "id": "MaidLash_N7-Grand-Service_1.0.4/own-name",
+  "mod": "MaidLash_N7-Grand-Service_1.0.4",
+  "group": "broken",
+  "title": "A pak that is not called pakNN_dir.vpk",
+  "truth": {
+    "effect": "no-change",
+    "fault": "pak-name",
+    "game": "The game mounts pak01_dir.vpk to pak99_dir.vpk from the addons folder and leaves every other name alone.",
+    "manager": "clean-up-and-install",
+    "why": "Give it a free number and it works"
+  },
+  "hazard": null,
+  "evidence": "format",
+  "made": {
+    "from_sha256": "3c465d185bf3d3b3739252dd12036f749aacab040297d3df36a107ed041b66f8",
+    "changed": "Renamed pak10_dir.vpk to maidlash_n7-grand-service.vpk.",
+    "command": "magician specimens --mod <release> --out DIR",
+    "version": "0.9.1"
+  },
+  "magician": {
+    "build": "6940",
+    "new_codes": [
+      {
+        "code": "M050",
+        "severity": "warn"
+      }
+    ],
+    "stops_with": null,
+    "expected": "M050",
+    "agrees": true
+  },
+  "zip": {
+    "name": "own-name.zip",
+    "bytes": 111232244,
+    "sha256": "54692b1f9658f9ba8fce4f179be175e0b4f770631eeaca8b79f5ac216b55dbdf",
+    "members": ["maidlash_n7-grand-service.vpk"]
+  }
+}

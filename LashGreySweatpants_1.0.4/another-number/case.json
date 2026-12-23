@@ -1,0 +1,35 @@
+{
+  "schema": "deadlock-mod-specimens.made/1",
+  "id": "LashGreySweatpants_1.0.4/another-number",
+  "mod": "LashGreySweatpants_1.0.4",
+  "group": "looks-broken",
+  "title": "The pak under another number",
+  "truth": {
+    "effect": "as-made",
+    "fault": null,
+    "game": "Any number from 01 to 99 is read.",
+    "manager": "install",
+    "why": "Players and managers renumber paks all the time. Know a mod by its files, not by its number"
+  },
+  "hazard": null,
+  "evidence": "format",
+  "made": {
+    "from_sha256": "34b577ff6d3a8fb2ba6d1e3260d3c69dab6b96a68419cb4961c75a7b5f0f00fc",
+    "changed": "Renamed pak10_dir.vpk to pak77_dir.vpk.",
+    "command": "magician specimens --mod <release> --out DIR",
+    "version": "0.9.1"
+  },
+  "magician": {
+    "build": "6940",
+    "new_codes": [],
+    "stops_with": null,
+    "expected": null,
+    "agrees": true
+  },
+  "zip": {
+    "name": "another-number.zip",
+    "bytes": 48706368,
+    "sha256": "5f22656564dd2b845a2e961ef56abbc2a55b42db459bd827ebc4416394b20260",
+    "members": ["pak77_dir.vpk"]
+  }
+}

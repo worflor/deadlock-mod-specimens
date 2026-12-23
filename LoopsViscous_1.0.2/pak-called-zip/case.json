@@ -1,0 +1,35 @@
+{
+  "schema": "deadlock-mod-specimens.made/1",
+  "id": "LoopsViscous_1.0.2/pak-called-zip",
+  "mod": "LoopsViscous_1.0.2",
+  "group": "archives",
+  "title": "A pak with .zip for its extension",
+  "truth": {
+    "effect": "as-made",
+    "fault": "wrong-extension",
+    "game": "The pak is a normal one once it has its name back.",
+    "manager": "clean-up-and-install",
+    "why": "Read the first four bytes. A VPK starts 34 12 AA 55 and a zip starts PK"
+  },
+  "hazard": null,
+  "evidence": "game-alike",
+  "made": {
+    "from_sha256": "dc073e84a3a0f60340b7ab8f3da5035654854073fbc9d663807b6f787377c72b",
+    "changed": "Gave pak20_dir.vpk the name of a zip. There is no archive.",
+    "command": "magician specimens --mod <release> --out DIR",
+    "version": "0.9.1"
+  },
+  "magician": {
+    "build": "6940",
+    "new_codes": [],
+    "stops_with": null,
+    "expected": null,
+    "agrees": true
+  },
+  "zip": {
+    "name": "pak-called-zip.zip",
+    "bytes": 62529966,
+    "sha256": "ba2411cce4885279d9edcce0caaa7afec58897b0efade7d7e0af9124e70959af",
+    "members": []
+  }
+}

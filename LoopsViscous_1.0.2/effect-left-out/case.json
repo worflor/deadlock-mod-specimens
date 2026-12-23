@@ -1,0 +1,40 @@
+{
+  "schema": "deadlock-mod-specimens.made/1",
+  "id": "LoopsViscous_1.0.2/effect-left-out",
+  "mod": "LoopsViscous_1.0.2",
+  "group": "broken",
+  "title": "An effect whose other half was left out",
+  "truth": {
+    "effect": "looks-wrong",
+    "fault": "file-left-out",
+    "game": "The effect runs without the part that is missing.",
+    "manager": "refuse",
+    "why": "A piece is missing, and only the maker has it"
+  },
+  "hazard": null,
+  "evidence": "format",
+  "made": {
+    "from_sha256": "dc073e84a3a0f60340b7ab8f3da5035654854073fbc9d663807b6f787377c72b",
+    "changed": "Took out particles/loops_viscous/alt_glob_loops.vpcf_c, which particles/weapon_fx/viscous/viscous_projectile_alt.vpcf_c asks for.",
+    "command": "magician specimens --mod <release> --out DIR",
+    "version": "0.9.1"
+  },
+  "magician": {
+    "build": "6940",
+    "new_codes": [
+      {
+        "code": "M030",
+        "severity": "error"
+      }
+    ],
+    "stops_with": null,
+    "expected": "M030",
+    "agrees": true
+  },
+  "zip": {
+    "name": "effect-left-out.zip",
+    "bytes": 62527553,
+    "sha256": "8a6dc2ce4cc2f77c846f35b804c56e056981374f4d3e528a30fdbe8887590083",
+    "members": ["pak20_dir.vpk"]
+  }
+}

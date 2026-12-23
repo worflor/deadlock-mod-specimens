@@ -1,0 +1,35 @@
+{
+  "schema": "deadlock-mod-specimens.made/1",
+  "id": "LoopsViscous_1.0.3/zip-in-a-zip",
+  "mod": "LoopsViscous_1.0.3",
+  "group": "archives",
+  "title": "The mod in a zip inside the zip",
+  "truth": {
+    "effect": "as-made",
+    "fault": "zip-in-a-zip",
+    "game": "The pak is a normal one.",
+    "manager": "clean-up-and-install",
+    "why": "Open one zip further and no more, with the same limits on size as the first"
+  },
+  "hazard": null,
+  "evidence": "game-alike",
+  "made": {
+    "from_sha256": "feea88a21de7c09e1dd6ee7c7be2ffee60d0e0de1537317e2622a4404d6f6372",
+    "changed": "Put the download in a second zip.",
+    "command": "magician specimens --mod <release> --out DIR",
+    "version": "0.9.1"
+  },
+  "magician": {
+    "build": "6940",
+    "new_codes": [],
+    "stops_with": null,
+    "expected": null,
+    "agrees": true
+  },
+  "zip": {
+    "name": "zip-in-a-zip.zip",
+    "bytes": 66851802,
+    "sha256": "dfa872d8ee2c022d2d9d76dd35d3b26ea1582c4f1a02ac22adb889414afd7ee8",
+    "members": ["LoopsViscous_1.0.3.zip"]
+  }
+}

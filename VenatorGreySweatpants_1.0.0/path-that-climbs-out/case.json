@@ -1,0 +1,35 @@
+{
+  "schema": "deadlock-mod-specimens.made/1",
+  "id": "VenatorGreySweatpants_1.0.0/path-that-climbs-out",
+  "mod": "VenatorGreySweatpants_1.0.0",
+  "group": "archives",
+  "title": "A zip entry that climbs out of its folder",
+  "truth": {
+    "effect": "as-made",
+    "fault": "unsafe-path",
+    "game": "The game only ever sees the pak, which is a normal one.",
+    "manager": "refuse",
+    "why": "No tool writes such a name by accident. A tool that follows it writes a file wherever the zip says"
+  },
+  "hazard": null,
+  "evidence": "format",
+  "made": {
+    "from_sha256": "466dde60c6a6655f95c54c5d149f52fb83d84847a81e0ac3fee67ab07eae5a6f",
+    "changed": "Added a text file named ../../specimen-outside.txt.",
+    "command": "magician specimens --mod <release> --out DIR",
+    "version": "0.9.1"
+  },
+  "magician": {
+    "build": "6940",
+    "new_codes": [],
+    "stops_with": null,
+    "expected": null,
+    "agrees": true
+  },
+  "zip": {
+    "name": "path-that-climbs-out.zip",
+    "bytes": 115646651,
+    "sha256": "a88d54935d08e3f2bd0c4cc1619cf4297269b5d05e09b06121eccd15cc00a0c7",
+    "members": ["pak16_dir.vpk", "../../specimen-outside.txt"]
+  }
+}

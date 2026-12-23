@@ -1,0 +1,44 @@
+{
+  "schema": "deadlock-mod-specimens.made/1",
+  "id": "LashGhostGauntlet_1.0.1/capital-letters",
+  "mod": "LashGhostGauntlet_1.0.1",
+  "group": "broken",
+  "title": "Capital letters in a path",
+  "truth": {
+    "effect": "no-change",
+    "fault": "path-case",
+    "game": "The game looks paths up in lowercase and never finds this one. It shows its own file there.",
+    "manager": "clean-up-and-install",
+    "why": "Lowercase every path in the pak and it works"
+  },
+  "hazard": null,
+  "evidence": "game-alike",
+  "made": {
+    "from_sha256": "f20b77ecd8b7953a004bd398ca76e8712e84d410c48c59ca092ec750f371d6e8",
+    "changed": "Renamed models/heroes_wip/lash/materials/lash_glove.vmat_c to models/heroes_wip/lash/materials/Lash_glove.vmat_c.",
+    "command": "magician specimens --mod <release> --out DIR",
+    "version": "0.9.1"
+  },
+  "magician": {
+    "build": "6940",
+    "new_codes": [
+      {
+        "code": "M001",
+        "severity": "error"
+      },
+      {
+        "code": "M031",
+        "severity": "warn"
+      }
+    ],
+    "stops_with": null,
+    "expected": "M001",
+    "agrees": true
+  },
+  "zip": {
+    "name": "capital-letters.zip",
+    "bytes": 8406911,
+    "sha256": "55ac4ab71312637634b4b2cffc978bf86f82eb668998e57e36a69133bc9242e5",
+    "members": ["pak09_dir.vpk"]
+  }
+}

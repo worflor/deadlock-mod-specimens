@@ -1,0 +1,48 @@
+{
+  "schema": "deadlock-mod-specimens.made/1",
+  "id": "XOXOWitch_1.0.1/extra-folder",
+  "mod": "XOXOWitch_1.0.1",
+  "group": "broken",
+  "title": "The files sit one folder too deep",
+  "truth": {
+    "effect": "no-change",
+    "fault": "path-depth",
+    "game": "No path matches one the game asks for.",
+    "manager": "clean-up-and-install",
+    "why": "Drop the first folder when the paths under it are ones the game has"
+  },
+  "hazard": null,
+  "evidence": "game-alike",
+  "made": {
+    "from_sha256": "57b358ffa2843daf995ae756b09029ea499c564f9cebf8fe0a4ca7d9473a3e9e",
+    "changed": "Put all 137 files inside a folder called addon.",
+    "command": "magician specimens --mod <release> --out DIR",
+    "version": "0.9.1"
+  },
+  "magician": {
+    "build": "6940",
+    "new_codes": [
+      {
+        "code": "M030",
+        "severity": "warn"
+      },
+      {
+        "code": "M031",
+        "severity": "warn"
+      },
+      {
+        "code": "M073",
+        "severity": "warn"
+      }
+    ],
+    "stops_with": null,
+    "expected": "M031",
+    "agrees": true
+  },
+  "zip": {
+    "name": "extra-folder.zip",
+    "bytes": 61502416,
+    "sha256": "50739b2786332004aed5be51eb9e84cadd7e4b5ff466f5949b5b5d57a0ae623b",
+    "members": ["pak14_dir.vpk"]
+  }
+}

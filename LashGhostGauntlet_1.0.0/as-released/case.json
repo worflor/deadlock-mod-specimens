@@ -1,0 +1,35 @@
+{
+  "schema": "deadlock-mod-specimens.made/1",
+  "id": "LashGhostGauntlet_1.0.0/as-released",
+  "mod": "LashGhostGauntlet_1.0.0",
+  "group": "broken",
+  "title": "A release that a game update broke",
+  "truth": {
+    "effect": "looks-wrong",
+    "fault": "outdated-material",
+    "game": "The game no longer reads a name that its materials use, and falls back to a value of its own. The rest still works.",
+    "manager": "install-with-warning",
+    "why": "It is still worth wearing. Say that an update broke a colour, and look for a newer version"
+  },
+  "hazard": null,
+  "evidence": "game-alike",
+  "made": {
+    "from_sha256": "ac1ca0f825d29aee9ec1f904810a492d55fbf18b01e72de6b6dcca7ade813bdf",
+    "changed": "Nothing. This is a real release, and it worked until the game changed.",
+    "command": "magician specimens --mod <release> --out DIR",
+    "version": "0.9.1"
+  },
+  "magician": {
+    "build": "6940",
+    "new_codes": [],
+    "stops_with": null,
+    "expected": null,
+    "agrees": true
+  },
+  "zip": {
+    "name": "as-released.zip",
+    "bytes": 8406911,
+    "sha256": "727ab9e79b8af332333ee9bc0512c749ff91297523cbee0ae0b04cb23ca9ff0e",
+    "members": ["pak09_dir.vpk"]
+  }
+}

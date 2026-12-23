@@ -1,0 +1,35 @@
+{
+  "schema": "deadlock-mod-specimens.made/1",
+  "id": "VenatorGreySweatpants_1.0.0/as-released",
+  "mod": "VenatorGreySweatpants_1.0.0",
+  "group": "works",
+  "title": "The mod as it was released",
+  "truth": {
+    "effect": "as-made",
+    "fault": null,
+    "game": "It loads and shows as its maker meant.",
+    "manager": "install",
+    "why": "It is the working mod that every other case here is made from"
+  },
+  "hazard": null,
+  "evidence": "game",
+  "made": {
+    "from_sha256": "466dde60c6a6655f95c54c5d149f52fb83d84847a81e0ac3fee67ab07eae5a6f",
+    "changed": "Nothing.",
+    "command": "magician specimens --mod <release> --out DIR",
+    "version": "0.9.1"
+  },
+  "magician": {
+    "build": "6940",
+    "new_codes": [],
+    "stops_with": null,
+    "expected": null,
+    "agrees": true
+  },
+  "zip": {
+    "name": "as-released.zip",
+    "bytes": 115646454,
+    "sha256": "7a2db30eec3b75df9120282ee6d2eed855142e13047c36e28bd8cbaaf95dda5b",
+    "members": ["pak16_dir.vpk"]
+  }
+}

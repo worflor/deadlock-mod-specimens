@@ -1,0 +1,35 @@
+{
+  "schema": "deadlock-mod-specimens.made/1",
+  "id": "LoopsViscous_1.0.2/loose-files",
+  "mod": "LoopsViscous_1.0.2",
+  "group": "archives",
+  "title": "The mod's files, never packed",
+  "truth": {
+    "effect": "as-made",
+    "fault": "loose-files",
+    "game": "Packed as a pak, it is a normal mod.",
+    "manager": "clean-up-and-install",
+    "why": "Folders such as models, materials and panorama with files that end in _c are a mod somebody forgot to pack. Pack them"
+  },
+  "hazard": null,
+  "evidence": "format",
+  "made": {
+    "from_sha256": "dc073e84a3a0f60340b7ab8f3da5035654854073fbc9d663807b6f787377c72b",
+    "changed": "Put its 468 files in the zip as they are, with no pak.",
+    "command": "magician specimens --mod <release> --out DIR",
+    "version": "0.9.1"
+  },
+  "magician": {
+    "build": "6940",
+    "new_codes": [],
+    "stops_with": null,
+    "expected": null,
+    "agrees": true
+  },
+  "zip": {
+    "name": "loose-files.zip",
+    "bytes": 55380832,
+    "sha256": "8676fb23975896d233b826436e30e00f71c78db6ffa145c042ac4ccf5ee47be1",
+    "members": ["468 files"]
+  }
+}

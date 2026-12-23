@@ -1,0 +1,40 @@
+{
+  "schema": "deadlock-mod-specimens.made/1",
+  "id": "OfficialLightStick_1.0.0/wrong-checksum",
+  "mod": "OfficialLightStick_1.0.0",
+  "group": "looks-broken",
+  "title": "A checksum that does not match",
+  "truth": {
+    "effect": "as-made",
+    "fault": "checksum",
+    "game": "The game does not check it.",
+    "manager": "install-with-warning",
+    "why": "It works as it is. A checksum that is off can also mean a damaged download, so compare it with the source when you can"
+  },
+  "hazard": null,
+  "evidence": "game-alike",
+  "made": {
+    "from_sha256": "2187b600d7dc13fa6a69efbbe1af8af11676414c0151a059d2a7186c547c0bd8",
+    "changed": "Changed the checksum the pak's list states for models/heroes_staging/magician_v2/magician.vmdl_c. The file is untouched.",
+    "command": "magician specimens --mod <release> --out DIR",
+    "version": "0.9.1"
+  },
+  "magician": {
+    "build": "6940",
+    "new_codes": [
+      {
+        "code": "M020",
+        "severity": "warn"
+      }
+    ],
+    "stops_with": null,
+    "expected": "M020",
+    "agrees": true
+  },
+  "zip": {
+    "name": "wrong-checksum.zip",
+    "bytes": 20790701,
+    "sha256": "96c079d9b9d1913c38c9f046a8ba02a8d62abe71679f16a38f8cac2cb022e046",
+    "members": ["pak17_dir.vpk"]
+  }
+}

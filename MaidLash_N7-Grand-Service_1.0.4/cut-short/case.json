@@ -1,0 +1,35 @@
+{
+  "schema": "deadlock-mod-specimens.made/1",
+  "id": "MaidLash_N7-Grand-Service_1.0.4/cut-short",
+  "mod": "MaidLash_N7-Grand-Service_1.0.4",
+  "group": "broken",
+  "title": "A pak that was not downloaded to the end",
+  "truth": {
+    "effect": "no-change",
+    "fault": "cut-short",
+    "game": "The list says that files run past the end of the pak, so the game can't read them.",
+    "manager": "refuse",
+    "why": "The download is damaged. Fetch it again"
+  },
+  "hazard": null,
+  "evidence": "format",
+  "made": {
+    "from_sha256": "3c465d185bf3d3b3739252dd12036f749aacab040297d3df36a107ed041b66f8",
+    "changed": "Kept the first 66739251 of its 111232088 bytes.",
+    "command": "magician specimens --mod <release> --out DIR",
+    "version": "0.9.1"
+  },
+  "magician": {
+    "build": "6940",
+    "new_codes": [],
+    "stops_with": "bad vpk: materials/maid_lash/outfit/maid_boot_leather_black_rough_png_5e339cfa.vtex_c: 1400340 bytes at offset 66068092 run past the end of the 66739251-byte archive",
+    "expected": null,
+    "agrees": true
+  },
+  "zip": {
+    "name": "cut-short.zip",
+    "bytes": 66739375,
+    "sha256": "65acb75640b94f2c7546965b8557ad3e6e451f71a3e6d7212fed283cb27b472d",
+    "members": ["pak10_dir.vpk"]
+  }
+}

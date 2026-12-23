@@ -1,0 +1,35 @@
+{
+  "schema": "deadlock-mod-specimens.made/1",
+  "id": "MaidLash_N7-Grand-Service_1.0.6/another-number",
+  "mod": "MaidLash_N7-Grand-Service_1.0.6",
+  "group": "looks-broken",
+  "title": "The pak under another number",
+  "truth": {
+    "effect": "as-made",
+    "fault": null,
+    "game": "Any number from 01 to 99 is read.",
+    "manager": "install",
+    "why": "Players and managers renumber paks all the time. Know a mod by its files, not by its number"
+  },
+  "hazard": null,
+  "evidence": "format",
+  "made": {
+    "from_sha256": "da27032986a79ed54e6b0f10a3bed833a647116b816bd2405413e6cc42e1257f",
+    "changed": "Renamed pak10_dir.vpk to pak77_dir.vpk.",
+    "command": "magician specimens --mod <release> --out DIR",
+    "version": "0.9.1"
+  },
+  "magician": {
+    "build": "6940",
+    "new_codes": [],
+    "stops_with": null,
+    "expected": null,
+    "agrees": true
+  },
+  "zip": {
+    "name": "another-number.zip",
+    "bytes": 117851512,
+    "sha256": "0aa195f57b2f324b1a949583d741635e196383e1a5c4850eb3bd43523c6ee40d",
+    "members": ["pak77_dir.vpk"]
+  }
+}

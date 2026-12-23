@@ -1,0 +1,35 @@
+{
+  "schema": "deadlock-mod-specimens.made/1",
+  "id": "LashGhostGauntlet_1.0.2/zip-in-a-zip",
+  "mod": "LashGhostGauntlet_1.0.2",
+  "group": "archives",
+  "title": "The mod in a zip inside the zip",
+  "truth": {
+    "effect": "as-made",
+    "fault": "zip-in-a-zip",
+    "game": "The pak is a normal one.",
+    "manager": "clean-up-and-install",
+    "why": "Open one zip further and no more, with the same limits on size as the first"
+  },
+  "hazard": null,
+  "evidence": "game-alike",
+  "made": {
+    "from_sha256": "106aaa7ca18601fd682e5dc3c23643cd417875d61dc294dd325d8297d35e4bf5",
+    "changed": "Put the download in a second zip.",
+    "command": "magician specimens --mod <release> --out DIR",
+    "version": "0.9.1"
+  },
+  "magician": {
+    "build": "6940",
+    "new_codes": [],
+    "stops_with": null,
+    "expected": null,
+    "agrees": true
+  },
+  "zip": {
+    "name": "zip-in-a-zip.zip",
+    "bytes": 8407047,
+    "sha256": "771cdc17c8ec7688c66d7ab279d9e9f00c6efbd46e7a8b76747aaf8e9123562e",
+    "members": ["LashGhostGauntlet_1.0.2.zip"]
+  }
+}

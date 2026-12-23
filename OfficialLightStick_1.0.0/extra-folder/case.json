@@ -1,0 +1,48 @@
+{
+  "schema": "deadlock-mod-specimens.made/1",
+  "id": "OfficialLightStick_1.0.0/extra-folder",
+  "mod": "OfficialLightStick_1.0.0",
+  "group": "broken",
+  "title": "The files sit one folder too deep",
+  "truth": {
+    "effect": "no-change",
+    "fault": "path-depth",
+    "game": "No path matches one the game asks for.",
+    "manager": "clean-up-and-install",
+    "why": "Drop the first folder when the paths under it are ones the game has"
+  },
+  "hazard": null,
+  "evidence": "game-alike",
+  "made": {
+    "from_sha256": "2187b600d7dc13fa6a69efbbe1af8af11676414c0151a059d2a7186c547c0bd8",
+    "changed": "Put all 110 files inside a folder called addon.",
+    "command": "magician specimens --mod <release> --out DIR",
+    "version": "0.9.1"
+  },
+  "magician": {
+    "build": "6940",
+    "new_codes": [
+      {
+        "code": "M030",
+        "severity": "warn"
+      },
+      {
+        "code": "M031",
+        "severity": "warn"
+      },
+      {
+        "code": "M073",
+        "severity": "warn"
+      }
+    ],
+    "stops_with": null,
+    "expected": "M031",
+    "agrees": true
+  },
+  "zip": {
+    "name": "extra-folder.zip",
+    "bytes": 20790785,
+    "sha256": "4ae64f602d7ccc86c987e5f7aaa7b2f6cdf478523b95594cbca3c818a5ef689a",
+    "members": ["pak17_dir.vpk"]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "schema": "deadlock-mod-specimens.made/1",
+  "id": "LoopsViscous_1.0.3/not-compiled",
+  "mod": "LoopsViscous_1.0.3",
+  "group": "broken",
+  "title": "A file under its source name",
+  "truth": {
+    "effect": "no-change",
+    "fault": "not-compiled",
+    "game": "The game asks for the compiled file and never looks at this name. It shows its own.",
+    "manager": "refuse",
+    "why": "The game can't use a file under this name, and a real source file under it would need its maker to compile it"
+  },
+  "hazard": null,
+  "evidence": "game-alike",
+  "made": {
+    "from_sha256": "feea88a21de7c09e1dd6ee7c7be2ffee60d0e0de1537317e2622a4404d6f6372",
+    "changed": "Renamed models/abilities/viscous_cube.vmdl_c to models/abilities/viscous_cube.vmdl.",
+    "command": "magician specimens --mod <release> --out DIR",
+    "version": "0.9.1"
+  },
+  "magician": {
+    "build": "6940",
+    "new_codes": [
+      {
+        "code": "M010",
+        "severity": "error"
+      },
+      {
+        "code": "M031",
+        "severity": "warn"
+      }
+    ],
+    "stops_with": null,
+    "expected": "M010",
+    "agrees": true
+  },
+  "zip": {
+    "name": "not-compiled.zip",
+    "bytes": 66851666,
+    "sha256": "ee0ce5b7160b61595aa878e8984a0c5e557bbde84e1cdf5467635a81303d4644",
+    "members": ["pak20_dir.vpk"]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "schema": "deadlock-mod-specimens.made/1",
+  "id": "LashGhostGauntlet_1.0.1/old-outline-name",
+  "mod": "LashGhostGauntlet_1.0.1",
+  "group": "broken",
+  "title": "A material that worked before build 6909",
+  "truth": {
+    "effect": "looks-wrong",
+    "fault": "outdated-material",
+    "game": "The game no longer reads the old name, and uses its own near-black. The rest of the material still works.",
+    "manager": "install-with-warning",
+    "why": "It is still worth wearing. Say that an update broke a colour, and look for a newer version"
+  },
+  "hazard": null,
+  "evidence": "game-alike",
+  "made": {
+    "from_sha256": "f20b77ecd8b7953a004bd398ca76e8712e84d410c48c59ca092ec750f371d6e8",
+    "changed": "In models/heroes_wip/lash/materials/lash_glove.vmat_c, gave the outline's colour the name it had before build 6909: g_vSolidOutlineTint, now g_vSolidOutlineTint1.",
+    "command": "magician specimens --mod <release> --out DIR",
+    "version": "0.9.1"
+  },
+  "magician": {
+    "build": "6940",
+    "new_codes": [
+      {
+        "code": "M150",
+        "severity": "warn"
+      }
+    ],
+    "stops_with": null,
+    "expected": "M150",
+    "agrees": true
+  },
+  "zip": {
+    "name": "old-outline-name.zip",
+    "bytes": 8408047,
+    "sha256": "66fcbf7e3e4a3032e40ea1c77e9950756f05e407dff0862585d9de56b94dc158",
+    "members": ["pak09_dir.vpk"]
+  }
+}

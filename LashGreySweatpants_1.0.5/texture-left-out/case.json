@@ -1,0 +1,40 @@
+{
+  "schema": "deadlock-mod-specimens.made/1",
+  "id": "LashGreySweatpants_1.0.5/texture-left-out",
+  "mod": "LashGreySweatpants_1.0.5",
+  "group": "broken",
+  "title": "A material whose texture was left out",
+  "truth": {
+    "effect": "looks-wrong",
+    "fault": "file-left-out",
+    "game": "The material loads and its texture does not.",
+    "manager": "refuse",
+    "why": "A piece is missing, and only the maker has it"
+  },
+  "hazard": null,
+  "evidence": "game-alike",
+  "made": {
+    "from_sha256": "fe7b0739d15dae7598e3183f85533dfc0d565eeaa0170a3e0b014bf793250343",
+    "changed": "Took out materials/lash_sweats_spectral/construct_wire_png_924dab9c.vtex_c, which materials/particle/cables/lash_cable_material.vmat_c and 1 more ask for.",
+    "command": "magician specimens --mod <release> --out DIR",
+    "version": "0.9.1"
+  },
+  "magician": {
+    "build": "6940",
+    "new_codes": [
+      {
+        "code": "M030",
+        "severity": "error"
+      }
+    ],
+    "stops_with": null,
+    "expected": "M030",
+    "agrees": true
+  },
+  "zip": {
+    "name": "texture-left-out.zip",
+    "bytes": 57049435,
+    "sha256": "267b7f2b12141e2bc8332b42ae87b42a7fd6047d56044635b1d6e8559db64cf5",
+    "members": ["pak10_dir.vpk"]
+  }
+}

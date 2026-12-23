@@ -1,0 +1,40 @@
+{
+  "schema": "deadlock-mod-specimens.made/1",
+  "id": "MaidLash_N7-Grand-Service_1.0.5/wrong-checksum",
+  "mod": "MaidLash_N7-Grand-Service_1.0.5",
+  "group": "looks-broken",
+  "title": "A checksum that does not match",
+  "truth": {
+    "effect": "as-made",
+    "fault": "checksum",
+    "game": "The game does not check it.",
+    "manager": "install-with-warning",
+    "why": "It works as it is. A checksum that is off can also mean a damaged download, so compare it with the source when you can"
+  },
+  "hazard": null,
+  "evidence": "game-alike",
+  "made": {
+    "from_sha256": "48898e633a368c6edde7b9bcc5e20f6bcdcfa4f2c72d2945b77cefd1f313a1ae",
+    "changed": "Changed the checksum the pak's list states for models/heroes_wip/lash/lash.vmdl_c. The file is untouched.",
+    "command": "magician specimens --mod <release> --out DIR",
+    "version": "0.9.1"
+  },
+  "magician": {
+    "build": "6940",
+    "new_codes": [
+      {
+        "code": "M020",
+        "severity": "warn"
+      }
+    ],
+    "stops_with": null,
+    "expected": "M020",
+    "agrees": true
+  },
+  "zip": {
+    "name": "wrong-checksum.zip",
+    "bytes": 111241015,
+    "sha256": "c863d0d00d7ebb3791191563c48433fbe82a29fefbe929ee41e645eff921cd4c",
+    "members": ["pak10_dir.vpk"]
+  }
+}

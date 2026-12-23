@@ -1,0 +1,35 @@
+{
+  "schema": "deadlock-mod-specimens.made/1",
+  "id": "LashGreySweatpants_1.0.5/path-that-climbs-out",
+  "mod": "LashGreySweatpants_1.0.5",
+  "group": "archives",
+  "title": "A zip entry that climbs out of its folder",
+  "truth": {
+    "effect": "as-made",
+    "fault": "unsafe-path",
+    "game": "The game only ever sees the pak, which is a normal one.",
+    "manager": "refuse",
+    "why": "No tool writes such a name by accident. A tool that follows it writes a file wherever the zip says"
+  },
+  "hazard": null,
+  "evidence": "format",
+  "made": {
+    "from_sha256": "fe7b0739d15dae7598e3183f85533dfc0d565eeaa0170a3e0b014bf793250343",
+    "changed": "Added a text file named ../../specimen-outside.txt.",
+    "command": "magician specimens --mod <release> --out DIR",
+    "version": "0.9.1"
+  },
+  "magician": {
+    "build": "6940",
+    "new_codes": [],
+    "stops_with": null,
+    "expected": null,
+    "agrees": true
+  },
+  "zip": {
+    "name": "path-that-climbs-out.zip",
+    "bytes": 57095442,
+    "sha256": "8e2b8a4a20227cdd7db91277143703657ce29ddebdc79a50b7521174cfb7719b",
+    "members": ["pak10_dir.vpk", "../../specimen-outside.txt"]
+  }
+}

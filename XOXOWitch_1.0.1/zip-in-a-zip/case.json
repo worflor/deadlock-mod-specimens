@@ -1,0 +1,35 @@
+{
+  "schema": "deadlock-mod-specimens.made/1",
+  "id": "XOXOWitch_1.0.1/zip-in-a-zip",
+  "mod": "XOXOWitch_1.0.1",
+  "group": "archives",
+  "title": "The mod in a zip inside the zip",
+  "truth": {
+    "effect": "as-made",
+    "fault": "zip-in-a-zip",
+    "game": "The pak is a normal one.",
+    "manager": "clean-up-and-install",
+    "why": "Open one zip further and no more, with the same limits on size as the first"
+  },
+  "hazard": null,
+  "evidence": "game-alike",
+  "made": {
+    "from_sha256": "57b358ffa2843daf995ae756b09029ea499c564f9cebf8fe0a4ca7d9473a3e9e",
+    "changed": "Put the download in a second zip.",
+    "command": "magician specimens --mod <release> --out DIR",
+    "version": "0.9.1"
+  },
+  "magician": {
+    "build": "6940",
+    "new_codes": [],
+    "stops_with": null,
+    "expected": null,
+    "agrees": true
+  },
+  "zip": {
+    "name": "zip-in-a-zip.zip",
+    "bytes": 61502486,
+    "sha256": "ab2ac36bc53762bf0b48548ebca784400af9d37b51ae35c5a86cb55ded378c95",
+    "members": ["XOXOWitch_1.0.1.zip"]
+  }
+}

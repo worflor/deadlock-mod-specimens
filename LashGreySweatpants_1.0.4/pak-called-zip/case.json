@@ -1,0 +1,35 @@
+{
+  "schema": "deadlock-mod-specimens.made/1",
+  "id": "LashGreySweatpants_1.0.4/pak-called-zip",
+  "mod": "LashGreySweatpants_1.0.4",
+  "group": "archives",
+  "title": "A pak with .zip for its extension",
+  "truth": {
+    "effect": "as-made",
+    "fault": "wrong-extension",
+    "game": "The pak is a normal one once it has its name back.",
+    "manager": "clean-up-and-install",
+    "why": "Read the first four bytes. A VPK starts 34 12 AA 55 and a zip starts PK"
+  },
+  "hazard": null,
+  "evidence": "game-alike",
+  "made": {
+    "from_sha256": "34b577ff6d3a8fb2ba6d1e3260d3c69dab6b96a68419cb4961c75a7b5f0f00fc",
+    "changed": "Gave pak10_dir.vpk the name of a zip. There is no archive.",
+    "command": "magician specimens --mod <release> --out DIR",
+    "version": "0.9.1"
+  },
+  "magician": {
+    "build": "6940",
+    "new_codes": [],
+    "stops_with": null,
+    "expected": null,
+    "agrees": true
+  },
+  "zip": {
+    "name": "pak-called-zip.zip",
+    "bytes": 48706244,
+    "sha256": "aff9f30181648e156afcb8eff17536f448a60febdc496740a99fca481d099f32",
+    "members": []
+  }
+}

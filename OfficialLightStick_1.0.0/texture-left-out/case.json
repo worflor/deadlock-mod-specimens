@@ -1,0 +1,40 @@
+{
+  "schema": "deadlock-mod-specimens.made/1",
+  "id": "OfficialLightStick_1.0.0/texture-left-out",
+  "mod": "OfficialLightStick_1.0.0",
+  "group": "broken",
+  "title": "A material whose texture was left out",
+  "truth": {
+    "effect": "looks-wrong",
+    "fault": "file-left-out",
+    "game": "The material loads and its texture does not.",
+    "manager": "refuse",
+    "why": "A piece is missing, and only the maker has it"
+  },
+  "hazard": null,
+  "evidence": "game-alike",
+  "made": {
+    "from_sha256": "2187b600d7dc13fa6a69efbbe1af8af11676414c0151a059d2a7186c547c0bd8",
+    "changed": "Took out materials/fazclair/baton/fz_baton_led_vmat_g_tcolor_654750ba.vtex_c, which materials/fazclair/baton/fz_baton_led.vmat_c asks for.",
+    "command": "magician specimens --mod <release> --out DIR",
+    "version": "0.9.1"
+  },
+  "magician": {
+    "build": "6940",
+    "new_codes": [
+      {
+        "code": "M030",
+        "severity": "error"
+      }
+    ],
+    "stops_with": null,
+    "expected": "M030",
+    "agrees": true
+  },
+  "zip": {
+    "name": "texture-left-out.zip",
+    "bytes": 20788407,
+    "sha256": "43bc765deda35ab982d741ad84409807a3d359fe996c0157f740fb8f70eca406",
+    "members": ["pak17_dir.vpk"]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "schema": "deadlock-mod-specimens.made/1",
+  "id": "OfficialLightStick_1.0.0/sprite-left-out",
+  "mod": "OfficialLightStick_1.0.0",
+  "group": "broken",
+  "title": "An effect whose picture was left out",
+  "truth": {
+    "effect": "looks-wrong",
+    "fault": "file-left-out",
+    "game": "The effect runs, and the picture it draws with does not load.",
+    "manager": "refuse",
+    "why": "A piece is missing, and only the maker has it"
+  },
+  "hazard": null,
+  "evidence": "format",
+  "made": {
+    "from_sha256": "2187b600d7dc13fa6a69efbbe1af8af11676414c0151a059d2a7186c547c0bd8",
+    "changed": "Took out materials/fazclair/fx/stick_tube.vtex_c, which particles/fazclair/muzzle_seg_0.vpcf_c and 30 more ask for.",
+    "command": "magician specimens --mod <release> --out DIR",
+    "version": "0.9.1"
+  },
+  "magician": {
+    "build": "6940",
+    "new_codes": [
+      {
+        "code": "M030",
+        "severity": "error"
+      }
+    ],
+    "stops_with": null,
+    "expected": "M030",
+    "agrees": true
+  },
+  "zip": {
+    "name": "sprite-left-out.zip",
+    "bytes": 20787212,
+    "sha256": "edc893ea67cecb0fc1c6bd7cc0bd89d4e0dcd08c9b193c0547882b9f71e55776",
+    "members": ["pak17_dir.vpk"]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schema": "deadlock-mod-specimens.made/1",
+  "id": "LashGreySweatpants_1.0.6/mac-leftovers",
+  "mod": "LashGreySweatpants_1.0.6",
+  "group": "looks-broken",
+  "title": "The extra files a Mac puts in a zip",
+  "truth": {
+    "effect": "as-made",
+    "fault": null,
+    "game": "The pak is a normal one.",
+    "manager": "install",
+    "why": "Leave out __MACOSX and every name that starts with ._ before looking for paks. A tool that doesn't will find two, and one of them is broken"
+  },
+  "hazard": null,
+  "evidence": "game-alike",
+  "made": {
+    "from_sha256": "ec1b9e65b3a1ab3d702cbd221f3ee6db36f347afbc5b19e4658df5b3fce60c72",
+    "changed": "Added the __MACOSX folder that Finder makes.",
+    "command": "magician specimens --mod <release> --out DIR",
+    "version": "0.9.1"
+  },
+  "magician": {
+    "build": "6940",
+    "new_codes": [],
+    "stops_with": null,
+    "expected": null,
+    "agrees": true
+  },
+  "zip": {
+    "name": "mac-leftovers.zip",
+    "bytes": 57093889,
+    "sha256": "8e0eb6fe608ad58e6ae4c5d4029a3b754f321d20ce4beb65c5748511bdeb080c",
+    "members": ["pak10_dir.vpk", "__MACOSX/._pak10_dir.vpk"]
+  }
+}

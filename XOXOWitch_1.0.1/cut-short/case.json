@@ -1,0 +1,35 @@
+{
+  "schema": "deadlock-mod-specimens.made/1",
+  "id": "XOXOWitch_1.0.1/cut-short",
+  "mod": "XOXOWitch_1.0.1",
+  "group": "broken",
+  "title": "A pak that was not downloaded to the end",
+  "truth": {
+    "effect": "no-change",
+    "fault": "cut-short",
+    "game": "The list says that files run past the end of the pak, so the game can't read them.",
+    "manager": "refuse",
+    "why": "The download is damaged. Fetch it again"
+  },
+  "hazard": null,
+  "evidence": "format",
+  "made": {
+    "from_sha256": "57b358ffa2843daf995ae756b09029ea499c564f9cebf8fe0a4ca7d9473a3e9e",
+    "changed": "Kept the first 36901335 of its 61502226 bytes.",
+    "command": "magician specimens --mod <release> --out DIR",
+    "version": "0.9.1"
+  },
+  "magician": {
+    "build": "6940",
+    "new_codes": [],
+    "stops_with": "bad vpk: models/heroes_wip/baba/materials/hotline_gem_color_png_af75ba81.vtex_c: 1400244 bytes at offset 36244282 run past the end of the 36901335-byte archive",
+    "expected": null,
+    "agrees": true
+  },
+  "zip": {
+    "name": "cut-short.zip",
+    "bytes": 36901459,
+    "sha256": "d27ff9664065dd32ce461ebe12cb23db3e2e815d65130f21661879b319c6e562",
+    "members": ["pak14_dir.vpk"]
+  }
+}

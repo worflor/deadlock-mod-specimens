@@ -1,0 +1,40 @@
+{
+  "schema": "deadlock-mod-specimens.made/1",
+  "id": "LashGreySweatpants_1.0.5/effect-left-out",
+  "mod": "LashGreySweatpants_1.0.5",
+  "group": "broken",
+  "title": "An effect whose other half was left out",
+  "truth": {
+    "effect": "looks-wrong",
+    "fault": "file-left-out",
+    "game": "The effect runs without the part that is missing.",
+    "manager": "refuse",
+    "why": "A piece is missing, and only the maker has it"
+  },
+  "hazard": null,
+  "evidence": "format",
+  "made": {
+    "from_sha256": "fe7b0739d15dae7598e3183f85533dfc0d565eeaa0170a3e0b014bf793250343",
+    "changed": "Took out particles/lash_grey_sweatpants/chalk_slam.vpcf_c, which particles/abilities/lash/final_strike_impact.vpcf_c asks for.",
+    "command": "magician specimens --mod <release> --out DIR",
+    "version": "0.9.1"
+  },
+  "magician": {
+    "build": "6940",
+    "new_codes": [
+      {
+        "code": "M030",
+        "severity": "error"
+      }
+    ],
+    "stops_with": null,
+    "expected": "M030",
+    "agrees": true
+  },
+  "zip": {
+    "name": "effect-left-out.zip",
+    "bytes": 57091264,
+    "sha256": "6ebf6d28ecbe15e6d03eb9217dc3a535a89b4311d0a58256b9b49d1d661ef05b",
+    "members": ["pak10_dir.vpk"]
+  }
+}

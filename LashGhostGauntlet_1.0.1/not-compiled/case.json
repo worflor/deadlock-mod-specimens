@@ -1,0 +1,44 @@
+{
+  "schema": "deadlock-mod-specimens.made/1",
+  "id": "LashGhostGauntlet_1.0.1/not-compiled",
+  "mod": "LashGhostGauntlet_1.0.1",
+  "group": "broken",
+  "title": "A file under its source name",
+  "truth": {
+    "effect": "no-change",
+    "fault": "not-compiled",
+    "game": "The game asks for the compiled file and never looks at this name. It shows its own.",
+    "manager": "refuse",
+    "why": "The game can't use a file under this name, and a real source file under it would need its maker to compile it"
+  },
+  "hazard": null,
+  "evidence": "game-alike",
+  "made": {
+    "from_sha256": "f20b77ecd8b7953a004bd398ca76e8712e84d410c48c59ca092ec750f371d6e8",
+    "changed": "Renamed models/heroes_wip/lash/materials/lash_glove.vmat_c to models/heroes_wip/lash/materials/lash_glove.vmat.",
+    "command": "magician specimens --mod <release> --out DIR",
+    "version": "0.9.1"
+  },
+  "magician": {
+    "build": "6940",
+    "new_codes": [
+      {
+        "code": "M010",
+        "severity": "error"
+      },
+      {
+        "code": "M031",
+        "severity": "warn"
+      }
+    ],
+    "stops_with": null,
+    "expected": "M010",
+    "agrees": true
+  },
+  "zip": {
+    "name": "not-compiled.zip",
+    "bytes": 8406909,
+    "sha256": "6461f8a9e1ccc162fa95a130344754bdb63a58fb83c695de9d6fbcfd0b8af3c6",
+    "members": ["pak09_dir.vpk"]
+  }
+}

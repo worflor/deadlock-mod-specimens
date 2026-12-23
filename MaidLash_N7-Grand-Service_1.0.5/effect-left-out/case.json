@@ -1,0 +1,44 @@
+{
+  "schema": "deadlock-mod-specimens.made/1",
+  "id": "MaidLash_N7-Grand-Service_1.0.5/effect-left-out",
+  "mod": "MaidLash_N7-Grand-Service_1.0.5",
+  "group": "broken",
+  "title": "An effect whose other half was left out",
+  "truth": {
+    "effect": "looks-wrong",
+    "fault": "file-left-out",
+    "game": "The effect runs without the part that is missing.",
+    "manager": "refuse",
+    "why": "A piece is missing, and only the maker has it"
+  },
+  "hazard": null,
+  "evidence": "format",
+  "made": {
+    "from_sha256": "48898e633a368c6edde7b9bcc5e20f6bcdcfa4f2c72d2945b77cefd1f313a1ae",
+    "changed": "Took out particles/maid_lash/death_slam_cloche.vpcf_c, which particles/abilities/lash/final_strike_impact.vpcf_c asks for.",
+    "command": "magician specimens --mod <release> --out DIR",
+    "version": "0.9.1"
+  },
+  "magician": {
+    "build": "6940",
+    "new_codes": [
+      {
+        "code": "M030",
+        "severity": "error"
+      },
+      {
+        "code": "M031",
+        "severity": "warn"
+      }
+    ],
+    "stops_with": null,
+    "expected": "M030",
+    "agrees": true
+  },
+  "zip": {
+    "name": "effect-left-out.zip",
+    "bytes": 111237684,
+    "sha256": "96b5d6a917b7619f8e77203db5d0fa27b7f71e936fe8e0f0c3e36a393d9e19e0",
+    "members": ["pak10_dir.vpk"]
+  }
+}
