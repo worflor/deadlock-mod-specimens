@@ -12,7 +12,11 @@
     "why": "It ends the match for the player"
   },
   "hazard": "Expected to crash the game the first time the effect plays, for a player with the mod. Do not install it",
-  "evidence": "game-alike",
+  "evidence": {
+    "kind": "game-alike",
+    "build": null,
+    "how": "seen in game with another mod that had the same done to it."
+  },
   "made": {
     "from_sha256": "466dde60c6a6655f95c54c5d149f52fb83d84847a81e0ac3fee67ab07eae5a6f",
     "changed": "In particles/abilities/priest/priest_flashbang_burnaura.vpcf_c, moved C_OP_ConstrainDistance from m_Constraints to m_Operators.",
@@ -20,7 +24,7 @@
     "version": "0.9.1"
   },
   "magician": {
-    "build": "6940",
+    "build": "6942",
     "new_codes": [
       {
         "code": "M083",
@@ -33,8 +37,8 @@
   },
   "zip": {
     "name": "function-in-the-wrong-list.zip",
-    "bytes": 115652286,
-    "sha256": "0ea08abd1ee7a6e1f1a14ed9b2eacdb0e13fcdba1480152dab14f6c06672fb1c",
+    "bytes": 115653012,
+    "sha256": "24e0d3804d5684422acfce55e113589044a14641dd8f508d225b2b3fd12b10fc",
     "members": ["pak16_dir.vpk"]
   }
 }

@@ -5,14 +5,18 @@
   "group": "broken",
   "title": "Capital letters in a path",
   "truth": {
-    "effect": "no-change",
+    "effect": "partly",
     "fault": "path-case",
-    "game": "The game looks paths up in lowercase and never finds this one. It shows its own file there.",
+    "game": "The game looks paths up in lowercase and never finds this one. It shows its own file there, and the rest of the mod works.",
     "manager": "clean-up-and-install",
     "why": "Lowercase every path in the pak and it works"
   },
   "hazard": null,
-  "evidence": "game-alike",
+  "evidence": {
+    "kind": "game-alike",
+    "build": null,
+    "how": "seen in game with another mod that had the same done to it."
+  },
   "made": {
     "from_sha256": "48898e633a368c6edde7b9bcc5e20f6bcdcfa4f2c72d2945b77cefd1f313a1ae",
     "changed": "Renamed models/heroes_wip/lash/lash.vmdl_c to models/heroes_wip/lash/Lash.vmdl_c.",
@@ -20,7 +24,7 @@
     "version": "0.9.1"
   },
   "magician": {
-    "build": "6940",
+    "build": "6942",
     "new_codes": [
       {
         "code": "M001",

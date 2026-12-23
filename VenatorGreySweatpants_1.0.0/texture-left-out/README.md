@@ -6,6 +6,6 @@
 
 **A mod manager should:** refuse. A piece is missing, and only the maker has it.
 
-**How we know:** seen in game with another mod that had the same done to it.
+**How we know:** these files were put in the game on build 6942. The skin shows. Pieces of both see-through guns are gone, where the missing picture was what filled them. The game's log says the file was not found.
 
 **What Magician says:** It says M030.

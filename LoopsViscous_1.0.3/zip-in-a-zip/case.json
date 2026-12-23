@@ -12,7 +12,11 @@
     "why": "Open one zip further and no more, with the same limits on size as the first"
   },
   "hazard": null,
-  "evidence": "game-alike",
+  "evidence": {
+    "kind": "game-alike",
+    "build": null,
+    "how": "seen in game with another mod that had the same done to it."
+  },
   "made": {
     "from_sha256": "feea88a21de7c09e1dd6ee7c7be2ffee60d0e0de1537317e2622a4404d6f6372",
     "changed": "Put the download in a second zip.",
@@ -20,7 +24,7 @@
     "version": "0.9.1"
   },
   "magician": {
-    "build": "6940",
+    "build": "6942",
     "new_codes": [],
     "stops_with": null,
     "expected": null,

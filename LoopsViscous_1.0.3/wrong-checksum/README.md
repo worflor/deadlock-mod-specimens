@@ -6,6 +6,6 @@
 
 **A mod manager should:** install with a warning. It works as it is. A checksum that is off can also mean a damaged download, so compare it with the source when you can.
 
-**How we know:** seen in game with another mod that had the same done to it.
+**How we know:** these files were put in the game on build 6942. The skin shows and plays exactly as the released one does.
 
 **What Magician says:** It says M020.

@@ -6,6 +6,6 @@
 
 **A mod manager should:** clean up and install. Drop the first folder when the paths under it are ones the game has.
 
-**How we know:** seen in game with another mod that had the same done to it.
+**How we know:** these files were put in the game on build 6942. Viscous is his own green self. Nothing of the skin shows, his portrait included.
 
 **What Magician says:** It says M031.

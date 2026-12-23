@@ -2,7 +2,7 @@
 
 **What was done to it:** Renamed models/abilities/viscous_cube.vmdl_c to models/abilities/viscous_cube.vmdl.
 
-**In game:** the game looks as if the mod were not there. The game asks for the compiled file and never looks at this name. It shows its own.
+**In game:** one of two mods shows, or part of one. The game asks for the compiled file and never looks at this name. It shows its own there, and the rest of the mod works.
 
 **A mod manager should:** refuse. The game can't use a file under this name, and a real source file under it would need its maker to compile it.
 

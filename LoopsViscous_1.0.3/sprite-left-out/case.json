@@ -12,7 +12,11 @@
     "why": "A piece is missing, and only the maker has it"
   },
   "hazard": null,
-  "evidence": "format",
+  "evidence": {
+    "kind": "format",
+    "build": null,
+    "how": "it follows from how the files work."
+  },
   "made": {
     "from_sha256": "feea88a21de7c09e1dd6ee7c7be2ffee60d0e0de1537317e2622a4404d6f6372",
     "changed": "Took out materials/loops_viscous/fx/milk_drop_sprite.vtex_c, which particles/abilities/viscous/goo_grenade_explode_bits.vpcf_c and 2 more ask for.",
@@ -20,7 +24,7 @@
     "version": "0.9.1"
   },
   "magician": {
-    "build": "6940",
+    "build": "6942",
     "new_codes": [
       {
         "code": "M030",

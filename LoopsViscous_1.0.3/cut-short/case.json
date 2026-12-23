@@ -12,7 +12,11 @@
     "why": "The download is damaged. Fetch it again"
   },
   "hazard": null,
-  "evidence": "format",
+  "evidence": {
+    "kind": "format",
+    "build": null,
+    "how": "it follows from how the files work."
+  },
   "made": {
     "from_sha256": "feea88a21de7c09e1dd6ee7c7be2ffee60d0e0de1537317e2622a4404d6f6372",
     "changed": "Kept the first 40110921 of its 66851536 bytes.",
@@ -20,7 +24,7 @@
     "version": "0.9.1"
   },
   "magician": {
-    "build": "6940",
+    "build": "6942",
     "new_codes": [],
     "stops_with": "bad vpk: models/heroes_staging/viscous/materials/loops_kit_color_png_be19d204.vtex_c: 5594548 bytes at offset 36365672 run past the end of the 40110921-byte archive",
     "expected": null,

@@ -5,14 +5,18 @@
   "group": "broken",
   "title": "A file under its source name",
   "truth": {
-    "effect": "no-change",
+    "effect": "partly",
     "fault": "not-compiled",
-    "game": "The game asks for the compiled file and never looks at this name. It shows its own.",
+    "game": "The game asks for the compiled file and never looks at this name. It shows its own there, and the rest of the mod works.",
     "manager": "refuse",
     "why": "The game can't use a file under this name, and a real source file under it would need its maker to compile it"
   },
   "hazard": null,
-  "evidence": "game-alike",
+  "evidence": {
+    "kind": "game-alike",
+    "build": null,
+    "how": "seen in game with another mod that had the same done to it."
+  },
   "made": {
     "from_sha256": "466dde60c6a6655f95c54c5d149f52fb83d84847a81e0ac3fee67ab07eae5a6f",
     "changed": "Renamed models/heroes_wip/priest/priest.vmdl_c to models/heroes_wip/priest/priest.vmdl.",
@@ -20,7 +24,7 @@
     "version": "0.9.1"
   },
   "magician": {
-    "build": "6940",
+    "build": "6942",
     "new_codes": [
       {
         "code": "M010",

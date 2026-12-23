@@ -12,7 +12,11 @@
     "why": "It ends the match for the player"
   },
   "hazard": "Expected to crash the game the first time the effect plays, for a player with the mod. Do not install it",
-  "evidence": "game-alike",
+  "evidence": {
+    "kind": "game-alike",
+    "build": null,
+    "how": "seen in game with another mod that had the same done to it."
+  },
   "made": {
     "from_sha256": "feea88a21de7c09e1dd6ee7c7be2ffee60d0e0de1537317e2622a4404d6f6372",
     "changed": "In particles/abilities/viscous/goo_grenade_explode_aoe.vpcf_c, moved C_OP_ConstrainDistance from m_Constraints to m_Operators.",
@@ -20,7 +24,7 @@
     "version": "0.9.1"
   },
   "magician": {
-    "build": "6940",
+    "build": "6942",
     "new_codes": [
       {
         "code": "M083",
@@ -33,8 +37,8 @@
   },
   "zip": {
     "name": "function-in-the-wrong-list.zip",
-    "bytes": 66857477,
-    "sha256": "82bb5ff76b67395d674823ae67f4e8b240723625eff113fee9b3c1900ff50288",
+    "bytes": 66857878,
+    "sha256": "cf2ceee84c7c61c96a63ca32fff2428a35e0521418ee6ae5d4fd611ffd3b58f8",
     "members": ["pak20_dir.vpk"]
   }
 }

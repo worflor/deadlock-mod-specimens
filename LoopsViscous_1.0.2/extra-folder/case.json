@@ -12,7 +12,11 @@
     "why": "Drop the first folder when the paths under it are ones the game has"
   },
   "hazard": null,
-  "evidence": "game-alike",
+  "evidence": {
+    "kind": "game-alike",
+    "build": null,
+    "how": "seen in game with another mod that had the same done to it."
+  },
   "made": {
     "from_sha256": "dc073e84a3a0f60340b7ab8f3da5035654854073fbc9d663807b6f787377c72b",
     "changed": "Put all 468 files inside a folder called addon.",
@@ -20,7 +24,7 @@
     "version": "0.9.1"
   },
   "magician": {
-    "build": "6940",
+    "build": "6942",
     "new_codes": [
       {
         "code": "M030",

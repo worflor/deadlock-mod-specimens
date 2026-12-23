@@ -12,7 +12,11 @@
     "why": "Give it a free number and it works"
   },
   "hazard": null,
-  "evidence": "format",
+  "evidence": {
+    "kind": "format",
+    "build": null,
+    "how": "it follows from how the files work."
+  },
   "made": {
     "from_sha256": "34b577ff6d3a8fb2ba6d1e3260d3c69dab6b96a68419cb4961c75a7b5f0f00fc",
     "changed": "Renamed pak10_dir.vpk to lashgreysweatpants.vpk.",
@@ -20,7 +24,7 @@
     "version": "0.9.1"
   },
   "magician": {
-    "build": "6940",
+    "build": "6942",
     "new_codes": [
       {
         "code": "M050",

@@ -12,7 +12,11 @@
     "why": "A piece is missing, and only the maker has it"
   },
   "hazard": null,
-  "evidence": "game-alike",
+  "evidence": {
+    "kind": "game-alike",
+    "build": null,
+    "how": "seen in game with another mod that had the same done to it."
+  },
   "made": {
     "from_sha256": "98d7e8938caf6b93457cd43a9bcc0a8e29901217b6b172d16f32f832af301150",
     "changed": "Took out materials/lash_sweats_spectral/construct_wire_png_924dab9c.vtex_c, which materials/particle/cables/lash_cable_material.vmat_c and 1 more ask for.",
@@ -20,7 +24,7 @@
     "version": "0.9.1"
   },
   "magician": {
-    "build": "6940",
+    "build": "6942",
     "new_codes": [
       {
         "code": "M030",

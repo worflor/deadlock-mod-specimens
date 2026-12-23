@@ -12,7 +12,11 @@
     "why": "Take the pak, never run or unpack the program, and tell the player that it was there. A Deadlock mod has no use for one"
   },
   "hazard": null,
-  "evidence": "format",
+  "evidence": {
+    "kind": "format",
+    "build": null,
+    "how": "it follows from how the files work."
+  },
   "made": {
     "from_sha256": "106aaa7ca18601fd682e5dc3c23643cd417875d61dc294dd325d8297d35e4bf5",
     "changed": "Added a text file named Install.exe. It is not a program.",
@@ -20,7 +24,7 @@
     "version": "0.9.1"
   },
   "magician": {
-    "build": "6940",
+    "build": "6942",
     "new_codes": [],
     "stops_with": null,
     "expected": null,

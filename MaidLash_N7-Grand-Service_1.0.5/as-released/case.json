@@ -12,7 +12,11 @@
     "why": "It is the working mod that every other case here is made from"
   },
   "hazard": null,
-  "evidence": "game",
+  "evidence": {
+    "kind": "game",
+    "build": null,
+    "how": "this release was worn in game before it went out."
+  },
   "made": {
     "from_sha256": "48898e633a368c6edde7b9bcc5e20f6bcdcfa4f2c72d2945b77cefd1f313a1ae",
     "changed": "Nothing.",
@@ -20,7 +24,7 @@
     "version": "0.9.1"
   },
   "magician": {
-    "build": "6940",
+    "build": "6942",
     "new_codes": [],
     "stops_with": null,
     "expected": null,

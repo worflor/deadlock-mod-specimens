@@ -12,7 +12,11 @@
     "why": "The download is damaged. Fetch it again"
   },
   "hazard": null,
-  "evidence": "format",
+  "evidence": {
+    "kind": "format",
+    "build": null,
+    "how": "it follows from how the files work."
+  },
   "made": {
     "from_sha256": "106aaa7ca18601fd682e5dc3c23643cd417875d61dc294dd325d8297d35e4bf5",
     "changed": "Kept the first 5044062 of its 8406771 bytes.",
@@ -20,7 +24,7 @@
     "version": "0.9.1"
   },
   "magician": {
-    "build": "6940",
+    "build": "6942",
     "new_codes": [],
     "stops_with": "bad vpk: materials/lash_ghost_gauntlet/ghost_glove_color_png_50c75f96.vtex_c: 5594548 bytes at offset 5667 run past the end of the 5044062-byte archive",
     "expected": null,

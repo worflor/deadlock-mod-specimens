@@ -12,7 +12,11 @@
     "why": "It is the working mod that every other case here is made from"
   },
   "hazard": null,
-  "evidence": "game",
+  "evidence": {
+    "kind": "game",
+    "build": "6942",
+    "how": "these files were put in the game on build 6942. The witch with her pink flip phone beside her, from four sides and casting. As it was made."
+  },
   "made": {
     "from_sha256": "57b358ffa2843daf995ae756b09029ea499c564f9cebf8fe0a4ca7d9473a3e9e",
     "changed": "Nothing.",
@@ -20,7 +24,7 @@
     "version": "0.9.1"
   },
   "magician": {
-    "build": "6940",
+    "build": "6942",
     "new_codes": [],
     "stops_with": null,
     "expected": null,

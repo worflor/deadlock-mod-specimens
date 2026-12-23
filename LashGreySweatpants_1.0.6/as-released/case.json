@@ -12,7 +12,11 @@
     "why": "It is the working mod that every other case here is made from"
   },
   "hazard": null,
-  "evidence": "game",
+  "evidence": {
+    "kind": "game",
+    "build": "6942",
+    "how": "these files were put in the game on build 6942. Lash in his sweatpants, the glass gauntlet on his fist, from four sides and throwing punches. As it was made."
+  },
   "made": {
     "from_sha256": "ec1b9e65b3a1ab3d702cbd221f3ee6db36f347afbc5b19e4658df5b3fce60c72",
     "changed": "Nothing.",
@@ -20,7 +24,7 @@
     "version": "0.9.1"
   },
   "magician": {
-    "build": "6940",
+    "build": "6942",
     "new_codes": [],
     "stops_with": null,
     "expected": null,

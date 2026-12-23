@@ -2,7 +2,7 @@
 
 **What was done to it:** Took out materials/maid_lash/fx/cloche_flash.vmat_c, which models/maid_lash_props/cloche_dome.vmdl_c asks for.
 
-**In game:** something is drawn or heard, and it is wrong. The model loads and one of its materials does not.
+**In game:** something is drawn or heard, and it is wrong. The model loads and one of its materials does not. Everything it covered is bright red.
 
 **A mod manager should:** refuse. A piece is missing, and only the maker has it.
 

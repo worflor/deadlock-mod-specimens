@@ -12,7 +12,11 @@
     "why": "A piece is missing, and only the maker has it"
   },
   "hazard": null,
-  "evidence": "game-alike",
+  "evidence": {
+    "kind": "game-alike",
+    "build": null,
+    "how": "seen in game with another mod that had the same done to it."
+  },
   "made": {
     "from_sha256": "dc073e84a3a0f60340b7ab8f3da5035654854073fbc9d663807b6f787377c72b",
     "changed": "Took out materials/loops_viscous/fx/milk_fx_normal_png_cbf710f7.vtex_c, which materials/particle/abilities/viscous/viscous_base_projectile.vmat_c and 3 more ask for.",
@@ -20,7 +24,7 @@
     "version": "0.9.1"
   },
   "magician": {
-    "build": "6940",
+    "build": "6942",
     "new_codes": [
       {
         "code": "M030",

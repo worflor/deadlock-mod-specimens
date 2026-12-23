@@ -1,6 +1,6 @@
 # Deadlock mod specimens
 
-Real Deadlock skins by woflo, each broken on purpose in every way that `magician specimens` finds room for, with labels. They are for people who write mod managers, editors and compatibility tools. 308 cases from 25 releases, labelled for build 6940.
+Real Deadlock skins by woflo, each broken on purpose in every way that `magician specimens` finds room for, with labels. They are for people who write mod managers, editors and compatibility tools. 305 cases from 25 releases, labelled for build 6942.
 
 Each folder is one case: `case.json` for programs, `README.md` for people. Both say what was done to the mod, what the game does with it and what a mod manager should do. `index.json` lists them all.
 
@@ -31,7 +31,7 @@ magician specimens --mod <release.zip> --out DIR
 | An effect whose picture was left out | `sprite-left-out` | refuse | 7 |
 | An effect whose other half was left out | `effect-left-out` | refuse | 11 |
 | A sound event whose sound was left out | `sound-left-out` | refuse | 5 |
-| A material that worked before build 6909 | `old-outline-name` | install with a warning | 12 |
+| A material that worked before build 6909 | `old-outline-name` | install with a warning | 9 |
 | A sound event file with half its events missing | `events-left-out` | install with a warning | 5 |
 | A particle effect that crashes the game | `function-in-the-wrong-list` | refuse | 7 |
 | A file under its source name | `not-compiled` | refuse | 14 |

@@ -5,14 +5,18 @@
   "group": "broken",
   "title": "Capital letters in a path",
   "truth": {
-    "effect": "no-change",
+    "effect": "partly",
     "fault": "path-case",
-    "game": "The game looks paths up in lowercase and never finds this one. It shows its own file there.",
+    "game": "The game looks paths up in lowercase and never finds this one. It shows its own file there, and the rest of the mod works.",
     "manager": "clean-up-and-install",
     "why": "Lowercase every path in the pak and it works"
   },
   "hazard": null,
-  "evidence": "game-alike",
+  "evidence": {
+    "kind": "game",
+    "build": "6942",
+    "how": "these files were put in the game on build 6942. Lash is in his own clothes with his own gauntlet, and still stands with his hand on his hip, which is the skin's pose. The model is lost and the rest of the skin is not."
+  },
   "made": {
     "from_sha256": "ec1b9e65b3a1ab3d702cbd221f3ee6db36f347afbc5b19e4658df5b3fce60c72",
     "changed": "Renamed models/heroes_wip/lash/lash.vmdl_c to models/heroes_wip/lash/Lash.vmdl_c.",
@@ -20,7 +24,7 @@
     "version": "0.9.1"
   },
   "magician": {
-    "build": "6940",
+    "build": "6942",
     "new_codes": [
       {
         "code": "M001",

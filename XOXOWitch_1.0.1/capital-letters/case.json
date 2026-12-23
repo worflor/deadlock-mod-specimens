@@ -5,14 +5,18 @@
   "group": "broken",
   "title": "Capital letters in a path",
   "truth": {
-    "effect": "no-change",
+    "effect": "partly",
     "fault": "path-case",
-    "game": "The game looks paths up in lowercase and never finds this one. It shows its own file there.",
+    "game": "The game looks paths up in lowercase and never finds this one. It shows its own file there, and the rest of the mod works.",
     "manager": "clean-up-and-install",
     "why": "Lowercase every path in the pak and it works"
   },
   "hazard": null,
-  "evidence": "game-alike",
+  "evidence": {
+    "kind": "game-alike",
+    "build": null,
+    "how": "seen in game with another mod that had the same done to it."
+  },
   "made": {
     "from_sha256": "57b358ffa2843daf995ae756b09029ea499c564f9cebf8fe0a4ca7d9473a3e9e",
     "changed": "Renamed models/heroes_wip/baba/baba.vmdl_c to models/heroes_wip/baba/Baba.vmdl_c.",
@@ -20,7 +24,7 @@
     "version": "0.9.1"
   },
   "magician": {
-    "build": "6940",
+    "build": "6942",
     "new_codes": [
       {
         "code": "M001",

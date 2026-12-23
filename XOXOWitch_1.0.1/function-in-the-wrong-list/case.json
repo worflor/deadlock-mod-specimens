@@ -12,7 +12,11 @@
     "why": "It ends the match for the player"
   },
   "hazard": "Expected to crash the game the first time the effect plays, for a player with the mod. Do not install it",
-  "evidence": "game-alike",
+  "evidence": {
+    "kind": "game-alike",
+    "build": null,
+    "how": "seen in game with another mod that had the same done to it."
+  },
   "made": {
     "from_sha256": "57b358ffa2843daf995ae756b09029ea499c564f9cebf8fe0a4ca7d9473a3e9e",
     "changed": "In particles/weapon_fx/baba/baba_muzzle_flash_charged_magic.vpcf_c, moved C_OP_ConstrainDistance from m_Constraints to m_Operators.",
@@ -20,7 +24,7 @@
     "version": "0.9.1"
   },
   "magician": {
-    "build": "6940",
+    "build": "6942",
     "new_codes": [
       {
         "code": "M083",
@@ -33,8 +37,8 @@
   },
   "zip": {
     "name": "function-in-the-wrong-list.zip",
-    "bytes": 61518321,
-    "sha256": "32d30d80c0918e4c8c7f86604c4ad4530962c5d3e392ebed73e5e673d55f6788",
+    "bytes": 61519878,
+    "sha256": "d624e2a574104cc9050c5594ca15c2156f45c898b3c24ec08add8b27a5138f58",
     "members": ["pak14_dir.vpk"]
   }
 }

@@ -12,7 +12,11 @@
     "why": "The download is damaged. Fetch it again"
   },
   "hazard": null,
-  "evidence": "format",
+  "evidence": {
+    "kind": "format",
+    "build": null,
+    "how": "it follows from how the files work."
+  },
   "made": {
     "from_sha256": "98d7e8938caf6b93457cd43a9bcc0a8e29901217b6b172d16f32f832af301150",
     "changed": "Kept the first 28898058 of its 48163432 bytes.",
@@ -20,7 +24,7 @@
     "version": "0.9.1"
   },
   "magician": {
-    "build": "6940",
+    "build": "6942",
     "new_codes": [],
     "stops_with": "bad vpk: materials/lash_grey_sweatpants/warmups_normal_png_9cc20cc3.vtex_c: 5594628 bytes at offset 28592288 run past the end of the 28898058-byte archive",
     "expected": null,

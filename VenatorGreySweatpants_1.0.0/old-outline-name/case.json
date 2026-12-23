@@ -7,20 +7,24 @@
   "truth": {
     "effect": "looks-wrong",
     "fault": "outdated-material",
-    "game": "The game no longer reads the old name, and uses its own near-black. The rest of the material still works.",
+    "game": "The game no longer reads the old name, and draws the outlines in its own near-black. The rest of the mod still works.",
     "manager": "install-with-warning",
     "why": "It is still worth wearing. Say that an update broke a colour, and look for a newer version"
   },
   "hazard": null,
-  "evidence": "game-alike",
+  "evidence": {
+    "kind": "game",
+    "build": "6942",
+    "how": "these files were put in the game on build 6942. The skin shows, and at a glance nothing is different. Up close, the thin dark red lines on his skin have gone near-black."
+  },
   "made": {
     "from_sha256": "466dde60c6a6655f95c54c5d149f52fb83d84847a81e0ac3fee67ab07eae5a6f",
-    "changed": "In materials/venator_grey_sweatpants/sweatpants_hardware.vmat_c, gave the outline's colour the name it had before build 6909: g_vSolidOutlineTint, now g_vSolidOutlineTint1.",
+    "changed": "In 7 materials, materials/venator_grey_sweatpants/sweatpants_hardware.vmat_c the first, gave the outline's colour the name it had before build 6909: g_vSolidOutlineTint, now g_vSolidOutlineTint1.",
     "command": "magician specimens --mod <release> --out DIR",
     "version": "0.9.1"
   },
   "magician": {
-    "build": "6940",
+    "build": "6942",
     "new_codes": [
       {
         "code": "M150",
@@ -33,8 +37,8 @@
   },
   "zip": {
     "name": "old-outline-name.zip",
-    "bytes": 115647398,
-    "sha256": "c01cb7218bfc81971e9cd3fdce1fbbf63ad1e93c363fb90962b06698bb7fb4ec",
+    "bytes": 115653270,
+    "sha256": "df99067eaf0ab47481c33bad18b3169dc627ee0b74da0d0f9f022e8eba97f3f5",
     "members": ["pak16_dir.vpk"]
   }
 }

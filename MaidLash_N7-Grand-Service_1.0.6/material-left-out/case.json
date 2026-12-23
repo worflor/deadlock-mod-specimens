@@ -7,12 +7,16 @@
   "truth": {
     "effect": "looks-wrong",
     "fault": "file-left-out",
-    "game": "The model loads and one of its materials does not.",
+    "game": "The model loads and one of its materials does not. Everything it covered is bright red.",
     "manager": "refuse",
     "why": "A piece is missing, and only the maker has it"
   },
   "hazard": null,
-  "evidence": "format",
+  "evidence": {
+    "kind": "format",
+    "build": null,
+    "how": "it follows from how the files work."
+  },
   "made": {
     "from_sha256": "da27032986a79ed54e6b0f10a3bed833a647116b816bd2405413e6cc42e1257f",
     "changed": "Took out materials/maid_lash/fx/cloche_flash.vmat_c, which models/maid_lash_props/cloche_dome.vmdl_c asks for.",
@@ -20,7 +24,7 @@
     "version": "0.9.1"
   },
   "magician": {
-    "build": "6940",
+    "build": "6942",
     "new_codes": [
       {
         "code": "M030",

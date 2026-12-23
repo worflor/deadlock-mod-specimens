@@ -12,7 +12,11 @@
     "why": "It ends the match for the player"
   },
   "hazard": "Expected to crash the game the first time the effect plays, for a player with the mod. Do not install it",
-  "evidence": "game-alike",
+  "evidence": {
+    "kind": "game-alike",
+    "build": null,
+    "how": "seen in game with another mod that had the same done to it."
+  },
   "made": {
     "from_sha256": "3c465d185bf3d3b3739252dd12036f749aacab040297d3df36a107ed041b66f8",
     "changed": "In particles/abilities/lash/lash_final_strike_cast_cable.vpcf_c, moved C_OP_RopeSpringConstraint from m_Constraints to m_Operators.",
@@ -20,7 +24,7 @@
     "version": "0.9.1"
   },
   "magician": {
-    "build": "6940",
+    "build": "6942",
     "new_codes": [
       {
         "code": "M083",
@@ -33,8 +37,8 @@
   },
   "zip": {
     "name": "function-in-the-wrong-list.zip",
-    "bytes": 111244833,
-    "sha256": "ef19a38526b4efcc107ae921956197450ab63bd2cb8c0c1a842e31d5cbdc0b37",
+    "bytes": 111246270,
+    "sha256": "fa6530c64f5ee4de66f658c675289e025e6b88462cc8a31d19746212e109f3c8",
     "members": ["pak10_dir.vpk"]
   }
 }

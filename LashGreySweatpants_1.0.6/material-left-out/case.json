@@ -7,12 +7,16 @@
   "truth": {
     "effect": "looks-wrong",
     "fault": "file-left-out",
-    "game": "The model loads and one of its materials does not.",
+    "game": "The model loads and one of its materials does not. Everything it covered is bright red.",
     "manager": "refuse",
     "why": "A piece is missing, and only the maker has it"
   },
   "hazard": null,
-  "evidence": "format",
+  "evidence": {
+    "kind": "format",
+    "build": null,
+    "how": "it follows from how the files work."
+  },
   "made": {
     "from_sha256": "ec1b9e65b3a1ab3d702cbd221f3ee6db36f347afbc5b19e4658df5b3fce60c72",
     "changed": "Took out materials/lash_grey_sweatpants/ghost_frame.vmat_c, which models/heroes_wip/lash/lash.vmdl_c asks for.",
@@ -20,7 +24,7 @@
     "version": "0.9.1"
   },
   "magician": {
-    "build": "6940",
+    "build": "6942",
     "new_codes": [
       {
         "code": "M030",

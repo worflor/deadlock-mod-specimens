@@ -12,7 +12,11 @@
     "why": "The download is damaged. Fetch it again"
   },
   "hazard": null,
-  "evidence": "format",
+  "evidence": {
+    "kind": "format",
+    "build": null,
+    "how": "it follows from how the files work."
+  },
   "made": {
     "from_sha256": "2187b600d7dc13fa6a69efbbe1af8af11676414c0151a059d2a7186c547c0bd8",
     "changed": "Kept the first 12474345 of its 20790577 bytes.",
@@ -20,7 +24,7 @@
     "version": "0.9.1"
   },
   "magician": {
-    "build": "6940",
+    "build": "6942",
     "new_codes": [],
     "stops_with": "bad vpk: materials/fazclair/fx/stick_badge.vtex_c: 8390708 bytes at offset 10536225 run past the end of the 12474345-byte archive",
     "expected": null,

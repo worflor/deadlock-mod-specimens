@@ -7,20 +7,24 @@
   "truth": {
     "effect": "looks-wrong",
     "fault": "outdated-material",
-    "game": "The game no longer reads the old name, and uses its own near-black. The rest of the material still works.",
+    "game": "The game no longer reads the old name, and draws the outlines in its own near-black. The rest of the mod still works.",
     "manager": "install-with-warning",
     "why": "It is still worth wearing. Say that an update broke a colour, and look for a newer version"
   },
   "hazard": null,
-  "evidence": "game-alike",
+  "evidence": {
+    "kind": "game-alike",
+    "build": null,
+    "how": "seen in game with another mod that had the same done to it."
+  },
   "made": {
     "from_sha256": "98d7e8938caf6b93457cd43a9bcc0a8e29901217b6b172d16f32f832af301150",
-    "changed": "In materials/lash_grey_sweatpants/ghost_frame.vmat_c, gave the outline's colour the name it had before build 6909: g_vSolidOutlineTint, now g_vSolidOutlineTint1.",
+    "changed": "In 4 materials, materials/lash_grey_sweatpants/ghost_frame.vmat_c the first, gave the outline's colour the name it had before build 6909: g_vSolidOutlineTint, now g_vSolidOutlineTint1.",
     "command": "magician specimens --mod <release> --out DIR",
     "version": "0.9.1"
   },
   "magician": {
-    "build": "6940",
+    "build": "6942",
     "new_codes": [
       {
         "code": "M150",
@@ -33,8 +37,8 @@
   },
   "zip": {
     "name": "old-outline-name.zip",
-    "bytes": 48164468,
-    "sha256": "a4df897928777ef150170733fac19dbf2e2063523119e85e4ddba24f419dc11f",
+    "bytes": 48168228,
+    "sha256": "aeb402b4b2ef7e40ca6ca8fb251f08f1f677cbf9a060ee32a49d49d25b06fd29",
     "members": ["pak10_dir.vpk"]
   }
 }

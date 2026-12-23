@@ -12,7 +12,11 @@
     "why": "It works as it is. A checksum that is off can also mean a damaged download, so compare it with the source when you can"
   },
   "hazard": null,
-  "evidence": "game-alike",
+  "evidence": {
+    "kind": "game-alike",
+    "build": null,
+    "how": "seen in game with another mod that had the same done to it."
+  },
   "made": {
     "from_sha256": "da27032986a79ed54e6b0f10a3bed833a647116b816bd2405413e6cc42e1257f",
     "changed": "Changed the checksum the pak's list states for models/heroes_wip/lash/lash.vmdl_c. The file is untouched.",
@@ -20,7 +24,7 @@
     "version": "0.9.1"
   },
   "magician": {
-    "build": "6940",
+    "build": "6942",
     "new_codes": [
       {
         "code": "M020",

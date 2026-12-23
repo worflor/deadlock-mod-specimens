@@ -12,7 +12,11 @@
     "why": "It is the working mod that every other case here is made from"
   },
   "hazard": null,
-  "evidence": "game",
+  "evidence": {
+    "kind": "game",
+    "build": "6942",
+    "how": "these files were put in the game on build 6942. Venator in his sweatpants with both see-through guns, from four sides and firing. As it was made."
+  },
   "made": {
     "from_sha256": "466dde60c6a6655f95c54c5d149f52fb83d84847a81e0ac3fee67ab07eae5a6f",
     "changed": "Nothing.",
@@ -20,7 +24,7 @@
     "version": "0.9.1"
   },
   "magician": {
-    "build": "6940",
+    "build": "6942",
     "new_codes": [],
     "stops_with": null,
     "expected": null,

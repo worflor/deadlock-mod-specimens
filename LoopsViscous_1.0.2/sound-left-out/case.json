@@ -12,7 +12,11 @@
     "why": "A piece is missing, and only the maker has it"
   },
   "hazard": null,
-  "evidence": "format",
+  "evidence": {
+    "kind": "format",
+    "build": null,
+    "how": "it follows from how the files work."
+  },
   "made": {
     "from_sha256": "dc073e84a3a0f60340b7ab8f3da5035654854073fbc9d663807b6f787377c72b",
     "changed": "Took out sounds/loops_viscous/movement/viscous_jumpland_foley_01.vsnd_c, which soundevents/hero/viscous.vsndevts_c asks for.",
@@ -20,7 +24,7 @@
     "version": "0.9.1"
   },
   "magician": {
-    "build": "6940",
+    "build": "6942",
     "new_codes": [
       {
         "code": "M030",

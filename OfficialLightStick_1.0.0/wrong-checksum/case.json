@@ -12,7 +12,11 @@
     "why": "It works as it is. A checksum that is off can also mean a damaged download, so compare it with the source when you can"
   },
   "hazard": null,
-  "evidence": "game-alike",
+  "evidence": {
+    "kind": "game-alike",
+    "build": null,
+    "how": "seen in game with another mod that had the same done to it."
+  },
   "made": {
     "from_sha256": "2187b600d7dc13fa6a69efbbe1af8af11676414c0151a059d2a7186c547c0bd8",
     "changed": "Changed the checksum the pak's list states for models/heroes_staging/magician_v2/magician.vmdl_c. The file is untouched.",
@@ -20,7 +24,7 @@
     "version": "0.9.1"
   },
   "magician": {
-    "build": "6940",
+    "build": "6942",
     "new_codes": [
       {
         "code": "M020",

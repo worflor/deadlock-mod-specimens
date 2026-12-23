@@ -7,20 +7,24 @@
   "truth": {
     "effect": "looks-wrong",
     "fault": "outdated-material",
-    "game": "The game no longer reads the old name, and uses its own near-black. The rest of the material still works.",
+    "game": "The game no longer reads the old name, and draws the outlines in its own near-black. The rest of the mod still works.",
     "manager": "install-with-warning",
     "why": "It is still worth wearing. Say that an update broke a colour, and look for a newer version"
   },
   "hazard": null,
-  "evidence": "game-alike",
+  "evidence": {
+    "kind": "game",
+    "build": "6942",
+    "how": "these files were put in the game on build 6942. The skin shows. The line around her flip phone is black, where the released skin draws it dark red. The change is a pixel or two wide."
+  },
   "made": {
     "from_sha256": "57b358ffa2843daf995ae756b09029ea499c564f9cebf8fe0a4ca7d9473a3e9e",
-    "changed": "In models/heroes_wip/baba/materials/hotline_chrome.vmat_c, gave the outline's colour the name it had before build 6909: g_vSolidOutlineTint, now g_vSolidOutlineTint1.",
+    "changed": "In 7 materials, models/heroes_wip/baba/materials/hotline_chrome.vmat_c the first, gave the outline's colour the name it had before build 6909: g_vSolidOutlineTint, now g_vSolidOutlineTint1.",
     "command": "magician specimens --mod <release> --out DIR",
     "version": "0.9.1"
   },
   "magician": {
-    "build": "6940",
+    "build": "6942",
     "new_codes": [
       {
         "code": "M150",
@@ -33,8 +37,8 @@
   },
   "zip": {
     "name": "old-outline-name.zip",
-    "bytes": 61504014,
-    "sha256": "93d4100aa520aaeb303cec941167db839453352bdd2514842d7a5908ee35d98d",
+    "bytes": 61514958,
+    "sha256": "b41e027c12c47bee895338c1799bfaead6acb09d8f54993e50d003577b3da7b1",
     "members": ["pak14_dir.vpk"]
   }
 }

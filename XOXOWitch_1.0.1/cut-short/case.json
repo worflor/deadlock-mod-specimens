@@ -12,7 +12,11 @@
     "why": "The download is damaged. Fetch it again"
   },
   "hazard": null,
-  "evidence": "format",
+  "evidence": {
+    "kind": "format",
+    "build": null,
+    "how": "it follows from how the files work."
+  },
   "made": {
     "from_sha256": "57b358ffa2843daf995ae756b09029ea499c564f9cebf8fe0a4ca7d9473a3e9e",
     "changed": "Kept the first 36901335 of its 61502226 bytes.",
@@ -20,7 +24,7 @@
     "version": "0.9.1"
   },
   "magician": {
-    "build": "6940",
+    "build": "6942",
     "new_codes": [],
     "stops_with": "bad vpk: models/heroes_wip/baba/materials/hotline_gem_color_png_af75ba81.vtex_c: 1400244 bytes at offset 36244282 run past the end of the 36901335-byte archive",
     "expected": null,

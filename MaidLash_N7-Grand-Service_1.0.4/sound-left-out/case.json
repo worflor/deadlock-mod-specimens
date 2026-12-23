@@ -12,7 +12,11 @@
     "why": "A piece is missing, and only the maker has it"
   },
   "hazard": null,
-  "evidence": "format",
+  "evidence": {
+    "kind": "format",
+    "build": null,
+    "how": "it follows from how the files work."
+  },
   "made": {
     "from_sha256": "3c465d185bf3d3b3739252dd12036f749aacab040297d3df36a107ed041b66f8",
     "changed": "Took out sounds/maid_lash/abilities/lash_death_slam_impact_01.vsnd_c, which soundevents/hero/lash.vsndevts_c asks for.",
@@ -20,7 +24,7 @@
     "version": "0.9.1"
   },
   "magician": {
-    "build": "6940",
+    "build": "6942",
     "new_codes": [
       {
         "code": "M030",

@@ -11,7 +11,7 @@ Each case has a `case.json`. All text is English, all names are UTF-8, and every
 | `title` | What it is, for people |
 | `truth` | What is true in the game |
 | `hazard` | What installing it can cost you, for the few cases where that is more than a wrong picture |
-| `evidence` | `game`: this release was worn in game. `game-alike`: another mod with the same fault was looked at in game, and this one was not. `format`: it follows from a file format, or from the game's own files |
+| `evidence` | How we know |
 | `made` | How the case was made |
 | `magician` | What Magician's linter says. This is one tool's opinion, kept apart from the truth |
 | `zip` | The file to give your tool |
@@ -55,6 +55,14 @@ Each case has a `case.json`. All text is English, all names are UTF-8, and every
 | `wrong-extension` | the file is not the kind its name says |
 | `loose-files` | the game files are there and nobody packed them |
 | `holds-a-program` | the download holds a program |
+
+## evidence
+
+| Field | What it holds |
+|---|---|
+| `kind` | `game`: these files were put in the game and looked at. `game-alike`: another mod with the same fault was, and these files were not. `format`: it follows from a file format, or from the game's own files |
+| `build` | The build it was looked at on. `null` when these files were not |
+| `how` | What was seen, or how it is known |
 
 ## made
 

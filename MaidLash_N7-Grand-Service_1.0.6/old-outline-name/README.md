@@ -1,8 +1,8 @@
 # MaidLash_N7-Grand-Service_1.0.6: A material that worked before build 6909
 
-**What was done to it:** In materials/maid_lash/fx/nuit_rouge_lining.vmat_c, gave the outline's colour the name it had before build 6909: g_vSolidOutlineTint, now g_vSolidOutlineTint1.
+**What was done to it:** In 30 materials, materials/maid_lash/fx/nuit_rouge_lining.vmat_c the first, gave the outline's colour the name it had before build 6909: g_vSolidOutlineTint, now g_vSolidOutlineTint1.
 
-**In game:** something is drawn or heard, and it is wrong. The game no longer reads the old name, and uses its own near-black. The rest of the material still works.
+**In game:** something is drawn or heard, and it is wrong. The game no longer reads the old name, and draws the outlines in its own near-black. The rest of the mod still works.
 
 **A mod manager should:** install with a warning. It is still worth wearing. Say that an update broke a colour, and look for a newer version.
 

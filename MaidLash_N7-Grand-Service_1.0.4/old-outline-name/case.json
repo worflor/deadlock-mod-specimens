@@ -7,20 +7,24 @@
   "truth": {
     "effect": "looks-wrong",
     "fault": "outdated-material",
-    "game": "The game no longer reads the old name, and uses its own near-black. The rest of the material still works.",
+    "game": "The game no longer reads the old name, and draws the outlines in its own near-black. The rest of the mod still works.",
     "manager": "install-with-warning",
     "why": "It is still worth wearing. Say that an update broke a colour, and look for a newer version"
   },
   "hazard": null,
-  "evidence": "game-alike",
+  "evidence": {
+    "kind": "game-alike",
+    "build": null,
+    "how": "seen in game with another mod that had the same done to it."
+  },
   "made": {
     "from_sha256": "3c465d185bf3d3b3739252dd12036f749aacab040297d3df36a107ed041b66f8",
-    "changed": "In materials/maid_lash/fx/nuit_rouge_lining.vmat_c, gave the outline's colour the name it had before build 6909: g_vSolidOutlineTint, now g_vSolidOutlineTint1.",
+    "changed": "In 12 materials, materials/maid_lash/fx/nuit_rouge_lining.vmat_c the first, gave the outline's colour the name it had before build 6909: g_vSolidOutlineTint, now g_vSolidOutlineTint1.",
     "command": "magician specimens --mod <release> --out DIR",
     "version": "0.9.1"
   },
   "magician": {
-    "build": "6940",
+    "build": "6942",
     "new_codes": [
       {
         "code": "M150",
@@ -33,8 +37,8 @@
   },
   "zip": {
     "name": "old-outline-name.zip",
-    "bytes": 111233556,
-    "sha256": "486ee82a4863f79a554e4e6f5f2d0c2c52fea43e9ba6259f0ab4754735527632",
+    "bytes": 111244692,
+    "sha256": "a1848e80a91ea413375103447438f74a2ff0d3b7e95ab4f1efdc48ef80b5a1be",
     "members": ["pak10_dir.vpk"]
   }
 }

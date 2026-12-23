@@ -12,7 +12,11 @@
     "why": "It loads, and the player loses sounds that matter in a fight"
   },
   "hazard": null,
-  "evidence": "game-alike",
+  "evidence": {
+    "kind": "game-alike",
+    "build": null,
+    "how": "seen in game with another mod that had the same done to it."
+  },
   "made": {
     "from_sha256": "3c465d185bf3d3b3739252dd12036f749aacab040297d3df36a107ed041b66f8",
     "changed": "Left 20 of the 39 sound events out of soundevents/hero/lash.vsndevts_c.",
@@ -20,7 +24,7 @@
     "version": "0.9.1"
   },
   "magician": {
-    "build": "6940",
+    "build": "6942",
     "new_codes": [
       {
         "code": "M031",
@@ -37,8 +41,8 @@
   },
   "zip": {
     "name": "events-left-out.zip",
-    "bytes": 111233540,
-    "sha256": "0aa2f6436613246a80ecf2c360c554f2f40bbf55a7a7d5a7e3dc3c979c6ed068",
+    "bytes": 111233512,
+    "sha256": "2ee05bdae53da43388da4222347b599da84c6eaa98d84d36464522132c7b3b3b",
     "members": ["pak10_dir.vpk"]
   }
 }

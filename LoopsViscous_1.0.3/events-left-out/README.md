@@ -6,6 +6,6 @@
 
 **A mod manager should:** install with a warning. It loads, and the player loses sounds that matter in a fight.
 
-**How we know:** seen in game with another mod that had the same done to it.
+**How we know:** these files were put in the game on build 6942. The skin shows. The game printed each sound as it started: his ultimate played none of its four sounds (cast, roll, hit, end), all of which the released skin plays. His voice line and his gun still sounded.
 
 **What Magician says:** It says M063.

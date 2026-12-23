@@ -7,12 +7,16 @@
   "truth": {
     "effect": "looks-wrong",
     "fault": "file-left-out",
-    "game": "The model loads and one of its materials does not.",
+    "game": "The model loads and one of its materials does not. Everything it covered is bright red.",
     "manager": "refuse",
     "why": "A piece is missing, and only the maker has it"
   },
   "hazard": null,
-  "evidence": "format",
+  "evidence": {
+    "kind": "game",
+    "build": "6942",
+    "how": "these files were put in the game on build 6942. The skin shows, and the gun in his right hand is solid bright red from every side. The game's log says the file was not found."
+  },
   "made": {
     "from_sha256": "466dde60c6a6655f95c54c5d149f52fb83d84847a81e0ac3fee67ab07eae5a6f",
     "changed": "Took out materials/venator_grey_sweatpants/ghost_gun.vmat_c, which models/heroes_wip/priest/priest.vmdl_c asks for.",
@@ -20,7 +24,7 @@
     "version": "0.9.1"
   },
   "magician": {
-    "build": "6940",
+    "build": "6942",
     "new_codes": [
       {
         "code": "M030",

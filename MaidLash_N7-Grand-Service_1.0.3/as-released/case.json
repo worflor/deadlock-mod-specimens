@@ -12,7 +12,11 @@
     "why": "It is still worth wearing. Say that an update broke a colour, and look for a newer version"
   },
   "hazard": null,
-  "evidence": "game-alike",
+  "evidence": {
+    "kind": "game-alike",
+    "build": null,
+    "how": "seen in game on mods made before the same update."
+  },
   "made": {
     "from_sha256": "beadbb9e63fb67cbb35d2b24ad4fd024e52e55a34d8b078e3b1d232bd949a154",
     "changed": "Nothing. This is a real release, and it worked until the game changed.",
@@ -20,7 +24,7 @@
     "version": "0.9.1"
   },
   "magician": {
-    "build": "6940",
+    "build": "6942",
     "new_codes": [],
     "stops_with": null,
     "expected": null,

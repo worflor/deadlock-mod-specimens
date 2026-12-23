@@ -12,7 +12,11 @@
     "why": "It loads, and the player loses sounds that matter in a fight"
   },
   "hazard": null,
-  "evidence": "game-alike",
+  "evidence": {
+    "kind": "game-alike",
+    "build": null,
+    "how": "seen in game with another mod that had the same done to it."
+  },
   "made": {
     "from_sha256": "dc073e84a3a0f60340b7ab8f3da5035654854073fbc9d663807b6f787377c72b",
     "changed": "Left 18 of the 36 sound events out of soundevents/hero/viscous.vsndevts_c.",
@@ -20,7 +24,7 @@
     "version": "0.9.1"
   },
   "magician": {
-    "build": "6940",
+    "build": "6942",
     "new_codes": [
       {
         "code": "M031",
@@ -37,8 +41,8 @@
   },
   "zip": {
     "name": "events-left-out.zip",
-    "bytes": 62533481,
-    "sha256": "83661a9439a96b442c60c367db8b20084693f2780b77a5d8c80f9f143f1ca8be",
+    "bytes": 62533751,
+    "sha256": "d9409d508426891af673022e401bd95d5de9397b7c79f14e3f3e20d2ae971570",
     "members": ["pak20_dir.vpk"]
   }
 }
