@@ -25,10 +25,10 @@
     "from_sha256": "106aaa7ca18601fd682e5dc3c23643cd417875d61dc294dd325d8297d35e4bf5",
     "changed": "Added Docs/Changelog.txt to the pak.",
     "pak_sha256": "7306878927ff0efedd9438c78753e2421dd3aa1a2baf547744dcf3030bfd9650",
-    "version": "0.10.0"
+    "version": "0.13.0"
   },
   "magician": {
-    "build": "6950",
+    "build": "6965",
     "new_codes": [
       {
         "code": "M012",

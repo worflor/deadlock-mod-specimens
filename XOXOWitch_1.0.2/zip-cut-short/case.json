@@ -1,0 +1,45 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "XOXOWitch_1.0.2/zip-cut-short",
+  "mods": ["XOXOWitch_1.0.2"],
+  "group": "downloads",
+  "title": "A download that stopped too early",
+  "truth": {
+    "effect": "no-change",
+    "fault": "cut-short",
+    "also_wrong": [],
+    "game": "There is nothing to install. The zip ends in the middle of the pak, and its list of files, which comes last, is not there.",
+    "manager": "refuse",
+    "also_fine": [],
+    "result": null,
+    "why": "The download is damaged. Fetch it again"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "format",
+    "build": null,
+    "like": null,
+    "how": "It follows from how the files work. This pak was not looked at in game."
+  },
+  "made": {
+    "from_sha256": "319d8c48d1cebd8070f342c428e14166cff5faed86e211d25ca45d1fa3099445",
+    "changed": "Kept the first 25508712 of the zip's 27958532 bytes. It ends in the middle of pak14_dir.vpk.",
+    "pak_sha256": null,
+    "version": "0.13.0"
+  },
+  "magician": {
+    "build": "6965",
+    "new_codes": [],
+    "stops_with": null,
+    "expected": null
+  },
+  "paths": [],
+  "downloads": [
+    {
+      "file": "XOXOWitch_1.0.2/zip-cut-short/XOXOWitch_1.0.2.zip",
+      "bytes": 25508712,
+      "sha256": "abdb4a76cc9d8f0e5136a576234443b4daeb6a835648ff850824c7569bf4eb93"
+    }
+  ],
+  "members": []
+}

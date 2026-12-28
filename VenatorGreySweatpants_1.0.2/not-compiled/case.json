@@ -1,0 +1,54 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "VenatorGreySweatpants_1.0.2/not-compiled",
+  "mods": ["VenatorGreySweatpants_1.0.2"],
+  "group": "broken",
+  "title": "A file without the _c at the end of its name",
+  "truth": {
+    "effect": "partly",
+    "fault": "not-compiled",
+    "also_wrong": [],
+    "game": "The game asks for the name with _c and never looks at this one. It shows its own file there, and the rest of the mod works.",
+    "manager": "clean-up-and-install",
+    "also_fine": ["install-with-warning"],
+    "result": ["VenatorGreySweatpants_1.0.2"],
+    "why": "Its bytes are a compiled file, so the _c is all it lacks. Had they been a source file, only its maker could compile it"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "game-alike",
+    "build": "6942",
+    "like": "XOXOWitch_1.0.1/not-compiled",
+    "how": "Another mod with the same done to it, XOXOWitch_1.0.1/not-compiled, was looked at on build 6942. The witch is the game's own, with her cup of coffee where the phone should be. Her shots are still the skin's pink ones. This pak was not looked at."
+  },
+  "made": {
+    "from_sha256": "0d926199e5e0cb38b525d3b08157166a763034696fc2ef143d597dac07cc76c8",
+    "changed": "Renamed models/heroes_wip/priest/priest.vmdl_c to models/heroes_wip/priest/priest.vmdl.",
+    "pak_sha256": "a799566dfc3fa2c99bb1f70c84732cc2bfe5d8905c258560980ae581d9d0682c",
+    "version": "0.13.0"
+  },
+  "magician": {
+    "build": "6965",
+    "new_codes": [
+      {
+        "code": "M010",
+        "severity": "error"
+      },
+      {
+        "code": "M031",
+        "severity": "warn"
+      }
+    ],
+    "stops_with": null,
+    "expected": "M010"
+  },
+  "paths": ["models/heroes_wip/priest/priest.vmdl"],
+  "downloads": [
+    {
+      "file": "VenatorGreySweatpants_1.0.2/not-compiled/VenatorGreySweatpants_1.0.2.zip",
+      "bytes": 78413956,
+      "sha256": "4eba5415f54a9b6b89be6f14efe9303ad1396df3778206885d0f34ad06a409c9"
+    }
+  ],
+  "members": ["VenatorGreySweatpants_1.0.2/CHANGELOG.md", "VenatorGreySweatpants_1.0.2/README.md", "VenatorGreySweatpants_1.0.2/README.txt", "VenatorGreySweatpants_1.0.2/pak16_dir.vpk", "VenatorGreySweatpants_1.0.2/previews/01-cover.jpg", "VenatorGreySweatpants_1.0.2/previews/02-ingame-run.jpg", "VenatorGreySweatpants_1.0.2/previews/03-checking-the-ash.jpg", "VenatorGreySweatpants_1.0.2/previews/04-ingame-ghost-gun.jpg", "VenatorGreySweatpants_1.0.2/previews/05-ingame-off-duty.jpg", "VenatorGreySweatpants_1.0.2/previews/06-ingame-knockback.jpg", "VenatorGreySweatpants_1.0.2/previews/07-ingame-crouched.jpg", "VenatorGreySweatpants_1.0.2/previews/08-ingame-weapon-swap.jpg", "VenatorGreySweatpants_1.0.2/previews/09-sacred-heart.jpg", "VenatorGreySweatpants_1.0.2/previews/10-holy-card.jpg", "VenatorGreySweatpants_1.0.2/previews/11-chapel.jpg", "VenatorGreySweatpants_1.0.2/previews/12-ingame-hero-select.jpg", "VenatorGreySweatpants_1.0.2/previews/13-ingame-back.jpg"]
+}

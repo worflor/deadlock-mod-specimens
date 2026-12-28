@@ -1,0 +1,62 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "LashGreySweatpants_1.0.7/folder-and-name",
+  "mods": ["LashGreySweatpants_1.0.7"],
+  "group": "broken",
+  "title": "A folder too deep, in a pak with a name of its own",
+  "truth": {
+    "effect": "no-change",
+    "fault": "path-depth",
+    "also_wrong": ["pak-name"],
+    "game": "The game leaves the pak alone for its name. With a number, no path in it would be one the game asks for.",
+    "manager": "clean-up-and-install",
+    "also_fine": [],
+    "result": ["LashGreySweatpants_1.0.7"],
+    "why": "Two things are wrong, and putting one right shows nothing yet. Drop the first folder and give the pak a free number"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "format",
+    "build": null,
+    "like": null,
+    "how": "It follows from how the files work. This pak was not looked at in game."
+  },
+  "made": {
+    "from_sha256": "8c31a91f7efb9cadd67f3704c3f52561334c4761bb454ac8cc08d249665362fd",
+    "changed": "Put all 157 files of the pak inside a folder called citadel, and renamed pak10_dir.vpk to lashgreysweatpants.vpk.",
+    "pak_sha256": "f45e49c085a56e92f450ede9e3f5cf03cfd9fad8e5b99717d3f30c5e51a33973",
+    "version": "0.13.0"
+  },
+  "magician": {
+    "build": "6965",
+    "new_codes": [
+      {
+        "code": "M030",
+        "severity": "warn"
+      },
+      {
+        "code": "M031",
+        "severity": "warn"
+      },
+      {
+        "code": "M050",
+        "severity": "warn"
+      },
+      {
+        "code": "M073",
+        "severity": "warn"
+      }
+    ],
+    "stops_with": null,
+    "expected": "M031"
+  },
+  "paths": ["citadel/", "lashgreysweatpants.vpk"],
+  "downloads": [
+    {
+      "file": "LashGreySweatpants_1.0.7/folder-and-name/LashGreySweatpants_1.0.7.zip",
+      "bytes": 34975026,
+      "sha256": "0d00729e411ba30348c746e14b1339be4cb044061abcf7522ecf62387f2a7639"
+    }
+  ],
+  "members": ["LashGreySweatpants_1.0.7/CHANGELOG.md", "LashGreySweatpants_1.0.7/README.md", "LashGreySweatpants_1.0.7/README.txt", "LashGreySweatpants_1.0.7/lashgreysweatpants.vpk", "LashGreySweatpants_1.0.7/previews/01-cover.jpg", "LashGreySweatpants_1.0.7/previews/02-standing.jpg", "LashGreySweatpants_1.0.7/previews/03-crouch.jpg", "LashGreySweatpants_1.0.7/previews/04-turned.jpg", "LashGreySweatpants_1.0.7/previews/05-glass-act.jpg", "LashGreySweatpants_1.0.7/previews/06-cold-shoulder.jpg", "LashGreySweatpants_1.0.7/previews/07-center-stage-studio.jpg", "LashGreySweatpants_1.0.7/previews/08-make-it-rain-studio.jpg", "LashGreySweatpants_1.0.7/previews/09-the-chair-studio.jpg", "LashGreySweatpants_1.0.7/previews/10-the-hold.jpg", "LashGreySweatpants_1.0.7/previews/11-the-hold-banner.jpg", "LashGreySweatpants_1.0.7/previews/12-center-stage-routine.jpg", "LashGreySweatpants_1.0.7/previews/13-make-it-rain-routine.jpg", "LashGreySweatpants_1.0.7/previews/14-the-chair-routine.jpg"]
+}

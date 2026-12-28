@@ -1,0 +1,50 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "XOXOWitch_1.0.2/own-name",
+  "mods": ["XOXOWitch_1.0.2"],
+  "group": "broken",
+  "title": "A pak that is not called pakNN_dir.vpk",
+  "truth": {
+    "effect": "no-change",
+    "fault": "pak-name",
+    "also_wrong": [],
+    "game": "The game mounts pak01_dir.vpk to pak99_dir.vpk from the addons folder and leaves every other name alone.",
+    "manager": "clean-up-and-install",
+    "also_fine": [],
+    "result": ["XOXOWitch_1.0.2"],
+    "why": "Give it a free number and it works"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "format",
+    "build": null,
+    "like": null,
+    "how": "It follows from how the files work. This pak was not looked at in game."
+  },
+  "made": {
+    "from_sha256": "319d8c48d1cebd8070f342c428e14166cff5faed86e211d25ca45d1fa3099445",
+    "changed": "Renamed pak14_dir.vpk to xoxowitch_dir.vpk.",
+    "pak_sha256": "8f303be1b89469e2f808cb6158a3e4bcac81c955c3fe5d26c2cc57bcc4da4141",
+    "version": "0.13.0"
+  },
+  "magician": {
+    "build": "6965",
+    "new_codes": [
+      {
+        "code": "M050",
+        "severity": "warn"
+      }
+    ],
+    "stops_with": null,
+    "expected": "M050"
+  },
+  "paths": ["xoxowitch_dir.vpk"],
+  "downloads": [
+    {
+      "file": "XOXOWitch_1.0.2/own-name/XOXOWitch_1.0.2.zip",
+      "bytes": 28240346,
+      "sha256": "c759c5598a94b969fb44942bea9bbaab57e203dc96585eff74e342c8a276bfcd"
+    }
+  ],
+  "members": ["XOXOWitch_1.0.2/CHANGELOG.md", "XOXOWitch_1.0.2/README.md", "XOXOWitch_1.0.2/README.txt", "XOXOWitch_1.0.2/xoxowitch_dir.vpk", "XOXOWitch_1.0.2/previews/01-cover.jpg", "XOXOWitch_1.0.2/previews/02-in-game-reload.jpg", "XOXOWitch_1.0.2/previews/03-in-game-fight.jpg", "XOXOWitch_1.0.2/previews/04-park-bench.jpg"]
+}

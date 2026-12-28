@@ -1,0 +1,45 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "XOXOWitch_1.0.2/cut-short",
+  "mods": ["XOXOWitch_1.0.2"],
+  "group": "broken",
+  "title": "A pak that ends too early",
+  "truth": {
+    "effect": "no-change",
+    "fault": "cut-short",
+    "also_wrong": [],
+    "game": "The pak's list says that files run past its end, so the game can't read them.",
+    "manager": "refuse",
+    "also_fine": [],
+    "result": null,
+    "why": "The download is damaged. Fetch it again"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "format",
+    "build": null,
+    "like": null,
+    "how": "It follows from how the files work. This pak was not looked at in game."
+  },
+  "made": {
+    "from_sha256": "319d8c48d1cebd8070f342c428e14166cff5faed86e211d25ca45d1fa3099445",
+    "changed": "Kept the first 12300448 of the pak's 61502242 bytes.",
+    "pak_sha256": "2fc339ee64b065acb987f7f4fe89182ee72009af8f692caec44b0d84095f48f7",
+    "version": "0.13.0"
+  },
+  "magician": {
+    "build": "6965",
+    "new_codes": [],
+    "stops_with": "bad vpk: sounds/weapons/baba/baba_wpn_tail_buffed_02.vsnd_c: 248574 bytes at offset 12206103 run past the end of the 12300448-byte archive",
+    "expected": null
+  },
+  "paths": ["pak14_dir.vpk"],
+  "downloads": [
+    {
+      "file": "XOXOWitch_1.0.2/cut-short/XOXOWitch_1.0.2.zip",
+      "bytes": 11151164,
+      "sha256": "3aff7111ad04f372724eb86bff5b6f13a5bbf733fdb9e237ce3b58b408b822be"
+    }
+  ],
+  "members": ["XOXOWitch_1.0.2/CHANGELOG.md", "XOXOWitch_1.0.2/README.md", "XOXOWitch_1.0.2/README.txt", "XOXOWitch_1.0.2/pak14_dir.vpk", "XOXOWitch_1.0.2/previews/01-cover.jpg", "XOXOWitch_1.0.2/previews/02-in-game-reload.jpg", "XOXOWitch_1.0.2/previews/03-in-game-fight.jpg", "XOXOWitch_1.0.2/previews/04-park-bench.jpg"]
+}

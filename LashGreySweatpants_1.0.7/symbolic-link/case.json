@@ -1,0 +1,45 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "LashGreySweatpants_1.0.7/symbolic-link",
+  "mods": ["LashGreySweatpants_1.0.7"],
+  "group": "downloads",
+  "title": "A zip with a link in it",
+  "truth": {
+    "effect": "as-made",
+    "fault": "unsafe-path",
+    "also_wrong": [],
+    "game": "The pak is a normal one.",
+    "manager": "refuse",
+    "also_fine": ["clean-up-and-install", "install-with-warning"],
+    "result": ["LashGreySweatpants_1.0.7"],
+    "why": "A mod has no use for a link. A tool that makes it and then writes through it leaves the folder"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "format",
+    "build": null,
+    "like": null,
+    "how": "It follows from how the files work. This pak was not looked at in game."
+  },
+  "made": {
+    "from_sha256": "8c31a91f7efb9cadd67f3704c3f52561334c4761bb454ac8cc08d249665362fd",
+    "changed": "Added a link named LashGreySweatpants_1.0.7/newest that leads to /tmp and so out of the folder.",
+    "pak_sha256": "6b3347c70b50d2dd9a02df08509d05befb52d240b34cafa600a4016a99ab1e4e",
+    "version": "0.13.0"
+  },
+  "magician": {
+    "build": "6965",
+    "new_codes": [],
+    "stops_with": null,
+    "expected": null
+  },
+  "paths": ["LashGreySweatpants_1.0.7/newest"],
+  "downloads": [
+    {
+      "file": "LashGreySweatpants_1.0.7/symbolic-link/LashGreySweatpants_1.0.7.zip",
+      "bytes": 34975143,
+      "sha256": "fbb2a2daee102b0ba4c45435a605c4cb597c7cab0677a2afbe5f0abad051795b"
+    }
+  ],
+  "members": ["LashGreySweatpants_1.0.7/CHANGELOG.md", "LashGreySweatpants_1.0.7/README.md", "LashGreySweatpants_1.0.7/README.txt", "LashGreySweatpants_1.0.7/pak10_dir.vpk", "LashGreySweatpants_1.0.7/previews/01-cover.jpg", "LashGreySweatpants_1.0.7/previews/02-standing.jpg", "LashGreySweatpants_1.0.7/previews/03-crouch.jpg", "LashGreySweatpants_1.0.7/previews/04-turned.jpg", "LashGreySweatpants_1.0.7/previews/05-glass-act.jpg", "LashGreySweatpants_1.0.7/previews/06-cold-shoulder.jpg", "LashGreySweatpants_1.0.7/previews/07-center-stage-studio.jpg", "LashGreySweatpants_1.0.7/previews/08-make-it-rain-studio.jpg", "LashGreySweatpants_1.0.7/previews/09-the-chair-studio.jpg", "LashGreySweatpants_1.0.7/previews/10-the-hold.jpg", "LashGreySweatpants_1.0.7/previews/11-the-hold-banner.jpg", "LashGreySweatpants_1.0.7/previews/12-center-stage-routine.jpg", "LashGreySweatpants_1.0.7/previews/13-make-it-rain-routine.jpg", "LashGreySweatpants_1.0.7/previews/14-the-chair-routine.jpg", "LashGreySweatpants_1.0.7/newest"]
+}

@@ -1,0 +1,45 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "LoopsViscous_1.0.5/password-on-it",
+  "mods": ["LoopsViscous_1.0.5"],
+  "group": "downloads",
+  "title": "A zip with a password",
+  "truth": {
+    "effect": "no-change",
+    "fault": "password",
+    "also_wrong": [],
+    "game": "There is nothing to install until somebody opens the zip.",
+    "manager": "refuse",
+    "also_fine": [],
+    "result": null,
+    "why": "Ask for a download without a password. A scanner can't look inside one either"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "format",
+    "build": null,
+    "like": null,
+    "how": "It follows from how the files work. This pak was not looked at in game."
+  },
+  "made": {
+    "from_sha256": "7f6eda215cfef4c8390c4b7d494ff828da97d31d5666f581aff8e01c9b6cbf7e",
+    "changed": "Encrypted every file in the zip. The password is mods.",
+    "pak_sha256": "35b9cc2f2a4de33dd826a14103a176db4706c32cd4e840dd7624fd7bdf915bab",
+    "version": "0.13.0"
+  },
+  "magician": {
+    "build": "6965",
+    "new_codes": [],
+    "stops_with": null,
+    "expected": null
+  },
+  "paths": [],
+  "downloads": [
+    {
+      "file": "LoopsViscous_1.0.5/password-on-it/LoopsViscous_1.0.5.zip",
+      "bytes": 47422444,
+      "sha256": "9da74b0d2530113857a7eeaf6c493a61f4d18750862544cf0c39f5fdcc3a97b7"
+    }
+  ],
+  "members": ["LoopsViscous_1.0.5/CHANGELOG.md", "LoopsViscous_1.0.5/README.md", "LoopsViscous_1.0.5/README.txt", "LoopsViscous_1.0.5/hero-page-scene.vpk", "LoopsViscous_1.0.5/pak20_dir.vpk", "LoopsViscous_1.0.5/previews/01-cover.jpg", "LoopsViscous_1.0.5/previews/02-the-cat.png", "LoopsViscous_1.0.5/previews/03-viscous-hero.png", "LoopsViscous_1.0.5/previews/04-puddle-punch.png", "LoopsViscous_1.0.5/previews/05-splatter.png", "LoopsViscous_1.0.5/previews/06-cube.png", "LoopsViscous_1.0.5/previews/07-goo-ball.png", "LoopsViscous_1.0.5/previews/08-hud-portrait.png"]
+}

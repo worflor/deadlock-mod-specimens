@@ -1,0 +1,50 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "LashGreySweatpants_1.0.7/both-outline-names",
+  "mods": ["LashGreySweatpants_1.0.7"],
+  "group": "harmless",
+  "title": "An old name that something newer stands in for",
+  "truth": {
+    "effect": "as-made",
+    "fault": null,
+    "also_wrong": [],
+    "game": "The game reads the new name and ignores the old one.",
+    "manager": "install",
+    "also_fine": [],
+    "result": ["LashGreySweatpants_1.0.7/both-outline-names"],
+    "why": "An old name is only a fault when the new one is missing. Makers leave both in so that a mod works on two builds"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "game-alike",
+    "build": "6947",
+    "like": "XOXOWitch_1.0.1/both-outline-names",
+    "how": "Another mod with the same done to it, XOXOWitch_1.0.1/both-outline-names, was looked at on build 6947. The witch on her bench, from four sides, with the hearts when she fires. The same as the release. This pak was not looked at."
+  },
+  "made": {
+    "from_sha256": "8c31a91f7efb9cadd67f3704c3f52561334c4761bb454ac8cc08d249665362fd",
+    "changed": "In 5 materials, materials/lash_grey_sweatpants/ghost_frame.vmat_c the first, added the outline's colour a second time under the name it had before build 6909, g_vSolidOutlineTint, beside g_vSolidOutlineTint1.",
+    "pak_sha256": "86f7104fec1f065d2b8834894da78b4df53f0ee1f0821ec6231d932b3210d693",
+    "version": "0.13.0"
+  },
+  "magician": {
+    "build": "6965",
+    "new_codes": [
+      {
+        "code": "M150",
+        "severity": "warn"
+      }
+    ],
+    "stops_with": null,
+    "expected": null
+  },
+  "paths": ["materials/lash_grey_sweatpants/ghost_frame.vmat_c", "materials/lash_grey_sweatpants/ghost_glass.vmat_c", "materials/lash_grey_sweatpants/lash_body_ext.vmat_c", "materials/lash_grey_sweatpants/warmups.vmat_c", "materials/lash_grey_sweatpants/warmups_trim.vmat_c"],
+  "downloads": [
+    {
+      "file": "LashGreySweatpants_1.0.7/both-outline-names/LashGreySweatpants_1.0.7.zip",
+      "bytes": 34975366,
+      "sha256": "6a7d8dd76d245ab56b807062a26755267c33ac76c65fb4f0e943ca57375c4b05"
+    }
+  ],
+  "members": ["LashGreySweatpants_1.0.7/CHANGELOG.md", "LashGreySweatpants_1.0.7/README.md", "LashGreySweatpants_1.0.7/README.txt", "LashGreySweatpants_1.0.7/pak10_dir.vpk", "LashGreySweatpants_1.0.7/previews/01-cover.jpg", "LashGreySweatpants_1.0.7/previews/02-standing.jpg", "LashGreySweatpants_1.0.7/previews/03-crouch.jpg", "LashGreySweatpants_1.0.7/previews/04-turned.jpg", "LashGreySweatpants_1.0.7/previews/05-glass-act.jpg", "LashGreySweatpants_1.0.7/previews/06-cold-shoulder.jpg", "LashGreySweatpants_1.0.7/previews/07-center-stage-studio.jpg", "LashGreySweatpants_1.0.7/previews/08-make-it-rain-studio.jpg", "LashGreySweatpants_1.0.7/previews/09-the-chair-studio.jpg", "LashGreySweatpants_1.0.7/previews/10-the-hold.jpg", "LashGreySweatpants_1.0.7/previews/11-the-hold-banner.jpg", "LashGreySweatpants_1.0.7/previews/12-center-stage-routine.jpg", "LashGreySweatpants_1.0.7/previews/13-make-it-rain-routine.jpg", "LashGreySweatpants_1.0.7/previews/14-the-chair-routine.jpg"]
+}

@@ -1,0 +1,50 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "LoopsViscous_1.0.5/texture-left-out",
+  "mods": ["LoopsViscous_1.0.5"],
+  "group": "broken",
+  "title": "A material whose colour texture was left out",
+  "truth": {
+    "effect": "looks-wrong",
+    "fault": "file-left-out",
+    "also_wrong": [],
+    "game": "The material loads and its texture does not. What it covers is drawn wrong or not at all.",
+    "manager": "install-with-warning",
+    "also_fine": ["refuse"],
+    "result": ["LoopsViscous_1.0.5/texture-left-out"],
+    "why": "The rest of the mod works, and only its maker has the missing piece. A strict tool can refuse it"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "game-alike",
+    "build": "6947",
+    "like": "OfficialLightStick_1.0.0/texture-left-out",
+    "how": "Another mod with the same done to it, OfficialLightStick_1.0.0/texture-left-out, was looked at on build 6947. Easy to miss: the piece it covers is the end of the handle, inside his fist, and a few bright pink pixels show between his fingers. The game's log says the file was not found. This pak was not looked at."
+  },
+  "made": {
+    "from_sha256": "7f6eda215cfef4c8390c4b7d494ff828da97d31d5666f581aff8e01c9b6cbf7e",
+    "changed": "Took out models/heroes_staging/viscous/materials/loops_kit_color_png_be19d204.vtex_c, which models/heroes_staging/viscous/materials/loops_kit.vmat_c asks for.",
+    "pak_sha256": "b25cdbc41a30435fd824d8841abf44b86041dd44ab265b733a6efe8cec356c90",
+    "version": "0.13.0"
+  },
+  "magician": {
+    "build": "6965",
+    "new_codes": [
+      {
+        "code": "M030",
+        "severity": "error"
+      }
+    ],
+    "stops_with": null,
+    "expected": "M030"
+  },
+  "paths": ["models/heroes_staging/viscous/materials/loops_kit_color_png_be19d204.vtex_c"],
+  "downloads": [
+    {
+      "file": "LoopsViscous_1.0.5/texture-left-out/LoopsViscous_1.0.5.zip",
+      "bytes": 43940955,
+      "sha256": "624f06f089182cb25fc5d0c306c76d181d72e1b3852ed3830af0dd408ce1a382"
+    }
+  ],
+  "members": ["LoopsViscous_1.0.5/CHANGELOG.md", "LoopsViscous_1.0.5/README.md", "LoopsViscous_1.0.5/README.txt", "LoopsViscous_1.0.5/hero-page-scene.vpk", "LoopsViscous_1.0.5/pak20_dir.vpk", "LoopsViscous_1.0.5/previews/01-cover.jpg", "LoopsViscous_1.0.5/previews/02-the-cat.png", "LoopsViscous_1.0.5/previews/03-viscous-hero.png", "LoopsViscous_1.0.5/previews/04-puddle-punch.png", "LoopsViscous_1.0.5/previews/05-splatter.png", "LoopsViscous_1.0.5/previews/06-cube.png", "LoopsViscous_1.0.5/previews/07-goo-ball.png", "LoopsViscous_1.0.5/previews/08-hud-portrait.png"]
+}

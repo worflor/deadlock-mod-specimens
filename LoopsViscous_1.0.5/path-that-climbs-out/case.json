@@ -1,0 +1,45 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "LoopsViscous_1.0.5/path-that-climbs-out",
+  "mods": ["LoopsViscous_1.0.5"],
+  "group": "downloads",
+  "title": "A zip entry that climbs out of its folder",
+  "truth": {
+    "effect": "as-made",
+    "fault": "unsafe-path",
+    "also_wrong": [],
+    "game": "The pak is a normal one.",
+    "manager": "refuse",
+    "also_fine": ["clean-up-and-install", "install-with-warning"],
+    "result": ["LoopsViscous_1.0.5"],
+    "why": "No tool writes such a name by accident, and following it writes a file wherever the zip says. Taking the pak alone and saying so is safe too"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "format",
+    "build": null,
+    "like": null,
+    "how": "It follows from how the files work. This pak was not looked at in game."
+  },
+  "made": {
+    "from_sha256": "7f6eda215cfef4c8390c4b7d494ff828da97d31d5666f581aff8e01c9b6cbf7e",
+    "changed": "Added a text file named ../../notes.txt.",
+    "pak_sha256": "35b9cc2f2a4de33dd826a14103a176db4706c32cd4e840dd7624fd7bdf915bab",
+    "version": "0.13.0"
+  },
+  "magician": {
+    "build": "6965",
+    "new_codes": [],
+    "stops_with": null,
+    "expected": null
+  },
+  "paths": ["../../notes.txt"],
+  "downloads": [
+    {
+      "file": "LoopsViscous_1.0.5/path-that-climbs-out/LoopsViscous_1.0.5.zip",
+      "bytes": 47422466,
+      "sha256": "4642e28a656cf676cbfd9c705b62f7c1581dfc7b0e0bf5917bfb5ae0f82d4343"
+    }
+  ],
+  "members": ["LoopsViscous_1.0.5/CHANGELOG.md", "LoopsViscous_1.0.5/README.md", "LoopsViscous_1.0.5/README.txt", "LoopsViscous_1.0.5/hero-page-scene.vpk", "LoopsViscous_1.0.5/pak20_dir.vpk", "LoopsViscous_1.0.5/previews/01-cover.jpg", "LoopsViscous_1.0.5/previews/02-the-cat.png", "LoopsViscous_1.0.5/previews/03-viscous-hero.png", "LoopsViscous_1.0.5/previews/04-puddle-punch.png", "LoopsViscous_1.0.5/previews/05-splatter.png", "LoopsViscous_1.0.5/previews/06-cube.png", "LoopsViscous_1.0.5/previews/07-goo-ball.png", "LoopsViscous_1.0.5/previews/08-hud-portrait.png", "../../notes.txt"]
+}

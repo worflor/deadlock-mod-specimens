@@ -1,0 +1,66 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "LoopsViscous_1.0.5/as-released",
+  "mods": ["LoopsViscous_1.0.5"],
+  "group": "works",
+  "title": "The mod as it was released",
+  "truth": {
+    "effect": "as-made",
+    "fault": null,
+    "also_wrong": [],
+    "game": "It loads and shows as its maker meant.",
+    "manager": "install",
+    "also_fine": [],
+    "result": ["LoopsViscous_1.0.5"],
+    "why": "It is the working mod that the other cases here are made from"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "released",
+    "build": "6965",
+    "like": null,
+    "how": "Its own notes say that it was made for build 6965. Nothing in it is missing or out of date on this one. This pak was not looked at again."
+  },
+  "made": {
+    "from_sha256": "7f6eda215cfef4c8390c4b7d494ff828da97d31d5666f581aff8e01c9b6cbf7e",
+    "changed": "Nothing.",
+    "pak_sha256": "35b9cc2f2a4de33dd826a14103a176db4706c32cd4e840dd7624fd7bdf915bab",
+    "version": "0.13.0"
+  },
+  "magician": {
+    "build": "6965",
+    "new_codes": [
+      {
+        "code": "M031",
+        "severity": "warn"
+      },
+      {
+        "code": "M060",
+        "severity": "info"
+      },
+      {
+        "code": "M090",
+        "severity": "warn"
+      },
+      {
+        "code": "M122",
+        "severity": "warn"
+      },
+      {
+        "code": "M123",
+        "severity": "warn"
+      }
+    ],
+    "stops_with": null,
+    "expected": null
+  },
+  "paths": [],
+  "downloads": [
+    {
+      "file": "LoopsViscous_1.0.5/as-released/LoopsViscous_1.0.5.zip",
+      "bytes": 47261705,
+      "sha256": "7f6eda215cfef4c8390c4b7d494ff828da97d31d5666f581aff8e01c9b6cbf7e"
+    }
+  ],
+  "members": ["LoopsViscous_1.0.5/CHANGELOG.md", "LoopsViscous_1.0.5/README.md", "LoopsViscous_1.0.5/README.txt", "LoopsViscous_1.0.5/hero-page-scene.vpk", "LoopsViscous_1.0.5/pak20_dir.vpk", "LoopsViscous_1.0.5/previews/01-cover.jpg", "LoopsViscous_1.0.5/previews/02-the-cat.png", "LoopsViscous_1.0.5/previews/03-viscous-hero.png", "LoopsViscous_1.0.5/previews/04-puddle-punch.png", "LoopsViscous_1.0.5/previews/05-splatter.png", "LoopsViscous_1.0.5/previews/06-cube.png", "LoopsViscous_1.0.5/previews/07-goo-ball.png", "LoopsViscous_1.0.5/previews/08-hud-portrait.png"]
+}

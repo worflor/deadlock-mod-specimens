@@ -1,0 +1,45 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "OfficialLightStick_1.0.1/older-pak",
+  "mods": ["OfficialLightStick_1.0.1"],
+  "group": "harmless",
+  "title": "A pak in the older VPK format",
+  "truth": {
+    "effect": "as-made",
+    "fault": null,
+    "also_wrong": [],
+    "game": "The game reads both versions.",
+    "manager": "install",
+    "also_fine": [],
+    "result": ["OfficialLightStick_1.0.1"],
+    "why": "Nothing is wrong with it"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "game-alike",
+    "build": "6947",
+    "like": "OfficialLightStick_1.0.0/older-pak",
+    "how": "Another mod with the same done to it, OfficialLightStick_1.0.0/older-pak, was looked at on build 6947. The light stick is in his hand and lights up when he fires. It has another of its colours, which it draws at random. The same as the release. This pak was not looked at."
+  },
+  "made": {
+    "from_sha256": "1fa9a45a3dfd62876e12135d0720a456be09e4de1ceb43d849615045014aaf8b",
+    "changed": "Wrote the pak again as VPK version 1, which has a header of 12 bytes. Version 2 has 28.",
+    "pak_sha256": "ef0b1b9c19d09b9291848869a641ab7c22fec897cb09e2fddcad48b6cdb6662e",
+    "version": "0.13.0"
+  },
+  "magician": {
+    "build": "6965",
+    "new_codes": [],
+    "stops_with": null,
+    "expected": null
+  },
+  "paths": ["pak17_dir.vpk"],
+  "downloads": [
+    {
+      "file": "OfficialLightStick_1.0.1/older-pak/OfficialLightStick_1.0.1.zip",
+      "bytes": 11986166,
+      "sha256": "8ebc143af26305e84f8d26653a24cdaee991bf2b98382f352aa5e4885553f507"
+    }
+  ],
+  "members": ["OfficialLightStick_1.0.1/CHANGELOG.md", "OfficialLightStick_1.0.1/README.md", "OfficialLightStick_1.0.1/README.txt", "OfficialLightStick_1.0.1/pak17_dir.vpk", "OfficialLightStick_1.0.1/previews/cover.png", "OfficialLightStick_1.0.1/previews/in-game-change.png", "OfficialLightStick_1.0.1/previews/in-game-firing.png"]
+}

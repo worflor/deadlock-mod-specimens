@@ -1,0 +1,45 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "OfficialLightStick_1.0.1/part-left-out",
+  "mods": ["OfficialLightStick_1.0.1"],
+  "group": "broken",
+  "title": "Half of a pak in two files",
+  "truth": {
+    "effect": "no-change",
+    "fault": "part-left-out",
+    "also_wrong": [],
+    "game": "The pak's list points into a file that is not there, so the game can't read anything in it.",
+    "manager": "refuse",
+    "also_fine": [],
+    "result": null,
+    "why": "Half of the download is missing, and nothing here puts it back"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "format",
+    "build": null,
+    "like": null,
+    "how": "It follows from how the files work. This pak was not looked at in game."
+  },
+  "made": {
+    "from_sha256": "1fa9a45a3dfd62876e12135d0720a456be09e4de1ceb43d849615045014aaf8b",
+    "changed": "Split the pak into its list, pak17_dir.vpk, and its files, pak17_000.vpk. Left the second out.",
+    "pak_sha256": "d5d749673e89306e4a05132f6a35f86e727b9edf58824383d421422825c20d4e",
+    "version": "0.13.0"
+  },
+  "magician": {
+    "build": "6965",
+    "new_codes": [],
+    "stops_with": "bad vpk: pak17_000.vpk is missing: this pak is only the list, and materials/fazclair/baton/fz_baton_led.vmat_c is in that part of it",
+    "expected": null
+  },
+  "paths": ["pak17_000.vpk"],
+  "downloads": [
+    {
+      "file": "OfficialLightStick_1.0.1/part-left-out/OfficialLightStick_1.0.1.zip",
+      "bytes": 4104274,
+      "sha256": "45949fa916e19c2b160edfe17e577764719ff5febde76d7ee571d08d416722a9"
+    }
+  ],
+  "members": ["OfficialLightStick_1.0.1/CHANGELOG.md", "OfficialLightStick_1.0.1/README.md", "OfficialLightStick_1.0.1/README.txt", "OfficialLightStick_1.0.1/pak17_dir.vpk", "OfficialLightStick_1.0.1/previews/cover.png", "OfficialLightStick_1.0.1/previews/in-game-change.png", "OfficialLightStick_1.0.1/previews/in-game-firing.png"]
+}

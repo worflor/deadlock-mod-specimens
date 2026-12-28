@@ -1,0 +1,54 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "OfficialLightStick_1.0.1/not-compiled",
+  "mods": ["OfficialLightStick_1.0.1"],
+  "group": "broken",
+  "title": "A file without the _c at the end of its name",
+  "truth": {
+    "effect": "partly",
+    "fault": "not-compiled",
+    "also_wrong": [],
+    "game": "The game asks for the name with _c and never looks at this one. It shows its own file there, and the rest of the mod works.",
+    "manager": "clean-up-and-install",
+    "also_fine": ["install-with-warning"],
+    "result": ["OfficialLightStick_1.0.1"],
+    "why": "Its bytes are a compiled file, so the _c is all it lacks. Had they been a source file, only its maker could compile it"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "game-alike",
+    "build": "6942",
+    "like": "XOXOWitch_1.0.1/not-compiled",
+    "how": "Another mod with the same done to it, XOXOWitch_1.0.1/not-compiled, was looked at on build 6942. The witch is the game's own, with her cup of coffee where the phone should be. Her shots are still the skin's pink ones. This pak was not looked at."
+  },
+  "made": {
+    "from_sha256": "1fa9a45a3dfd62876e12135d0720a456be09e4de1ceb43d849615045014aaf8b",
+    "changed": "Renamed models/heroes_staging/magician_v2/magician.vmdl_c to models/heroes_staging/magician_v2/magician.vmdl.",
+    "pak_sha256": "d52a35459bf80d0d67ff6d848746167317a85e8af86d06dbcc3b7346f9690ab3",
+    "version": "0.13.0"
+  },
+  "magician": {
+    "build": "6965",
+    "new_codes": [
+      {
+        "code": "M010",
+        "severity": "error"
+      },
+      {
+        "code": "M031",
+        "severity": "warn"
+      }
+    ],
+    "stops_with": null,
+    "expected": "M010"
+  },
+  "paths": ["models/heroes_staging/magician_v2/magician.vmdl"],
+  "downloads": [
+    {
+      "file": "OfficialLightStick_1.0.1/not-compiled/OfficialLightStick_1.0.1.zip",
+      "bytes": 11985090,
+      "sha256": "253b425595baa9e3d5c4409e29691d599dd33f305fba26c7a8ab786425c734e5"
+    }
+  ],
+  "members": ["OfficialLightStick_1.0.1/CHANGELOG.md", "OfficialLightStick_1.0.1/README.md", "OfficialLightStick_1.0.1/README.txt", "OfficialLightStick_1.0.1/pak17_dir.vpk", "OfficialLightStick_1.0.1/previews/cover.png", "OfficialLightStick_1.0.1/previews/in-game-change.png", "OfficialLightStick_1.0.1/previews/in-game-firing.png"]
+}

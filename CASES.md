@@ -1,12 +1,12 @@
 # The cases
 
-277 cases from 28 releases, labelled for Deadlock build 6950 by Magician 0.10.0. This page is made with the set. [SCHEMA.md](SCHEMA.md) explains the words.
+284 cases from 34 releases, labelled for Deadlock build 6965 by Magician 0.13.0. This page is made with the set. [SCHEMA.md](SCHEMA.md) explains the words.
 
 A pair of mods for two heroes can be in neither half, so the last two columns don't always add up.
 
 | What it is | Case | Group | A mod manager should | How many | In dev | In test |
 |---|---|---|---|---|---|---|
-| The mod as it was released | `as-released` | `works` | Install it | 16 | 9 | 7 |
+| The mod as it was released | `as-released` | `works` | Install it | 22 | 11 | 11 |
 | Capital letters in a path | `capital-letters` | `broken` | Clean it up and install it | 7 | 3 | 4 |
 | The files sit one folder too deep | `extra-folder` | `broken` | Clean it up and install it | 7 | 3 | 4 |
 | A material whose colour texture was left out | `texture-left-out` | `broken` | Install it with a warning | 7 | 3 | 4 |
@@ -50,7 +50,7 @@ A pair of mods for two heroes can be in neither half, so the last two columns do
 | Two mods whose paks have the same number | `same-pak-number` | `conflicts` | Clean it up and install it | 6 | 0 | 2 |
 | Two mods that change the same files | `shared-path` | `conflicts` | Install it with a warning | 3 | 3 | 0 |
 | The same mod downloaded twice | `same-mod-twice` | `conflicts` | Install it | 7 | 3 | 4 |
-| Two versions of one mod | `two-versions` | `conflicts` | Clean it up and install it | 6 | 3 | 3 |
+| Two versions of one mod | `two-versions` | `conflicts` | Clean it up and install it | 7 | 3 | 4 |
 
 ## Updates
 
@@ -80,12 +80,14 @@ The newest release of each mod is broken in every way it has room for. Older one
 - [LashGreySweatpants_1.0.3](LashGreySweatpants_1.0.3/), 1 case on its own
 - [LashGreySweatpants_1.0.4](LashGreySweatpants_1.0.4/), 1 case on its own
 - [LashGreySweatpants_1.0.5](LashGreySweatpants_1.0.5/), 1 case on its own
-- [LashGreySweatpants_1.0.6](LashGreySweatpants_1.0.6/), 32 cases on its own
+- [LashGreySweatpants_1.0.6](LashGreySweatpants_1.0.6/), 1 case on its own
+- [LashGreySweatpants_1.0.7](LashGreySweatpants_1.0.7/), 32 cases on its own
 - [LoopsViscous_1.0.0](LoopsViscous_1.0.0/), 1 case on its own
 - [LoopsViscous_1.0.1](LoopsViscous_1.0.1/), 1 case on its own
 - [LoopsViscous_1.0.2](LoopsViscous_1.0.2/), 1 case on its own
 - [LoopsViscous_1.0.3](LoopsViscous_1.0.3/), 1 case on its own
-- [LoopsViscous_1.0.4](LoopsViscous_1.0.4/), 34 cases on its own
+- [LoopsViscous_1.0.4](LoopsViscous_1.0.4/), 1 case on its own
+- [LoopsViscous_1.0.5](LoopsViscous_1.0.5/), 34 cases on its own
 - [MaidLash_N7-Grand-Service_1.0.0](MaidLash_N7-Grand-Service_1.0.0/), 1 case on its own
 - [MaidLash_N7-Grand-Service_1.0.1](MaidLash_N7-Grand-Service_1.0.1/), 1 case on its own
 - [MaidLash_N7-Grand-Service_1.0.2](MaidLash_N7-Grand-Service_1.0.2/), 1 case on its own
@@ -93,9 +95,13 @@ The newest release of each mod is broken in every way it has room for. Older one
 - [MaidLash_N7-Grand-Service_1.0.4](MaidLash_N7-Grand-Service_1.0.4/), 1 case on its own
 - [MaidLash_N7-Grand-Service_1.0.5](MaidLash_N7-Grand-Service_1.0.5/), 1 case on its own
 - [MaidLash_N7-Grand-Service_1.0.6](MaidLash_N7-Grand-Service_1.0.6/), 1 case on its own
-- [MaidLash_N7-Grand-Service_1.0.7](MaidLash_N7-Grand-Service_1.0.7/), 36 cases on its own
-- [OfficialLightStick_1.0.0](OfficialLightStick_1.0.0/), 31 cases on its own
+- [MaidLash_N7-Grand-Service_1.0.7](MaidLash_N7-Grand-Service_1.0.7/), 1 case on its own
+- [MaidLash_N7-Grand-Service_1.0.8](MaidLash_N7-Grand-Service_1.0.8/), 36 cases on its own
+- [OfficialLightStick_1.0.0](OfficialLightStick_1.0.0/), 1 case on its own
+- [OfficialLightStick_1.0.1](OfficialLightStick_1.0.1/), 31 cases on its own
 - [VenatorGreySweatpants_1.0.0](VenatorGreySweatpants_1.0.0/), 1 case on its own
-- [VenatorGreySweatpants_1.0.1](VenatorGreySweatpants_1.0.1/), 32 cases on its own
+- [VenatorGreySweatpants_1.0.1](VenatorGreySweatpants_1.0.1/), 1 case on its own
+- [VenatorGreySweatpants_1.0.2](VenatorGreySweatpants_1.0.2/), 32 cases on its own
 - [XOXOWitch_1.0.0](XOXOWitch_1.0.0/), 1 case on its own
-- [XOXOWitch_1.0.1](XOXOWitch_1.0.1/), 34 cases on its own
+- [XOXOWitch_1.0.1](XOXOWitch_1.0.1/), 1 case on its own
+- [XOXOWitch_1.0.2](XOXOWitch_1.0.2/), 34 cases on its own

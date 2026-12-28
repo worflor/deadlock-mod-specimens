@@ -1,0 +1,54 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "XOXOWitch_1.0.2/function-in-the-wrong-list",
+  "mods": ["XOXOWitch_1.0.2"],
+  "group": "broken",
+  "title": "A particle effect that crashes the game",
+  "truth": {
+    "effect": "game-stops",
+    "fault": "misplaced-function",
+    "also_wrong": [],
+    "game": "The mod loads, and the game stops in particles.dll the moment the effect plays.",
+    "manager": "refuse",
+    "also_fine": [],
+    "result": null,
+    "why": "It ends the match for the player"
+  },
+  "hazard": "It is expected to crash the game the first time the effect plays. Do not install it",
+  "evidence": {
+    "kind": "game-alike",
+    "build": "6947",
+    "like": "MaidLash_N7-Grand-Service_1.0.6/function-in-the-wrong-list",
+    "how": "Another mod with the same done to it, MaidLash_N7-Grand-Service_1.0.6/function-in-the-wrong-list, was looked at on build 6947. The skin loads, and the game closed on his ultimate. Its log says \"Function \"C_OP_RopeSpringConstraint\" not found while loading particle system\", and the crash is in particles.dll. This pak was not looked at."
+  },
+  "made": {
+    "from_sha256": "319d8c48d1cebd8070f342c428e14166cff5faed86e211d25ca45d1fa3099445",
+    "changed": "In particles/weapon_fx/baba/baba_muzzle_flash_charged_magic.vpcf_c, moved C_OP_ConstrainDistance from m_Constraints to m_Operators.",
+    "pak_sha256": "1a01da3cf8dbf23b2f5646a234e676c42dba4b1a8a705e0fc6e627b1bea6ccef",
+    "version": "0.13.0"
+  },
+  "magician": {
+    "build": "6965",
+    "new_codes": [
+      {
+        "code": "M083",
+        "severity": "error"
+      },
+      {
+        "code": "M144",
+        "severity": "warn"
+      }
+    ],
+    "stops_with": null,
+    "expected": "M083"
+  },
+  "paths": ["particles/weapon_fx/baba/baba_muzzle_flash_charged_magic.vpcf_c"],
+  "downloads": [
+    {
+      "file": "XOXOWitch_1.0.2/function-in-the-wrong-list/XOXOWitch_1.0.2.zip",
+      "bytes": 28241877,
+      "sha256": "38e437e2d57c6a0b287d87ef69165eb1b6ed81f7029ff56ef4e2b0a1ad4fea61"
+    }
+  ],
+  "members": ["XOXOWitch_1.0.2/CHANGELOG.md", "XOXOWitch_1.0.2/README.md", "XOXOWitch_1.0.2/README.txt", "XOXOWitch_1.0.2/pak14_dir.vpk", "XOXOWitch_1.0.2/previews/01-cover.jpg", "XOXOWitch_1.0.2/previews/02-in-game-reload.jpg", "XOXOWitch_1.0.2/previews/03-in-game-fight.jpg", "XOXOWitch_1.0.2/previews/04-park-bench.jpg"]
+}

@@ -1,0 +1,50 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "OfficialLightStick_1.0.1/wrong-checksum",
+  "mods": ["OfficialLightStick_1.0.1"],
+  "group": "harmless",
+  "title": "A checksum that does not match",
+  "truth": {
+    "effect": "as-made",
+    "fault": "checksum",
+    "also_wrong": [],
+    "game": "The game does not check it.",
+    "manager": "install-with-warning",
+    "also_fine": ["install"],
+    "result": ["OfficialLightStick_1.0.1"],
+    "why": "It works as it is. A checksum that is off can also mean a damaged download, so compare it with the source when you can"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "game-alike",
+    "build": "6942",
+    "like": "LoopsViscous_1.0.3/wrong-checksum",
+    "how": "Another mod with the same done to it, LoopsViscous_1.0.3/wrong-checksum, was looked at on build 6942. The skin shows and plays exactly as the released one does. This pak was not looked at."
+  },
+  "made": {
+    "from_sha256": "1fa9a45a3dfd62876e12135d0720a456be09e4de1ceb43d849615045014aaf8b",
+    "changed": "Changed the checksum that the pak's list gives for models/heroes_staging/magician_v2/magician.vmdl_c. The file is untouched.",
+    "pak_sha256": "a6242d5d920041e85359ed965f10bb93ff5b990693ae480c383ddf9145166817",
+    "version": "0.13.0"
+  },
+  "magician": {
+    "build": "6965",
+    "new_codes": [
+      {
+        "code": "M020",
+        "severity": "error"
+      }
+    ],
+    "stops_with": null,
+    "expected": "M020"
+  },
+  "paths": ["models/heroes_staging/magician_v2/magician.vmdl_c"],
+  "downloads": [
+    {
+      "file": "OfficialLightStick_1.0.1/wrong-checksum/OfficialLightStick_1.0.1.zip",
+      "bytes": 11986174,
+      "sha256": "5c440bc84477e0c6ddc883d29b6a0d99be7be1cac8fea9c09139e6616f6cac91"
+    }
+  ],
+  "members": ["OfficialLightStick_1.0.1/CHANGELOG.md", "OfficialLightStick_1.0.1/README.md", "OfficialLightStick_1.0.1/README.txt", "OfficialLightStick_1.0.1/pak17_dir.vpk", "OfficialLightStick_1.0.1/previews/cover.png", "OfficialLightStick_1.0.1/previews/in-game-change.png", "OfficialLightStick_1.0.1/previews/in-game-firing.png"]
+}

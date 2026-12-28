@@ -1,0 +1,50 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "OfficialLightStick_1.0.1/in-two-files",
+  "mods": ["OfficialLightStick_1.0.1"],
+  "group": "harmless",
+  "title": "A pak in two files",
+  "truth": {
+    "effect": "as-made",
+    "fault": null,
+    "also_wrong": [],
+    "game": "The game reads the list and finds the files in the numbered part beside it. Its own paks are made this way.",
+    "manager": "install",
+    "also_fine": [],
+    "result": ["OfficialLightStick_1.0.1"],
+    "why": "Install both files, and give both the same new number if you change it"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "format",
+    "build": null,
+    "like": null,
+    "how": "It follows from how the files work. This pak was not looked at in game."
+  },
+  "made": {
+    "from_sha256": "1fa9a45a3dfd62876e12135d0720a456be09e4de1ceb43d849615045014aaf8b",
+    "changed": "Split the pak into its list, pak17_dir.vpk, and its files, pak17_000.vpk.",
+    "pak_sha256": "d5d749673e89306e4a05132f6a35f86e727b9edf58824383d421422825c20d4e",
+    "version": "0.13.0"
+  },
+  "magician": {
+    "build": "6965",
+    "new_codes": [
+      {
+        "code": "M051",
+        "severity": "info"
+      }
+    ],
+    "stops_with": null,
+    "expected": null
+  },
+  "paths": ["pak17_dir.vpk", "pak17_000.vpk"],
+  "downloads": [
+    {
+      "file": "OfficialLightStick_1.0.1/in-two-files/OfficialLightStick_1.0.1.zip",
+      "bytes": 11986633,
+      "sha256": "2c9c202c505945f06714e79e9679c017d789a7690dceb1c0d33209265970a90a"
+    }
+  ],
+  "members": ["OfficialLightStick_1.0.1/CHANGELOG.md", "OfficialLightStick_1.0.1/README.md", "OfficialLightStick_1.0.1/README.txt", "OfficialLightStick_1.0.1/pak17_dir.vpk", "OfficialLightStick_1.0.1/pak17_000.vpk", "OfficialLightStick_1.0.1/previews/cover.png", "OfficialLightStick_1.0.1/previews/in-game-change.png", "OfficialLightStick_1.0.1/previews/in-game-firing.png"]
+}

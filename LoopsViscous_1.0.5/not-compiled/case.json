@@ -1,0 +1,54 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "LoopsViscous_1.0.5/not-compiled",
+  "mods": ["LoopsViscous_1.0.5"],
+  "group": "broken",
+  "title": "A file without the _c at the end of its name",
+  "truth": {
+    "effect": "partly",
+    "fault": "not-compiled",
+    "also_wrong": [],
+    "game": "The game asks for the name with _c and never looks at this one. It shows its own file there, and the rest of the mod works.",
+    "manager": "clean-up-and-install",
+    "also_fine": ["install-with-warning"],
+    "result": ["LoopsViscous_1.0.5"],
+    "why": "Its bytes are a compiled file, so the _c is all it lacks. Had they been a source file, only its maker could compile it"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "game-alike",
+    "build": "6942",
+    "like": "XOXOWitch_1.0.1/not-compiled",
+    "how": "Another mod with the same done to it, XOXOWitch_1.0.1/not-compiled, was looked at on build 6942. The witch is the game's own, with her cup of coffee where the phone should be. Her shots are still the skin's pink ones. This pak was not looked at."
+  },
+  "made": {
+    "from_sha256": "7f6eda215cfef4c8390c4b7d494ff828da97d31d5666f581aff8e01c9b6cbf7e",
+    "changed": "Renamed models/abilities/viscous_cube.vmdl_c to models/abilities/viscous_cube.vmdl.",
+    "pak_sha256": "9e9b2a1b45f581744d873cfdf82a674d98a3c84a45e61b4db31046ae02ef81ba",
+    "version": "0.13.0"
+  },
+  "magician": {
+    "build": "6965",
+    "new_codes": [
+      {
+        "code": "M010",
+        "severity": "error"
+      },
+      {
+        "code": "M031",
+        "severity": "warn"
+      }
+    ],
+    "stops_with": null,
+    "expected": "M010"
+  },
+  "paths": ["models/abilities/viscous_cube.vmdl"],
+  "downloads": [
+    {
+      "file": "LoopsViscous_1.0.5/not-compiled/LoopsViscous_1.0.5.zip",
+      "bytes": 47421233,
+      "sha256": "9134dccbb8bd01e8f0e2d947fda6eeefc3085f087836ebf475e741b9428460c9"
+    }
+  ],
+  "members": ["LoopsViscous_1.0.5/CHANGELOG.md", "LoopsViscous_1.0.5/README.md", "LoopsViscous_1.0.5/README.txt", "LoopsViscous_1.0.5/hero-page-scene.vpk", "LoopsViscous_1.0.5/pak20_dir.vpk", "LoopsViscous_1.0.5/previews/01-cover.jpg", "LoopsViscous_1.0.5/previews/02-the-cat.png", "LoopsViscous_1.0.5/previews/03-viscous-hero.png", "LoopsViscous_1.0.5/previews/04-puddle-punch.png", "LoopsViscous_1.0.5/previews/05-splatter.png", "LoopsViscous_1.0.5/previews/06-cube.png", "LoopsViscous_1.0.5/previews/07-goo-ball.png", "LoopsViscous_1.0.5/previews/08-hud-portrait.png"]
+}

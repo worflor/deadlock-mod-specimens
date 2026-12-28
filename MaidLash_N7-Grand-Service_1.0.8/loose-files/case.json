@@ -1,0 +1,45 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "MaidLash_N7-Grand-Service_1.0.8/loose-files",
+  "mods": ["MaidLash_N7-Grand-Service_1.0.8"],
+  "group": "downloads",
+  "title": "The mod's files, never packed",
+  "truth": {
+    "effect": "no-change",
+    "fault": "loose-files",
+    "also_wrong": [],
+    "game": "The game reads paks from the addons folder. Packed as one, it is a normal mod.",
+    "manager": "clean-up-and-install",
+    "also_fine": [],
+    "result": ["MaidLash_N7-Grand-Service_1.0.8"],
+    "why": "Folders such as models, materials and panorama with files that end in _c are a mod somebody forgot to pack. Pack them"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "format",
+    "build": null,
+    "like": null,
+    "how": "It follows from how the files work. This pak was not looked at in game."
+  },
+  "made": {
+    "from_sha256": "e0770bf9da2be843d173d71eee6cae5c2694b8feb60d13ffd9ca515628f829d2",
+    "changed": "Put the pak's 770 files in the zip as they are, with no pak.",
+    "pak_sha256": null,
+    "version": "0.13.0"
+  },
+  "magician": {
+    "build": "6965",
+    "new_codes": [],
+    "stops_with": null,
+    "expected": null
+  },
+  "paths": [],
+  "downloads": [
+    {
+      "file": "MaidLash_N7-Grand-Service_1.0.8/loose-files/MaidLash_N7-Grand-Service_1.0.8.zip",
+      "bytes": 58435549,
+      "sha256": "77e165ca359fd3536541ee2b26dfc9d61a894b26bc3ca15bf9c5f0c5ad9b02a0"
+    }
+  ],
+  "members": ["780 files"]
+}

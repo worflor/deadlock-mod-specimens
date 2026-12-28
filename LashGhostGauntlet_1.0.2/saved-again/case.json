@@ -25,10 +25,10 @@
     "from_sha256": "106aaa7ca18601fd682e5dc3c23643cd417875d61dc294dd325d8297d35e4bf5",
     "changed": "Saved models/heroes_wip/lash/materials/lash_glove.vmat_c again with the same values. The bytes differ and nothing else does.",
     "pak_sha256": "f13c89d7961aebafd03e64200ed003c22655c326919b885960dcf340482727f1",
-    "version": "0.10.0"
+    "version": "0.13.0"
   },
   "magician": {
-    "build": "6950",
+    "build": "6965",
     "new_codes": [],
     "stops_with": null,
     "expected": null

@@ -1,0 +1,45 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "VenatorGreySweatpants_1.0.2/part-left-out",
+  "mods": ["VenatorGreySweatpants_1.0.2"],
+  "group": "broken",
+  "title": "Half of a pak in two files",
+  "truth": {
+    "effect": "no-change",
+    "fault": "part-left-out",
+    "also_wrong": [],
+    "game": "The pak's list points into a file that is not there, so the game can't read anything in it.",
+    "manager": "refuse",
+    "also_fine": [],
+    "result": null,
+    "why": "Half of the download is missing, and nothing here puts it back"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "format",
+    "build": null,
+    "like": null,
+    "how": "It follows from how the files work. This pak was not looked at in game."
+  },
+  "made": {
+    "from_sha256": "0d926199e5e0cb38b525d3b08157166a763034696fc2ef143d597dac07cc76c8",
+    "changed": "Split the pak into its list, pak16_dir.vpk, and its files, pak16_000.vpk. Left the second out.",
+    "pak_sha256": "ad1075db11f272bfdb518316f538fad02c4323993214c0124aae70cbacfe2d85",
+    "version": "0.13.0"
+  },
+  "magician": {
+    "build": "6965",
+    "new_codes": [],
+    "stops_with": "bad vpk: pak16_000.vpk is missing: this pak is only the list, and materials/venator_grey_sweatpants/ghost_gun.vmat_c is in that part of it",
+    "expected": null
+  },
+  "paths": ["pak16_000.vpk"],
+  "downloads": [
+    {
+      "file": "VenatorGreySweatpants_1.0.2/part-left-out/VenatorGreySweatpants_1.0.2.zip",
+      "bytes": 7698730,
+      "sha256": "39fadf0e61a6768ee53cc614edaa4e0fdcecfdeeeb7d7808c03232454043f618"
+    }
+  ],
+  "members": ["VenatorGreySweatpants_1.0.2/CHANGELOG.md", "VenatorGreySweatpants_1.0.2/README.md", "VenatorGreySweatpants_1.0.2/README.txt", "VenatorGreySweatpants_1.0.2/pak16_dir.vpk", "VenatorGreySweatpants_1.0.2/previews/01-cover.jpg", "VenatorGreySweatpants_1.0.2/previews/02-ingame-run.jpg", "VenatorGreySweatpants_1.0.2/previews/03-checking-the-ash.jpg", "VenatorGreySweatpants_1.0.2/previews/04-ingame-ghost-gun.jpg", "VenatorGreySweatpants_1.0.2/previews/05-ingame-off-duty.jpg", "VenatorGreySweatpants_1.0.2/previews/06-ingame-knockback.jpg", "VenatorGreySweatpants_1.0.2/previews/07-ingame-crouched.jpg", "VenatorGreySweatpants_1.0.2/previews/08-ingame-weapon-swap.jpg", "VenatorGreySweatpants_1.0.2/previews/09-sacred-heart.jpg", "VenatorGreySweatpants_1.0.2/previews/10-holy-card.jpg", "VenatorGreySweatpants_1.0.2/previews/11-chapel.jpg", "VenatorGreySweatpants_1.0.2/previews/12-ingame-hero-select.jpg", "VenatorGreySweatpants_1.0.2/previews/13-ingame-back.jpg"]
+}

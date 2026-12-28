@@ -1,0 +1,45 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "VenatorGreySweatpants_1.0.2/cut-short",
+  "mods": ["VenatorGreySweatpants_1.0.2"],
+  "group": "broken",
+  "title": "A pak that ends too early",
+  "truth": {
+    "effect": "no-change",
+    "fault": "cut-short",
+    "also_wrong": [],
+    "game": "The pak's list says that files run past its end, so the game can't read them.",
+    "manager": "refuse",
+    "also_fine": [],
+    "result": null,
+    "why": "The download is damaged. Fetch it again"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "format",
+    "build": null,
+    "like": null,
+    "how": "It follows from how the files work. This pak was not looked at in game."
+  },
+  "made": {
+    "from_sha256": "0d926199e5e0cb38b525d3b08157166a763034696fc2ef143d597dac07cc76c8",
+    "changed": "Kept the first 48007520 of the pak's 120018809 bytes.",
+    "pak_sha256": "1b96923890b95cbfe26a4bb0d36f9d93a0f52001348c901b90cf3f80087e4412",
+    "version": "0.13.0"
+  },
+  "magician": {
+    "build": "6965",
+    "new_codes": [],
+    "stops_with": "bad vpk: materials/venator_grey_sweatpants/sweatpants_terry_normal_png_a88832f3.vtex_c: 22371844 bytes at offset 46363901 run past the end of the 48007520-byte archive",
+    "expected": null
+  },
+  "paths": ["pak16_dir.vpk"],
+  "downloads": [
+    {
+      "file": "VenatorGreySweatpants_1.0.2/cut-short/VenatorGreySweatpants_1.0.2.zip",
+      "bytes": 39660611,
+      "sha256": "203f0de589249d0893646ff11729d0c8b180b7a651be73c117da351ef25953d7"
+    }
+  ],
+  "members": ["VenatorGreySweatpants_1.0.2/CHANGELOG.md", "VenatorGreySweatpants_1.0.2/README.md", "VenatorGreySweatpants_1.0.2/README.txt", "VenatorGreySweatpants_1.0.2/pak16_dir.vpk", "VenatorGreySweatpants_1.0.2/previews/01-cover.jpg", "VenatorGreySweatpants_1.0.2/previews/02-ingame-run.jpg", "VenatorGreySweatpants_1.0.2/previews/03-checking-the-ash.jpg", "VenatorGreySweatpants_1.0.2/previews/04-ingame-ghost-gun.jpg", "VenatorGreySweatpants_1.0.2/previews/05-ingame-off-duty.jpg", "VenatorGreySweatpants_1.0.2/previews/06-ingame-knockback.jpg", "VenatorGreySweatpants_1.0.2/previews/07-ingame-crouched.jpg", "VenatorGreySweatpants_1.0.2/previews/08-ingame-weapon-swap.jpg", "VenatorGreySweatpants_1.0.2/previews/09-sacred-heart.jpg", "VenatorGreySweatpants_1.0.2/previews/10-holy-card.jpg", "VenatorGreySweatpants_1.0.2/previews/11-chapel.jpg", "VenatorGreySweatpants_1.0.2/previews/12-ingame-hero-select.jpg", "VenatorGreySweatpants_1.0.2/previews/13-ingame-back.jpg"]
+}

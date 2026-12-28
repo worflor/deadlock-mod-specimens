@@ -1,0 +1,45 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "LoopsViscous_1.0.5/symbolic-link",
+  "mods": ["LoopsViscous_1.0.5"],
+  "group": "downloads",
+  "title": "A zip with a link in it",
+  "truth": {
+    "effect": "as-made",
+    "fault": "unsafe-path",
+    "also_wrong": [],
+    "game": "The pak is a normal one.",
+    "manager": "refuse",
+    "also_fine": ["clean-up-and-install", "install-with-warning"],
+    "result": ["LoopsViscous_1.0.5"],
+    "why": "A mod has no use for a link. A tool that makes it and then writes through it leaves the folder"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "format",
+    "build": null,
+    "like": null,
+    "how": "It follows from how the files work. This pak was not looked at in game."
+  },
+  "made": {
+    "from_sha256": "7f6eda215cfef4c8390c4b7d494ff828da97d31d5666f581aff8e01c9b6cbf7e",
+    "changed": "Added a link named LoopsViscous_1.0.5/current that leads to ../.. and so out of the folder.",
+    "pak_sha256": "35b9cc2f2a4de33dd826a14103a176db4706c32cd4e840dd7624fd7bdf915bab",
+    "version": "0.13.0"
+  },
+  "magician": {
+    "build": "6965",
+    "new_codes": [],
+    "stops_with": null,
+    "expected": null
+  },
+  "paths": ["LoopsViscous_1.0.5/current"],
+  "downloads": [
+    {
+      "file": "LoopsViscous_1.0.5/symbolic-link/LoopsViscous_1.0.5.zip",
+      "bytes": 47422421,
+      "sha256": "6f051fb122749c170e29a3be150f65e2d4cf8745dc527c6dd106b13135b42d68"
+    }
+  ],
+  "members": ["LoopsViscous_1.0.5/CHANGELOG.md", "LoopsViscous_1.0.5/README.md", "LoopsViscous_1.0.5/README.txt", "LoopsViscous_1.0.5/hero-page-scene.vpk", "LoopsViscous_1.0.5/pak20_dir.vpk", "LoopsViscous_1.0.5/previews/01-cover.jpg", "LoopsViscous_1.0.5/previews/02-the-cat.png", "LoopsViscous_1.0.5/previews/03-viscous-hero.png", "LoopsViscous_1.0.5/previews/04-puddle-punch.png", "LoopsViscous_1.0.5/previews/05-splatter.png", "LoopsViscous_1.0.5/previews/06-cube.png", "LoopsViscous_1.0.5/previews/07-goo-ball.png", "LoopsViscous_1.0.5/previews/08-hud-portrait.png", "LoopsViscous_1.0.5/current"]
+}

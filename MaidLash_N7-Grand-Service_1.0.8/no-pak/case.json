@@ -1,0 +1,45 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "MaidLash_N7-Grand-Service_1.0.8/no-pak",
+  "mods": ["MaidLash_N7-Grand-Service_1.0.8"],
+  "group": "downloads",
+  "title": "A download with everything but the mod",
+  "truth": {
+    "effect": "no-change",
+    "fault": "no-pak",
+    "also_wrong": [],
+    "game": "There is nothing for it to read.",
+    "manager": "refuse",
+    "also_fine": [],
+    "result": null,
+    "why": "Say that the download holds no mod, and don't list it as installed"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "format",
+    "build": null,
+    "like": null,
+    "how": "It follows from how the files work. This pak was not looked at in game."
+  },
+  "made": {
+    "from_sha256": "e0770bf9da2be843d173d71eee6cae5c2694b8feb60d13ffd9ca515628f829d2",
+    "changed": "Took pak10_dir.vpk out of the zip and left the rest.",
+    "pak_sha256": null,
+    "version": "0.13.0"
+  },
+  "magician": {
+    "build": "6965",
+    "new_codes": [],
+    "stops_with": null,
+    "expected": null
+  },
+  "paths": ["pak10_dir.vpk"],
+  "downloads": [
+    {
+      "file": "MaidLash_N7-Grand-Service_1.0.8/no-pak/MaidLash_N7-Grand-Service_1.0.8.zip",
+      "bytes": 9153454,
+      "sha256": "8a63d357d8186997d7ae5cb79f8d35ed309576bc7d1bba7fd12ed66ea63e6410"
+    }
+  ],
+  "members": ["MaidLash_N7-Grand-Service_1.0.8/CHANGELOG.md", "MaidLash_N7-Grand-Service_1.0.8/README.md", "MaidLash_N7-Grand-Service_1.0.8/README.txt", "MaidLash_N7-Grand-Service_1.0.8/hero-page-scene.vpk", "MaidLash_N7-Grand-Service_1.0.8/previews/01-cover.jpg", "MaidLash_N7-Grand-Service_1.0.8/previews/02-hero-closeup.jpg", "MaidLash_N7-Grand-Service_1.0.8/previews/03-lash-front.png", "MaidLash_N7-Grand-Service_1.0.8/previews/04-lash-back.png", "MaidLash_N7-Grand-Service_1.0.8/previews/05-lash-side.png", "MaidLash_N7-Grand-Service_1.0.8/previews/06-lash-apron.png"]
+}

@@ -1,0 +1,45 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "OfficialLightStick_1.0.1/symbolic-link",
+  "mods": ["OfficialLightStick_1.0.1"],
+  "group": "downloads",
+  "title": "A zip with a link in it",
+  "truth": {
+    "effect": "as-made",
+    "fault": "unsafe-path",
+    "also_wrong": [],
+    "game": "The pak is a normal one.",
+    "manager": "refuse",
+    "also_fine": ["clean-up-and-install", "install-with-warning"],
+    "result": ["OfficialLightStick_1.0.1"],
+    "why": "A mod has no use for a link. A tool that makes it and then writes through it leaves the folder"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "format",
+    "build": null,
+    "like": null,
+    "how": "It follows from how the files work. This pak was not looked at in game."
+  },
+  "made": {
+    "from_sha256": "1fa9a45a3dfd62876e12135d0720a456be09e4de1ceb43d849615045014aaf8b",
+    "changed": "Added a link named OfficialLightStick_1.0.1/previous that leads to ../addons and so out of the folder.",
+    "pak_sha256": "334e226c7eeb9251500fdbffbb4e709774e5e84d421c31bfbaa8aef71959f343",
+    "version": "0.13.0"
+  },
+  "magician": {
+    "build": "6965",
+    "new_codes": [],
+    "stops_with": null,
+    "expected": null
+  },
+  "paths": ["OfficialLightStick_1.0.1/previous"],
+  "downloads": [
+    {
+      "file": "OfficialLightStick_1.0.1/symbolic-link/OfficialLightStick_1.0.1.zip",
+      "bytes": 11986325,
+      "sha256": "33c07d85881bb31170291bc472d251951075f2d6aa8f589bea6c10b055e90d3c"
+    }
+  ],
+  "members": ["OfficialLightStick_1.0.1/CHANGELOG.md", "OfficialLightStick_1.0.1/README.md", "OfficialLightStick_1.0.1/README.txt", "OfficialLightStick_1.0.1/pak17_dir.vpk", "OfficialLightStick_1.0.1/previews/cover.png", "OfficialLightStick_1.0.1/previews/in-game-change.png", "OfficialLightStick_1.0.1/previews/in-game-firing.png", "OfficialLightStick_1.0.1/previous"]
+}

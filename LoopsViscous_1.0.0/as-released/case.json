@@ -25,10 +25,10 @@
     "from_sha256": "44d32faed824a4d8e8458ed7519b70d672ab9c376f11794a31cf39a8978b0886",
     "changed": "Nothing. This is a real release. 5 of its materials set TextureJitterMask (now TextureJitterMask1), g_flCloakBlurAmount (now g_flCloakBlurAmount1), g_flCloakBlurFactorMaxRoughness (now g_flCloakBlurFactorMaxRoughness1), g_flCloakBlurFactorMinRoughness (now g_flCloakBlurFactorMinRoughness1), g_flCloakBlurNoiseAmount (now g_flCloakBlurNoiseAmount1), g_flCloakRefractAmount (now g_flCloakRefractAmount1), g_flSelfIllumFresnelMaskExponent (now g_flSelfIllumFresnelMaskExponent1).",
     "pak_sha256": "eb958dce1eff9b960943542306e190d8ee71a5b4283dcac5bbf7909fd33dd009",
-    "version": "0.10.0"
+    "version": "0.13.0"
   },
   "magician": {
-    "build": "6950",
+    "build": "6965",
     "new_codes": [
       {
         "code": "M060",
@@ -56,6 +56,10 @@
       },
       {
         "code": "M172",
+        "severity": "warn"
+      },
+      {
+        "code": "M184",
         "severity": "warn"
       }
     ],

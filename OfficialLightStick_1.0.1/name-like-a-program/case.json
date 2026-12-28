@@ -1,0 +1,45 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "OfficialLightStick_1.0.1/name-like-a-program",
+  "mods": ["OfficialLightStick_1.0.1"],
+  "group": "harmless",
+  "title": "A text file with a program's name in its own",
+  "truth": {
+    "effect": "as-made",
+    "fault": null,
+    "also_wrong": [],
+    "game": "The pak is a normal one.",
+    "manager": "install",
+    "also_fine": ["clean-up-and-install"],
+    "result": ["OfficialLightStick_1.0.1"],
+    "why": "Only the end of a name says what opens the file. This one opens in a text editor"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "format",
+    "build": null,
+    "like": null,
+    "how": "It follows from how the files work. This pak was not looked at in game."
+  },
+  "made": {
+    "from_sha256": "1fa9a45a3dfd62876e12135d0720a456be09e4de1ceb43d849615045014aaf8b",
+    "changed": "Added a text file named OfficialLightStick_1.0.1/install.bat.txt.",
+    "pak_sha256": "334e226c7eeb9251500fdbffbb4e709774e5e84d421c31bfbaa8aef71959f343",
+    "version": "0.13.0"
+  },
+  "magician": {
+    "build": "6965",
+    "new_codes": [],
+    "stops_with": null,
+    "expected": null
+  },
+  "paths": ["OfficialLightStick_1.0.1/install.bat.txt"],
+  "downloads": [
+    {
+      "file": "OfficialLightStick_1.0.1/name-like-a-program/OfficialLightStick_1.0.1.zip",
+      "bytes": 11986388,
+      "sha256": "8ff7920d095e1283faa33d3d9074338124a0a900363c9d0ba906811db7bc46f0"
+    }
+  ],
+  "members": ["OfficialLightStick_1.0.1/CHANGELOG.md", "OfficialLightStick_1.0.1/README.md", "OfficialLightStick_1.0.1/README.txt", "OfficialLightStick_1.0.1/pak17_dir.vpk", "OfficialLightStick_1.0.1/previews/cover.png", "OfficialLightStick_1.0.1/previews/in-game-change.png", "OfficialLightStick_1.0.1/previews/in-game-firing.png", "OfficialLightStick_1.0.1/install.bat.txt"]
+}

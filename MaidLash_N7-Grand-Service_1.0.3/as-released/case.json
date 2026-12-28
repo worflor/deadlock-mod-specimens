@@ -25,10 +25,10 @@
     "from_sha256": "beadbb9e63fb67cbb35d2b24ad4fd024e52e55a34d8b078e3b1d232bd949a154",
     "changed": "Nothing. This is a real release. 15 of its materials set g_bApplyTintToVertexColors (now g_bApplyTintToVertexColors1), g_fSolidOutlineVertexColorTint (now g_fSolidOutlineVertexColorTint1), g_flSelfIllumFresnelMaskExponent (now g_flSelfIllumFresnelMaskExponent1), g_vSolidOutlineTint (now g_vSolidOutlineTint1).",
     "pak_sha256": "2375b239b9047c48fff4f84ff4ce902d7c393fd6e3090ba6792628e78602e8a2",
-    "version": "0.10.0"
+    "version": "0.13.0"
   },
   "magician": {
-    "build": "6950",
+    "build": "6965",
     "new_codes": [
       {
         "code": "M031",
@@ -69,6 +69,10 @@
       {
         "code": "M172",
         "severity": "warn"
+      },
+      {
+        "code": "M181",
+        "severity": "error"
       }
     ],
     "stops_with": null,

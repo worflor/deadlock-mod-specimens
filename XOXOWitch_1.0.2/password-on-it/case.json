@@ -1,0 +1,45 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "XOXOWitch_1.0.2/password-on-it",
+  "mods": ["XOXOWitch_1.0.2"],
+  "group": "downloads",
+  "title": "A zip with a password",
+  "truth": {
+    "effect": "no-change",
+    "fault": "password",
+    "also_wrong": [],
+    "game": "There is nothing to install until somebody opens the zip.",
+    "manager": "refuse",
+    "also_fine": [],
+    "result": null,
+    "why": "Ask for a download without a password. A scanner can't look inside one either"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "format",
+    "build": null,
+    "like": null,
+    "how": "It follows from how the files work. This pak was not looked at in game."
+  },
+  "made": {
+    "from_sha256": "319d8c48d1cebd8070f342c428e14166cff5faed86e211d25ca45d1fa3099445",
+    "changed": "Encrypted every file in the zip. The password is deadlock.",
+    "pak_sha256": "8f303be1b89469e2f808cb6158a3e4bcac81c955c3fe5d26c2cc57bcc4da4141",
+    "version": "0.13.0"
+  },
+  "magician": {
+    "build": "6965",
+    "new_codes": [],
+    "stops_with": null,
+    "expected": null
+  },
+  "paths": [],
+  "downloads": [
+    {
+      "file": "XOXOWitch_1.0.2/password-on-it/XOXOWitch_1.0.2.zip",
+      "bytes": 28240434,
+      "sha256": "813d26d5da20d2080b163f45d70f54f58bfa3d274f6de06fc352c7ca8792055d"
+    }
+  ],
+  "members": ["XOXOWitch_1.0.2/CHANGELOG.md", "XOXOWitch_1.0.2/README.md", "XOXOWitch_1.0.2/README.txt", "XOXOWitch_1.0.2/pak14_dir.vpk", "XOXOWitch_1.0.2/previews/01-cover.jpg", "XOXOWitch_1.0.2/previews/02-in-game-reload.jpg", "XOXOWitch_1.0.2/previews/03-in-game-fight.jpg", "XOXOWitch_1.0.2/previews/04-park-bench.jpg"]
+}

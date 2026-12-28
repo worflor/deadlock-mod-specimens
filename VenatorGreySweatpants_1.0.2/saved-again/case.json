@@ -1,0 +1,45 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "VenatorGreySweatpants_1.0.2/saved-again",
+  "mods": ["VenatorGreySweatpants_1.0.2"],
+  "group": "harmless",
+  "title": "Files saved again with nothing changed",
+  "truth": {
+    "effect": "as-made",
+    "fault": null,
+    "also_wrong": [],
+    "game": "The game reads the same values from them.",
+    "manager": "install",
+    "also_fine": [],
+    "result": ["VenatorGreySweatpants_1.0.2/saved-again"],
+    "why": "Other bytes are not another mod. Compare what is in a file before saying that it changed"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "game-alike",
+    "build": "6947",
+    "like": "XOXOWitch_1.0.1/saved-again",
+    "how": "Another mod with the same done to it, XOXOWitch_1.0.1/saved-again, was looked at on build 6947. The witch on her bench, from four sides. The same as the release. This pak was not looked at."
+  },
+  "made": {
+    "from_sha256": "0d926199e5e0cb38b525d3b08157166a763034696fc2ef143d597dac07cc76c8",
+    "changed": "Saved materials/venator_grey_sweatpants/ghost_gun.vmat_c, particles/abilities/priest/priest_ambient_censer_smoke.vpcf_c again with the same values. The bytes differ and nothing else does.",
+    "pak_sha256": "1fdf9d7929f9ab5a629793ac4ed58ff4974421a1296c18f775e4353ef2a03d17",
+    "version": "0.13.0"
+  },
+  "magician": {
+    "build": "6965",
+    "new_codes": [],
+    "stops_with": null,
+    "expected": null
+  },
+  "paths": ["materials/venator_grey_sweatpants/ghost_gun.vmat_c", "particles/abilities/priest/priest_ambient_censer_smoke.vpcf_c"],
+  "downloads": [
+    {
+      "file": "VenatorGreySweatpants_1.0.2/saved-again/VenatorGreySweatpants_1.0.2.zip",
+      "bytes": 78417687,
+      "sha256": "7253c3e70389d45ef88608be406d052d6224b9ec80c5634ed4d613f6d477bee5"
+    }
+  ],
+  "members": ["VenatorGreySweatpants_1.0.2/CHANGELOG.md", "VenatorGreySweatpants_1.0.2/README.md", "VenatorGreySweatpants_1.0.2/README.txt", "VenatorGreySweatpants_1.0.2/pak16_dir.vpk", "VenatorGreySweatpants_1.0.2/previews/01-cover.jpg", "VenatorGreySweatpants_1.0.2/previews/02-ingame-run.jpg", "VenatorGreySweatpants_1.0.2/previews/03-checking-the-ash.jpg", "VenatorGreySweatpants_1.0.2/previews/04-ingame-ghost-gun.jpg", "VenatorGreySweatpants_1.0.2/previews/05-ingame-off-duty.jpg", "VenatorGreySweatpants_1.0.2/previews/06-ingame-knockback.jpg", "VenatorGreySweatpants_1.0.2/previews/07-ingame-crouched.jpg", "VenatorGreySweatpants_1.0.2/previews/08-ingame-weapon-swap.jpg", "VenatorGreySweatpants_1.0.2/previews/09-sacred-heart.jpg", "VenatorGreySweatpants_1.0.2/previews/10-holy-card.jpg", "VenatorGreySweatpants_1.0.2/previews/11-chapel.jpg", "VenatorGreySweatpants_1.0.2/previews/12-ingame-hero-select.jpg", "VenatorGreySweatpants_1.0.2/previews/13-ingame-back.jpg"]
+}

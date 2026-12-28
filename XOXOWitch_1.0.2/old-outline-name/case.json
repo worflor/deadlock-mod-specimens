@@ -1,0 +1,50 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "XOXOWitch_1.0.2/old-outline-name",
+  "mods": ["XOXOWitch_1.0.2"],
+  "group": "broken",
+  "title": "A mod that nobody updated for build 6909",
+  "truth": {
+    "effect": "looks-wrong",
+    "fault": "outdated-material",
+    "also_wrong": [],
+    "game": "The game no longer reads the old name, and draws the outlines in its own near-black. The rest of the mod works.",
+    "manager": "install-with-warning",
+    "also_fine": [],
+    "result": ["XOXOWitch_1.0.2/old-outline-name"],
+    "why": "It is still worth wearing. Say that a game update broke part of its look, and look for a newer version"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "game-alike",
+    "build": "6947",
+    "like": "VenatorGreySweatpants_1.0.0/old-outline-name",
+    "how": "Another mod with the same done to it, VenatorGreySweatpants_1.0.0/old-outline-name, was looked at on build 6947. The skin shows, and at a glance nothing is different. Up close, thin lines on his skin that are dark red in the release, such as the one at his elbow, are near-black. This pak was not looked at."
+  },
+  "made": {
+    "from_sha256": "319d8c48d1cebd8070f342c428e14166cff5faed86e211d25ca45d1fa3099445",
+    "changed": "In 7 materials, models/heroes_wip/baba/materials/hotline_chrome.vmat_c the first, gave the outline's colour the name it had before build 6909: g_vSolidOutlineTint, now g_vSolidOutlineTint1.",
+    "pak_sha256": "22425ce91b597168c74fcfec5dc5794ac9dc036b64621b2685c446e6ea28a3ad",
+    "version": "0.13.0"
+  },
+  "magician": {
+    "build": "6965",
+    "new_codes": [
+      {
+        "code": "M150",
+        "severity": "warn"
+      }
+    ],
+    "stops_with": null,
+    "expected": "M150"
+  },
+  "paths": ["models/heroes_wip/baba/materials/hotline_chrome.vmat_c", "models/heroes_wip/baba/materials/hotline_cloth.vmat_c", "models/heroes_wip/baba/materials/hotline_display.vmat_c", "models/heroes_wip/baba/materials/hotline_gem.vmat_c", "models/heroes_wip/baba/materials/hotline_keypad.vmat_c", "models/heroes_wip/baba/materials/hotline_pink.vmat_c", "models/heroes_wip/baba/materials/hotline_rubber.vmat_c"],
+  "downloads": [
+    {
+      "file": "XOXOWitch_1.0.2/old-outline-name/XOXOWitch_1.0.2.zip",
+      "bytes": 28240628,
+      "sha256": "0a44850da1148687a0128edafba6e4be51592115cf5812670cf088c51f4445c3"
+    }
+  ],
+  "members": ["XOXOWitch_1.0.2/CHANGELOG.md", "XOXOWitch_1.0.2/README.md", "XOXOWitch_1.0.2/README.txt", "XOXOWitch_1.0.2/pak14_dir.vpk", "XOXOWitch_1.0.2/previews/01-cover.jpg", "XOXOWitch_1.0.2/previews/02-in-game-reload.jpg", "XOXOWitch_1.0.2/previews/03-in-game-fight.jpg", "XOXOWitch_1.0.2/previews/04-park-bench.jpg"]
+}

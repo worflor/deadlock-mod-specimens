@@ -1,0 +1,42 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "conflicts/LashGreySweatpants_1.0.7+LoopsViscous_1.0.5+same-number",
+  "mods": ["LashGreySweatpants_1.0.7", "LoopsViscous_1.0.5"],
+  "group": "conflicts",
+  "title": "Two mods whose paks have the same number",
+  "truth": {
+    "effect": "partly",
+    "fault": "same-pak-number",
+    "also_wrong": [],
+    "game": "Copied as they are, LoopsViscous_1.0.5 overwrites LashGreySweatpants_1.0.7 and only one shows. With a number each, both show as their maker meant.",
+    "manager": "clean-up-and-install",
+    "also_fine": [],
+    "result": ["LashGreySweatpants_1.0.7", "LoopsViscous_1.0.5"],
+    "why": "No path is in both, so give one a free number and install the two"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "format",
+    "build": null,
+    "like": null,
+    "how": "Two files in one folder can't have the same name. This pair was not looked at in game."
+  },
+  "made": {
+    "changed": "Nothing to LashGreySweatpants_1.0.7. In the copy of LoopsViscous_1.0.5 here, pak20_dir.vpk is called pak10_dir.vpk, and LashGreySweatpants_1.0.7 has pak10_dir.vpk.",
+    "version": "0.13.0"
+  },
+  "paths": [],
+  "wins": null,
+  "downloads": [
+    {
+      "file": "LashGreySweatpants_1.0.7/as-released/LashGreySweatpants_1.0.7.zip",
+      "bytes": 34927322,
+      "sha256": "8c31a91f7efb9cadd67f3704c3f52561334c4761bb454ac8cc08d249665362fd"
+    },
+    {
+      "file": "conflicts/LashGreySweatpants_1.0.7+LoopsViscous_1.0.5+same-number/LoopsViscous_1.0.5.zip",
+      "bytes": 47422288,
+      "sha256": "a0a013cc28531da5e319b92813e8affcd080a3df4d276991aa96373c12b75e4b"
+    }
+  ]
+}

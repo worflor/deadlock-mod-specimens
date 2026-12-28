@@ -1,0 +1,45 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "XOXOWitch_1.0.2/mac-leftovers",
+  "mods": ["XOXOWitch_1.0.2"],
+  "group": "harmless",
+  "title": "The extra files that a Mac puts in a zip",
+  "truth": {
+    "effect": "as-made",
+    "fault": null,
+    "also_wrong": [],
+    "game": "The pak is a normal one.",
+    "manager": "install",
+    "also_fine": ["clean-up-and-install"],
+    "result": ["XOXOWitch_1.0.2"],
+    "why": "Leave out __MACOSX and every name that starts with ._ before looking for paks. A tool that doesn't finds two, and one of them is no pak"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "format",
+    "build": null,
+    "like": null,
+    "how": "It follows from how the files work. This pak was not looked at in game."
+  },
+  "made": {
+    "from_sha256": "319d8c48d1cebd8070f342c428e14166cff5faed86e211d25ca45d1fa3099445",
+    "changed": "Added __MACOSX/XOXOWitch_1.0.2/._pak14_dir.vpk, as Finder does.",
+    "pak_sha256": "8f303be1b89469e2f808cb6158a3e4bcac81c955c3fe5d26c2cc57bcc4da4141",
+    "version": "0.13.0"
+  },
+  "magician": {
+    "build": "6965",
+    "new_codes": [],
+    "stops_with": null,
+    "expected": null
+  },
+  "paths": ["__MACOSX/XOXOWitch_1.0.2/._pak14_dir.vpk"],
+  "downloads": [
+    {
+      "file": "XOXOWitch_1.0.2/mac-leftovers/XOXOWitch_1.0.2.zip",
+      "bytes": 28240502,
+      "sha256": "ac47c80169d854bb776918a73cc3cd9867241385d88ca6d4c7e517521cd77be4"
+    }
+  ],
+  "members": ["XOXOWitch_1.0.2/CHANGELOG.md", "XOXOWitch_1.0.2/README.md", "XOXOWitch_1.0.2/README.txt", "XOXOWitch_1.0.2/pak14_dir.vpk", "XOXOWitch_1.0.2/previews/01-cover.jpg", "XOXOWitch_1.0.2/previews/02-in-game-reload.jpg", "XOXOWitch_1.0.2/previews/03-in-game-fight.jpg", "XOXOWitch_1.0.2/previews/04-park-bench.jpg", "__MACOSX/XOXOWitch_1.0.2/._pak14_dir.vpk"]
+}

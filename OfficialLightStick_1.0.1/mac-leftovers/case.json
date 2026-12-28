@@ -1,0 +1,45 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "OfficialLightStick_1.0.1/mac-leftovers",
+  "mods": ["OfficialLightStick_1.0.1"],
+  "group": "harmless",
+  "title": "The extra files that a Mac puts in a zip",
+  "truth": {
+    "effect": "as-made",
+    "fault": null,
+    "also_wrong": [],
+    "game": "The pak is a normal one.",
+    "manager": "install",
+    "also_fine": ["clean-up-and-install"],
+    "result": ["OfficialLightStick_1.0.1"],
+    "why": "Leave out __MACOSX and every name that starts with ._ before looking for paks. A tool that doesn't finds two, and one of them is no pak"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "format",
+    "build": null,
+    "like": null,
+    "how": "It follows from how the files work. This pak was not looked at in game."
+  },
+  "made": {
+    "from_sha256": "1fa9a45a3dfd62876e12135d0720a456be09e4de1ceb43d849615045014aaf8b",
+    "changed": "Added __MACOSX/OfficialLightStick_1.0.1/._pak17_dir.vpk, as Finder does.",
+    "pak_sha256": "334e226c7eeb9251500fdbffbb4e709774e5e84d421c31bfbaa8aef71959f343",
+    "version": "0.13.0"
+  },
+  "magician": {
+    "build": "6965",
+    "new_codes": [],
+    "stops_with": null,
+    "expected": null
+  },
+  "paths": ["__MACOSX/OfficialLightStick_1.0.1/._pak17_dir.vpk"],
+  "downloads": [
+    {
+      "file": "OfficialLightStick_1.0.1/mac-leftovers/OfficialLightStick_1.0.1.zip",
+      "bytes": 11986356,
+      "sha256": "1a3d0f6ddbc7e9214b4523a5af2fc841f72d43bd8f1f6269da37f21c74dd773e"
+    }
+  ],
+  "members": ["OfficialLightStick_1.0.1/CHANGELOG.md", "OfficialLightStick_1.0.1/README.md", "OfficialLightStick_1.0.1/README.txt", "OfficialLightStick_1.0.1/pak17_dir.vpk", "OfficialLightStick_1.0.1/previews/cover.png", "OfficialLightStick_1.0.1/previews/in-game-change.png", "OfficialLightStick_1.0.1/previews/in-game-firing.png", "__MACOSX/OfficialLightStick_1.0.1/._pak17_dir.vpk"]
+}

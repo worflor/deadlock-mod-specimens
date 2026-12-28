@@ -1,0 +1,45 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "XOXOWitch_1.0.2/path-that-climbs-out",
+  "mods": ["XOXOWitch_1.0.2"],
+  "group": "downloads",
+  "title": "A zip entry that climbs out of its folder",
+  "truth": {
+    "effect": "as-made",
+    "fault": "unsafe-path",
+    "also_wrong": [],
+    "game": "The pak is a normal one.",
+    "manager": "refuse",
+    "also_fine": ["clean-up-and-install", "install-with-warning"],
+    "result": ["XOXOWitch_1.0.2"],
+    "why": "No tool writes such a name by accident, and following it writes a file wherever the zip says. Taking the pak alone and saying so is safe too"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "format",
+    "build": null,
+    "like": null,
+    "how": "It follows from how the files work. This pak was not looked at in game."
+  },
+  "made": {
+    "from_sha256": "319d8c48d1cebd8070f342c428e14166cff5faed86e211d25ca45d1fa3099445",
+    "changed": "Added a text file named files/../../../info.txt.",
+    "pak_sha256": "8f303be1b89469e2f808cb6158a3e4bcac81c955c3fe5d26c2cc57bcc4da4141",
+    "version": "0.13.0"
+  },
+  "magician": {
+    "build": "6965",
+    "new_codes": [],
+    "stops_with": null,
+    "expected": null
+  },
+  "paths": ["files/../../../info.txt"],
+  "downloads": [
+    {
+      "file": "XOXOWitch_1.0.2/path-that-climbs-out/XOXOWitch_1.0.2.zip",
+      "bytes": 28240532,
+      "sha256": "0a218a48a499dfd495208e89d2df4ac963dd19abc802338e3d63a281dfd33390"
+    }
+  ],
+  "members": ["XOXOWitch_1.0.2/CHANGELOG.md", "XOXOWitch_1.0.2/README.md", "XOXOWitch_1.0.2/README.txt", "XOXOWitch_1.0.2/pak14_dir.vpk", "XOXOWitch_1.0.2/previews/01-cover.jpg", "XOXOWitch_1.0.2/previews/02-in-game-reload.jpg", "XOXOWitch_1.0.2/previews/03-in-game-fight.jpg", "XOXOWitch_1.0.2/previews/04-park-bench.jpg", "files/../../../info.txt"]
+}

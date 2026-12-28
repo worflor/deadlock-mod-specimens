@@ -1,0 +1,42 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "conflicts/OfficialLightStick_1.0.1+VenatorGreySweatpants_1.0.2+same-number",
+  "mods": ["OfficialLightStick_1.0.1", "VenatorGreySweatpants_1.0.2"],
+  "group": "conflicts",
+  "title": "Two mods whose paks have the same number",
+  "truth": {
+    "effect": "partly",
+    "fault": "same-pak-number",
+    "also_wrong": [],
+    "game": "Copied as they are, VenatorGreySweatpants_1.0.2 overwrites OfficialLightStick_1.0.1 and only one shows. With a number each, both show as their maker meant.",
+    "manager": "clean-up-and-install",
+    "also_fine": [],
+    "result": ["OfficialLightStick_1.0.1", "VenatorGreySweatpants_1.0.2"],
+    "why": "No path is in both, so give one a free number and install the two"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "format",
+    "build": null,
+    "like": null,
+    "how": "Two files in one folder can't have the same name. This pair was not looked at in game."
+  },
+  "made": {
+    "changed": "Nothing to OfficialLightStick_1.0.1. In the copy of VenatorGreySweatpants_1.0.2 here, pak16_dir.vpk is called pak17_dir.vpk, and OfficialLightStick_1.0.1 has pak17_dir.vpk.",
+    "version": "0.13.0"
+  },
+  "paths": [],
+  "wins": null,
+  "downloads": [
+    {
+      "file": "OfficialLightStick_1.0.1/as-released/OfficialLightStick_1.0.1.zip",
+      "bytes": 11960484,
+      "sha256": "1fa9a45a3dfd62876e12135d0720a456be09e4de1ceb43d849615045014aaf8b"
+    },
+    {
+      "file": "conflicts/OfficialLightStick_1.0.1+VenatorGreySweatpants_1.0.2+same-number/VenatorGreySweatpants_1.0.2.zip",
+      "bytes": 78413954,
+      "sha256": "9f6f724c290628388632e068de333d1f5c87122c19d3f5ee85e5a2102d3a837b"
+    }
+  ]
+}

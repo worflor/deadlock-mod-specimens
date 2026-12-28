@@ -1,0 +1,42 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "conflicts/VenatorGreySweatpants_1.0.1+VenatorGreySweatpants_1.0.2",
+  "mods": ["VenatorGreySweatpants_1.0.1", "VenatorGreySweatpants_1.0.2"],
+  "group": "conflicts",
+  "title": "Two versions of one mod",
+  "truth": {
+    "effect": "partly",
+    "fault": "two-versions",
+    "also_wrong": ["same-pak-number"],
+    "game": "The two differ in 31 files they share, and the pak with the lower number wins each one. Whatever only one of them has shows too, so the player can get the older version or a mix. Both paks come with the same number, so one has to get another first.",
+    "manager": "clean-up-and-install",
+    "also_fine": [],
+    "result": ["VenatorGreySweatpants_1.0.2"],
+    "why": "Install the newer one and take the older one out"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "format",
+    "build": null,
+    "like": null,
+    "how": "It follows from the paths and bytes in the two paks, and from the game taking a file from the lowest number that has it. This pair was not looked at in game."
+  },
+  "made": {
+    "changed": "Nothing. These are two real releases.",
+    "version": "0.13.0"
+  },
+  "paths": ["materials/venator_grey_sweatpants/cherry_color_png_a7f1c4dc.vtex_c", "materials/venator_grey_sweatpants/cherry_glow_png_b8d02543.vtex_c", "materials/venator_grey_sweatpants/ghost_gun.vmat_c", "materials/venator_grey_sweatpants/ghost_gun_color_png_5f7ca9a2.vtex_c", "materials/venator_grey_sweatpants/ghost_gun_glow_png_c92385d2.vtex_c", "materials/venator_grey_sweatpants/ghost_shotgun.vmat_c", "materials/venator_grey_sweatpants/ghost_shotgun_color_png_fa0c89bd.vtex_c", "materials/venator_grey_sweatpants/ghost_shotgun_glow_png_a4224675.vtex_c", "materials/venator_grey_sweatpants/sweatpants_hardware.vmat_c", "materials/venator_grey_sweatpants/sweatpants_hardware_color_png_3f9cb96f.vtex_c", "materials/venator_grey_sweatpants/sweatpants_terry.vmat_c", "materials/venator_grey_sweatpants/sweatpants_terry_color_png_4106b221.vtex_c", "materials/venator_grey_sweatpants/sweatpants_velvet.vmat_c", "materials/venator_grey_sweatpants/sweatpants_velvet_color_png_2f962e12.vtex_c", "materials/venator_grey_sweatpants/sweatpants_velvet_normal_png_e4d21038.vtex_c", "materials/venator_grey_sweatpants/venator_arm.vmat_c", "materials/venator_grey_sweatpants/venator_arm_normal_png_1f42f8b4.vtex_c", "materials/venator_grey_sweatpants/venator_cherry.vmat_c", "materials/venator_grey_sweatpants/venator_lighter.vmat_c", "materials/venator_grey_sweatpants/venator_skin.vmat_c", "materials/venator_grey_sweatpants/venator_skin_normal_png_ea99aa8f.vtex_c", "models/heroes_wip/priest/priest.vmdl_c", "panorama/images/heroes/guns/priest_gun_psd.vtex_c", "panorama/images/heroes/priest_card_critical_psd.vtex_c", "panorama/images/heroes/priest_card_gloat_psd.vtex_c", "panorama/images/heroes/priest_card_psd.vtex_c", "panorama/images/heroes/priest_vertical_psd.vtex_c", "panorama/images/hud/abilities/priest/priest_crossbow_psd.vtex_c", "panorama/images/hud/abilities/priest/priest_grenade_psd.vtex_c", "panorama/images/hud/abilities/priest/priest_shotgun_psd.vtex_c", "panorama/images/hud/abilities/priest/priest_trap_psd.vtex_c"],
+  "wins": null,
+  "downloads": [
+    {
+      "file": "VenatorGreySweatpants_1.0.1/as-released/VenatorGreySweatpants_1.0.1.zip",
+      "bytes": 67658801,
+      "sha256": "47b51682815541c64c019494b736639cab10931fcfd7a06a84161b14156e9d5c"
+    },
+    {
+      "file": "VenatorGreySweatpants_1.0.2/as-released/VenatorGreySweatpants_1.0.2.zip",
+      "bytes": 78731570,
+      "sha256": "0d926199e5e0cb38b525d3b08157166a763034696fc2ef143d597dac07cc76c8"
+    }
+  ]
+}

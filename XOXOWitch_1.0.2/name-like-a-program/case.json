@@ -1,0 +1,45 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "XOXOWitch_1.0.2/name-like-a-program",
+  "mods": ["XOXOWitch_1.0.2"],
+  "group": "harmless",
+  "title": "A text file with a program's name in its own",
+  "truth": {
+    "effect": "as-made",
+    "fault": null,
+    "also_wrong": [],
+    "game": "The pak is a normal one.",
+    "manager": "install",
+    "also_fine": ["clean-up-and-install"],
+    "result": ["XOXOWitch_1.0.2"],
+    "why": "Only the end of a name says what opens the file. This one opens in a text editor"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "format",
+    "build": null,
+    "like": null,
+    "how": "It follows from how the files work. This pak was not looked at in game."
+  },
+  "made": {
+    "from_sha256": "319d8c48d1cebd8070f342c428e14166cff5faed86e211d25ca45d1fa3099445",
+    "changed": "Added a text file named XOXOWitch_1.0.2/setup.exe guide.txt.",
+    "pak_sha256": "8f303be1b89469e2f808cb6158a3e4bcac81c955c3fe5d26c2cc57bcc4da4141",
+    "version": "0.13.0"
+  },
+  "magician": {
+    "build": "6965",
+    "new_codes": [],
+    "stops_with": null,
+    "expected": null
+  },
+  "paths": ["XOXOWitch_1.0.2/setup.exe guide.txt"],
+  "downloads": [
+    {
+      "file": "XOXOWitch_1.0.2/name-like-a-program/XOXOWitch_1.0.2.zip",
+      "bytes": 28240542,
+      "sha256": "3c7f9975b4828e2fe41cf331d1d50b926d4576507977275ab63aa005576e2037"
+    }
+  ],
+  "members": ["XOXOWitch_1.0.2/CHANGELOG.md", "XOXOWitch_1.0.2/README.md", "XOXOWitch_1.0.2/README.txt", "XOXOWitch_1.0.2/pak14_dir.vpk", "XOXOWitch_1.0.2/previews/01-cover.jpg", "XOXOWitch_1.0.2/previews/02-in-game-reload.jpg", "XOXOWitch_1.0.2/previews/03-in-game-fight.jpg", "XOXOWitch_1.0.2/previews/04-park-bench.jpg", "XOXOWitch_1.0.2/setup.exe guide.txt"]
+}

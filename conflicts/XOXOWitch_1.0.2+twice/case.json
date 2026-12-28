@@ -1,0 +1,42 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "conflicts/XOXOWitch_1.0.2+twice",
+  "mods": ["XOXOWitch_1.0.2"],
+  "group": "conflicts",
+  "title": "The same mod downloaded twice",
+  "truth": {
+    "effect": "as-made",
+    "fault": null,
+    "also_wrong": [],
+    "game": "The two hold the same files, so it does not matter which one wins.",
+    "manager": "install",
+    "also_fine": ["refuse", "clean-up-and-install"],
+    "result": ["XOXOWitch_1.0.2"],
+    "why": "Every file they share has the same bytes, so there is nothing to warn about. One copy is enough"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "format",
+    "build": null,
+    "like": null,
+    "how": "It follows from the paths and bytes in the two paks, and from the game taking a file from the lowest number that has it. This pair was not looked at in game."
+  },
+  "made": {
+    "changed": "Nothing to the first. In the second, pak14_dir.vpk is called pak64_dir.vpk.",
+    "version": "0.13.0"
+  },
+  "paths": [],
+  "wins": null,
+  "downloads": [
+    {
+      "file": "XOXOWitch_1.0.2/as-released/XOXOWitch_1.0.2.zip",
+      "bytes": 27958532,
+      "sha256": "319d8c48d1cebd8070f342c428e14166cff5faed86e211d25ca45d1fa3099445"
+    },
+    {
+      "file": "XOXOWitch_1.0.2/another-number/XOXOWitch_1.0.2.zip",
+      "bytes": 28240338,
+      "sha256": "712533674815c412cc556138712fcd6667e4df52326f2847a025d65d2a9bd69e"
+    }
+  ]
+}

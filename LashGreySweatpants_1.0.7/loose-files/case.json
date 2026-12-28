@@ -1,0 +1,45 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "LashGreySweatpants_1.0.7/loose-files",
+  "mods": ["LashGreySweatpants_1.0.7"],
+  "group": "downloads",
+  "title": "The mod's files, never packed",
+  "truth": {
+    "effect": "no-change",
+    "fault": "loose-files",
+    "also_wrong": [],
+    "game": "The game reads paks from the addons folder. Packed as one, it is a normal mod.",
+    "manager": "clean-up-and-install",
+    "also_fine": [],
+    "result": ["LashGreySweatpants_1.0.7"],
+    "why": "Folders such as models, materials and panorama with files that end in _c are a mod somebody forgot to pack. Pack them"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "format",
+    "build": null,
+    "like": null,
+    "how": "It follows from how the files work. This pak was not looked at in game."
+  },
+  "made": {
+    "from_sha256": "8c31a91f7efb9cadd67f3704c3f52561334c4761bb454ac8cc08d249665362fd",
+    "changed": "Put the pak's 157 files in the zip as they are, with no pak.",
+    "pak_sha256": null,
+    "version": "0.13.0"
+  },
+  "magician": {
+    "build": "6965",
+    "new_codes": [],
+    "stops_with": null,
+    "expected": null
+  },
+  "paths": [],
+  "downloads": [
+    {
+      "file": "LashGreySweatpants_1.0.7/loose-files/LashGreySweatpants_1.0.7.zip",
+      "bytes": 35475387,
+      "sha256": "8b949a71ebf54edaaa3f160427c834d9ac0e8ead47d97093e5debefc2c177529"
+    }
+  ],
+  "members": ["174 files"]
+}

@@ -1,0 +1,62 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "OfficialLightStick_1.0.1/folder-and-name",
+  "mods": ["OfficialLightStick_1.0.1"],
+  "group": "broken",
+  "title": "A folder too deep, in a pak with a name of its own",
+  "truth": {
+    "effect": "no-change",
+    "fault": "path-depth",
+    "also_wrong": ["pak-name"],
+    "game": "The game leaves the pak alone for its name. With a number, no path in it would be one the game asks for.",
+    "manager": "clean-up-and-install",
+    "also_fine": [],
+    "result": ["OfficialLightStick_1.0.1"],
+    "why": "Two things are wrong, and putting one right shows nothing yet. Drop the first folder and give the pak a free number"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "format",
+    "build": null,
+    "like": null,
+    "how": "It follows from how the files work. This pak was not looked at in game."
+  },
+  "made": {
+    "from_sha256": "1fa9a45a3dfd62876e12135d0720a456be09e4de1ceb43d849615045014aaf8b",
+    "changed": "Put all 110 files of the pak inside a folder called addon, and renamed pak17_dir.vpk to officiallightstick.vpk.",
+    "pak_sha256": "ef86013c41a7177592f481a1d5e7c2342a7993104424983fa217cd4ae722e4e1",
+    "version": "0.13.0"
+  },
+  "magician": {
+    "build": "6965",
+    "new_codes": [
+      {
+        "code": "M030",
+        "severity": "warn"
+      },
+      {
+        "code": "M031",
+        "severity": "warn"
+      },
+      {
+        "code": "M050",
+        "severity": "warn"
+      },
+      {
+        "code": "M073",
+        "severity": "warn"
+      }
+    ],
+    "stops_with": null,
+    "expected": "M031"
+  },
+  "paths": ["addon/", "officiallightstick.vpk"],
+  "downloads": [
+    {
+      "file": "OfficialLightStick_1.0.1/folder-and-name/OfficialLightStick_1.0.1.zip",
+      "bytes": 11986198,
+      "sha256": "838ba8f845d181ff965e6ca0632a80015068e49ac9124a8f026afab2df3076c9"
+    }
+  ],
+  "members": ["OfficialLightStick_1.0.1/CHANGELOG.md", "OfficialLightStick_1.0.1/README.md", "OfficialLightStick_1.0.1/README.txt", "OfficialLightStick_1.0.1/officiallightstick.vpk", "OfficialLightStick_1.0.1/previews/cover.png", "OfficialLightStick_1.0.1/previews/in-game-change.png", "OfficialLightStick_1.0.1/previews/in-game-firing.png"]
+}

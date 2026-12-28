@@ -1,0 +1,45 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "XOXOWitch_1.0.2/zip-in-a-zip",
+  "mods": ["XOXOWitch_1.0.2"],
+  "group": "downloads",
+  "title": "The mod in a zip inside the zip",
+  "truth": {
+    "effect": "as-made",
+    "fault": "zip-in-a-zip",
+    "also_wrong": [],
+    "game": "The pak is a normal one.",
+    "manager": "clean-up-and-install",
+    "also_fine": ["install-with-warning"],
+    "result": ["XOXOWitch_1.0.2"],
+    "why": "Open one zip further and no more, with the same limits on size as the first"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "format",
+    "build": null,
+    "like": null,
+    "how": "It follows from how the files work. This pak was not looked at in game."
+  },
+  "made": {
+    "from_sha256": "319d8c48d1cebd8070f342c428e14166cff5faed86e211d25ca45d1fa3099445",
+    "changed": "Put the whole download in a second zip.",
+    "pak_sha256": "8f303be1b89469e2f808cb6158a3e4bcac81c955c3fe5d26c2cc57bcc4da4141",
+    "version": "0.13.0"
+  },
+  "magician": {
+    "build": "6965",
+    "new_codes": [],
+    "stops_with": null,
+    "expected": null
+  },
+  "paths": ["XOXOWitch_1.0.2.zip"],
+  "downloads": [
+    {
+      "file": "XOXOWitch_1.0.2/zip-in-a-zip/XOXOWitch_1.0.2.zip",
+      "bytes": 28240474,
+      "sha256": "9d0238e715c56179d361ff4764f572bfcfed1da2e631c3522abd3702392d3986"
+    }
+  ],
+  "members": ["XOXOWitch_1.0.2.zip"]
+}

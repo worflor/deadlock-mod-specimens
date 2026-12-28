@@ -1,0 +1,42 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "conflicts/MaidLash_N7-Grand-Service_1.0.8+OfficialLightStick_1.0.1",
+  "mods": ["MaidLash_N7-Grand-Service_1.0.8", "OfficialLightStick_1.0.1"],
+  "group": "conflicts",
+  "title": "Two mods that have nothing to do with each other",
+  "truth": {
+    "effect": "as-made",
+    "fault": null,
+    "also_wrong": [],
+    "game": "Neither gets in the way of the other.",
+    "manager": "install",
+    "also_fine": [],
+    "result": ["MaidLash_N7-Grand-Service_1.0.8", "OfficialLightStick_1.0.1"],
+    "why": "No path is in both, and neither changes a file of the game's that the other uses"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "format",
+    "build": null,
+    "like": null,
+    "how": "It follows from the paths in the two paks and what their files ask for. This pair was not looked at in game."
+  },
+  "made": {
+    "changed": "Nothing. These are two real releases.",
+    "version": "0.13.0"
+  },
+  "paths": [],
+  "wins": null,
+  "downloads": [
+    {
+      "file": "MaidLash_N7-Grand-Service_1.0.8/as-released/MaidLash_N7-Grand-Service_1.0.8.zip",
+      "bytes": 57309410,
+      "sha256": "e0770bf9da2be843d173d71eee6cae5c2694b8feb60d13ffd9ca515628f829d2"
+    },
+    {
+      "file": "OfficialLightStick_1.0.1/as-released/OfficialLightStick_1.0.1.zip",
+      "bytes": 11960484,
+      "sha256": "1fa9a45a3dfd62876e12135d0720a456be09e4de1ceb43d849615045014aaf8b"
+    }
+  ]
+}

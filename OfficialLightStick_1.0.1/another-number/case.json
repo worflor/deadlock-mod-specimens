@@ -1,0 +1,45 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "OfficialLightStick_1.0.1/another-number",
+  "mods": ["OfficialLightStick_1.0.1"],
+  "group": "harmless",
+  "title": "The pak under another number",
+  "truth": {
+    "effect": "as-made",
+    "fault": null,
+    "also_wrong": [],
+    "game": "Any number from 01 to 99 is read.",
+    "manager": "install",
+    "also_fine": [],
+    "result": ["OfficialLightStick_1.0.1"],
+    "why": "Players and managers renumber paks all the time. Know a mod by its files, not by its number"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "format",
+    "build": null,
+    "like": null,
+    "how": "It follows from how the files work. This pak was not looked at in game."
+  },
+  "made": {
+    "from_sha256": "1fa9a45a3dfd62876e12135d0720a456be09e4de1ceb43d849615045014aaf8b",
+    "changed": "Renamed pak17_dir.vpk to pak58_dir.vpk.",
+    "pak_sha256": "334e226c7eeb9251500fdbffbb4e709774e5e84d421c31bfbaa8aef71959f343",
+    "version": "0.13.0"
+  },
+  "magician": {
+    "build": "6965",
+    "new_codes": [],
+    "stops_with": null,
+    "expected": null
+  },
+  "paths": ["pak58_dir.vpk"],
+  "downloads": [
+    {
+      "file": "OfficialLightStick_1.0.1/another-number/OfficialLightStick_1.0.1.zip",
+      "bytes": 11986174,
+      "sha256": "3ca6121fe14c339e41f216684260fe055051e311ad6736dd82fd0288076cb71d"
+    }
+  ],
+  "members": ["OfficialLightStick_1.0.1/CHANGELOG.md", "OfficialLightStick_1.0.1/README.md", "OfficialLightStick_1.0.1/README.txt", "OfficialLightStick_1.0.1/pak58_dir.vpk", "OfficialLightStick_1.0.1/previews/cover.png", "OfficialLightStick_1.0.1/previews/in-game-change.png", "OfficialLightStick_1.0.1/previews/in-game-firing.png"]
+}

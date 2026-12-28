@@ -1,0 +1,45 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "XOXOWitch_1.0.2/no-pak",
+  "mods": ["XOXOWitch_1.0.2"],
+  "group": "downloads",
+  "title": "A download with everything but the mod",
+  "truth": {
+    "effect": "no-change",
+    "fault": "no-pak",
+    "also_wrong": [],
+    "game": "There is nothing for it to read.",
+    "manager": "refuse",
+    "also_fine": [],
+    "result": null,
+    "why": "Say that the download holds no mod, and don't list it as installed"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "format",
+    "build": null,
+    "like": null,
+    "how": "It follows from how the files work. This pak was not looked at in game."
+  },
+  "made": {
+    "from_sha256": "319d8c48d1cebd8070f342c428e14166cff5faed86e211d25ca45d1fa3099445",
+    "changed": "Took pak14_dir.vpk out of the zip and left the rest.",
+    "pak_sha256": null,
+    "version": "0.13.0"
+  },
+  "magician": {
+    "build": "6965",
+    "new_codes": [],
+    "stops_with": null,
+    "expected": null
+  },
+  "paths": ["pak14_dir.vpk"],
+  "downloads": [
+    {
+      "file": "XOXOWitch_1.0.2/no-pak/XOXOWitch_1.0.2.zip",
+      "bytes": 1112637,
+      "sha256": "d570dfdcc2988e0279091f495fc377bbe90aa0068d6b2b1bddf7c7dc148b30e3"
+    }
+  ],
+  "members": ["XOXOWitch_1.0.2/CHANGELOG.md", "XOXOWitch_1.0.2/README.md", "XOXOWitch_1.0.2/README.txt", "XOXOWitch_1.0.2/previews/01-cover.jpg", "XOXOWitch_1.0.2/previews/02-in-game-reload.jpg", "XOXOWitch_1.0.2/previews/03-in-game-fight.jpg", "XOXOWitch_1.0.2/previews/04-park-bench.jpg"]
+}

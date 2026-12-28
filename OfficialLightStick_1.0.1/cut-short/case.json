@@ -1,0 +1,45 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "OfficialLightStick_1.0.1/cut-short",
+  "mods": ["OfficialLightStick_1.0.1"],
+  "group": "broken",
+  "title": "A pak that ends too early",
+  "truth": {
+    "effect": "no-change",
+    "fault": "cut-short",
+    "also_wrong": [],
+    "game": "The pak's list says that files run past its end, so the game can't read them.",
+    "manager": "refuse",
+    "also_fine": [],
+    "result": null,
+    "why": "The download is damaged. Fetch it again"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "format",
+    "build": null,
+    "like": null,
+    "how": "It follows from how the files work. This pak was not looked at in game."
+  },
+  "made": {
+    "from_sha256": "1fa9a45a3dfd62876e12135d0720a456be09e4de1ceb43d849615045014aaf8b",
+    "changed": "Kept the first 18711513 of the pak's 20790577 bytes.",
+    "pak_sha256": "7d491a948eaadfabdb53489ea8a80823ceab7dc2ff3f38bf7f3ae3e343b50dbb",
+    "version": "0.13.0"
+  },
+  "magician": {
+    "build": "6965",
+    "new_codes": [],
+    "stops_with": "bad vpk: materials/fazclair/fx/stick_badge.vtex_c: 8390708 bytes at offset 10536225 run past the end of the 18711513-byte archive",
+    "expected": null
+  },
+  "paths": ["pak17_dir.vpk"],
+  "downloads": [
+    {
+      "file": "OfficialLightStick_1.0.1/cut-short/OfficialLightStick_1.0.1.zip",
+      "bytes": 11647226,
+      "sha256": "425a33e957d1e01f1bbeb7551b0807ee650904bb8d2691304926945314835248"
+    }
+  ],
+  "members": ["OfficialLightStick_1.0.1/CHANGELOG.md", "OfficialLightStick_1.0.1/README.md", "OfficialLightStick_1.0.1/README.txt", "OfficialLightStick_1.0.1/pak17_dir.vpk", "OfficialLightStick_1.0.1/previews/cover.png", "OfficialLightStick_1.0.1/previews/in-game-change.png", "OfficialLightStick_1.0.1/previews/in-game-firing.png"]
+}

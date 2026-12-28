@@ -1,0 +1,45 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "OfficialLightStick_1.0.1/zip-cut-short",
+  "mods": ["OfficialLightStick_1.0.1"],
+  "group": "downloads",
+  "title": "A download that stopped too early",
+  "truth": {
+    "effect": "no-change",
+    "fault": "cut-short",
+    "also_wrong": [],
+    "game": "There is nothing to install. The zip ends in the middle of the pak, and its list of files, which comes last, is not there.",
+    "manager": "refuse",
+    "also_fine": [],
+    "result": null,
+    "why": "The download is damaged. Fetch it again"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "format",
+    "build": null,
+    "like": null,
+    "how": "It follows from how the files work. This pak was not looked at in game."
+  },
+  "made": {
+    "from_sha256": "1fa9a45a3dfd62876e12135d0720a456be09e4de1ceb43d849615045014aaf8b",
+    "changed": "Kept the first 1574304 of the zip's 11960484 bytes. It ends in the middle of pak17_dir.vpk.",
+    "pak_sha256": null,
+    "version": "0.13.0"
+  },
+  "magician": {
+    "build": "6965",
+    "new_codes": [],
+    "stops_with": null,
+    "expected": null
+  },
+  "paths": [],
+  "downloads": [
+    {
+      "file": "OfficialLightStick_1.0.1/zip-cut-short/OfficialLightStick_1.0.1.zip",
+      "bytes": 1574304,
+      "sha256": "1d32f28e24e346b1a5e4aacd4e8c6e09aa1d556f52cf9d826705c018e8a96ad2"
+    }
+  ],
+  "members": []
+}

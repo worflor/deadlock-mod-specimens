@@ -1,0 +1,45 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "VenatorGreySweatpants_1.0.2/pak-called-zip",
+  "mods": ["VenatorGreySweatpants_1.0.2"],
+  "group": "downloads",
+  "title": "A pak with .zip for its extension",
+  "truth": {
+    "effect": "as-made",
+    "fault": "wrong-extension",
+    "also_wrong": [],
+    "game": "The pak is a normal one once it has its name back.",
+    "manager": "clean-up-and-install",
+    "also_fine": ["install-with-warning"],
+    "result": ["VenatorGreySweatpants_1.0.2"],
+    "why": "Read the first four bytes. A VPK starts 34 12 AA 55 and a zip starts PK"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "format",
+    "build": null,
+    "like": null,
+    "how": "It follows from how the files work. This pak was not looked at in game."
+  },
+  "made": {
+    "from_sha256": "0d926199e5e0cb38b525d3b08157166a763034696fc2ef143d597dac07cc76c8",
+    "changed": "Gave pak16_dir.vpk the name of a zip. There is no zip around it.",
+    "pak_sha256": "87467ec251ea4e5fe2a71daa781228dec94e5be9066308acd18c4e796da3a2d3",
+    "version": "0.13.0"
+  },
+  "magician": {
+    "build": "6965",
+    "new_codes": [],
+    "stops_with": null,
+    "expected": null
+  },
+  "paths": [],
+  "downloads": [
+    {
+      "file": "VenatorGreySweatpants_1.0.2/pak-called-zip/VenatorGreySweatpants_1.0.2.zip",
+      "bytes": 120018809,
+      "sha256": "87467ec251ea4e5fe2a71daa781228dec94e5be9066308acd18c4e796da3a2d3"
+    }
+  ],
+  "members": []
+}

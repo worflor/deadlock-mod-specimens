@@ -1,0 +1,45 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "MaidLash_N7-Grand-Service_1.0.8/symbolic-link",
+  "mods": ["MaidLash_N7-Grand-Service_1.0.8"],
+  "group": "downloads",
+  "title": "A zip with a link in it",
+  "truth": {
+    "effect": "as-made",
+    "fault": "unsafe-path",
+    "also_wrong": [],
+    "game": "The pak is a normal one.",
+    "manager": "refuse",
+    "also_fine": ["clean-up-and-install", "install-with-warning"],
+    "result": ["MaidLash_N7-Grand-Service_1.0.8"],
+    "why": "A mod has no use for a link. A tool that makes it and then writes through it leaves the folder"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "format",
+    "build": null,
+    "like": null,
+    "how": "It follows from how the files work. This pak was not looked at in game."
+  },
+  "made": {
+    "from_sha256": "e0770bf9da2be843d173d71eee6cae5c2694b8feb60d13ffd9ca515628f829d2",
+    "changed": "Added a link named MaidLash_N7-Grand-Service_1.0.8/latest that leads to .. and so out of the folder.",
+    "pak_sha256": "3add32583e9054c43eea276d6f2665f4820b6dc1e8c4060f89915d3c40e1353d",
+    "version": "0.13.0"
+  },
+  "magician": {
+    "build": "6965",
+    "new_codes": [],
+    "stops_with": null,
+    "expected": null
+  },
+  "paths": ["MaidLash_N7-Grand-Service_1.0.8/latest"],
+  "downloads": [
+    {
+      "file": "MaidLash_N7-Grand-Service_1.0.8/symbolic-link/MaidLash_N7-Grand-Service_1.0.8.zip",
+      "bytes": 57509453,
+      "sha256": "05f1535fcce2970c640bd10fba999bd4bf3743fa7bf477591758e116fcb8f5d2"
+    }
+  ],
+  "members": ["MaidLash_N7-Grand-Service_1.0.8/CHANGELOG.md", "MaidLash_N7-Grand-Service_1.0.8/README.md", "MaidLash_N7-Grand-Service_1.0.8/README.txt", "MaidLash_N7-Grand-Service_1.0.8/hero-page-scene.vpk", "MaidLash_N7-Grand-Service_1.0.8/pak10_dir.vpk", "MaidLash_N7-Grand-Service_1.0.8/previews/01-cover.jpg", "MaidLash_N7-Grand-Service_1.0.8/previews/02-hero-closeup.jpg", "MaidLash_N7-Grand-Service_1.0.8/previews/03-lash-front.png", "MaidLash_N7-Grand-Service_1.0.8/previews/04-lash-back.png", "MaidLash_N7-Grand-Service_1.0.8/previews/05-lash-side.png", "MaidLash_N7-Grand-Service_1.0.8/previews/06-lash-apron.png", "MaidLash_N7-Grand-Service_1.0.8/latest"]
+}

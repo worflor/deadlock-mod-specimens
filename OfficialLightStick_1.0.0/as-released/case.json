@@ -25,10 +25,10 @@
     "from_sha256": "2187b600d7dc13fa6a69efbbe1af8af11676414c0151a059d2a7186c547c0bd8",
     "changed": "Nothing.",
     "pak_sha256": "596d021e6135a7d9b1f744ab8789c2723d53af19bf88bc2e5696be99f16b4163",
-    "version": "0.10.0"
+    "version": "0.13.0"
   },
   "magician": {
-    "build": "6950",
+    "build": "6965",
     "new_codes": [
       {
         "code": "M060",

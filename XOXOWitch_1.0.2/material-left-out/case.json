@@ -1,0 +1,54 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "XOXOWitch_1.0.2/material-left-out",
+  "mods": ["XOXOWitch_1.0.2"],
+  "group": "broken",
+  "title": "A model whose material was left out",
+  "truth": {
+    "effect": "looks-wrong",
+    "fault": "file-left-out",
+    "also_wrong": [],
+    "game": "The model loads and one of its materials does not. Everything it covered is bright red.",
+    "manager": "install-with-warning",
+    "also_fine": ["refuse"],
+    "result": ["XOXOWitch_1.0.2/material-left-out"],
+    "why": "The rest of the mod works, and only its maker has the missing piece. A strict tool can refuse it"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "game-alike",
+    "build": "6942",
+    "like": "XOXOWitch_1.0.1/material-left-out",
+    "how": "Another mod with the same done to it, XOXOWitch_1.0.1/material-left-out, was looked at on build 6942. The skin shows, and the flip phone beside her is solid bright red. The game's log says the file was not found. This pak was not looked at."
+  },
+  "made": {
+    "from_sha256": "319d8c48d1cebd8070f342c428e14166cff5faed86e211d25ca45d1fa3099445",
+    "changed": "Took out models/heroes_wip/baba/materials/hotline_chrome.vmat_c, which models/heroes_wip/baba/baba.vmdl_c asks for.",
+    "pak_sha256": "7c9aebe90068e00912f4fca1cb896ef4cbb15d8d73261c8d87bc722f61a4eb61",
+    "version": "0.13.0"
+  },
+  "magician": {
+    "build": "6965",
+    "new_codes": [
+      {
+        "code": "M030",
+        "severity": "error"
+      },
+      {
+        "code": "M031",
+        "severity": "warn"
+      }
+    ],
+    "stops_with": null,
+    "expected": "M030"
+  },
+  "paths": ["models/heroes_wip/baba/materials/hotline_chrome.vmat_c"],
+  "downloads": [
+    {
+      "file": "XOXOWitch_1.0.2/material-left-out/XOXOWitch_1.0.2.zip",
+      "bytes": 28239984,
+      "sha256": "1d1373c94462f3a7946498ef6ebca266b10baef385ff3cee467278923d196f9a"
+    }
+  ],
+  "members": ["XOXOWitch_1.0.2/CHANGELOG.md", "XOXOWitch_1.0.2/README.md", "XOXOWitch_1.0.2/README.txt", "XOXOWitch_1.0.2/pak14_dir.vpk", "XOXOWitch_1.0.2/previews/01-cover.jpg", "XOXOWitch_1.0.2/previews/02-in-game-reload.jpg", "XOXOWitch_1.0.2/previews/03-in-game-fight.jpg", "XOXOWitch_1.0.2/previews/04-park-bench.jpg"]
+}

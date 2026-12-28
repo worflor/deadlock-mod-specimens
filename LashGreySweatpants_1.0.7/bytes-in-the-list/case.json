@@ -1,0 +1,45 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "LashGreySweatpants_1.0.7/bytes-in-the-list",
+  "mods": ["LashGreySweatpants_1.0.7"],
+  "group": "harmless",
+  "title": "A pak that keeps the start of each file in its list",
+  "truth": {
+    "effect": "as-made",
+    "fault": null,
+    "also_wrong": [],
+    "game": "The game puts the two pieces together.",
+    "manager": "install",
+    "also_fine": [],
+    "result": ["LashGreySweatpants_1.0.7"],
+    "why": "A tool that skips the bytes in the list calls every file damaged. They are fine"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "game-alike",
+    "build": "6947",
+    "like": "LashGreySweatpants_1.0.6/bytes-in-the-list",
+    "how": "Another mod with the same done to it, LashGreySweatpants_1.0.6/bytes-in-the-list, was looked at on build 6947. Lash in his sweatpants with the glass gauntlet, from four sides and throwing punches. The same as the release. This pak was not looked at."
+  },
+  "made": {
+    "from_sha256": "8c31a91f7efb9cadd67f3704c3f52561334c4761bb454ac8cc08d249665362fd",
+    "changed": "Wrote the pak again with the first 1,000 bytes of each file in the list, where the VPK format has a place for them.",
+    "pak_sha256": "7a1506038a6ed488a08ecfa7ae631190cdeb72dce497ca1dac90e93c71900f74",
+    "version": "0.13.0"
+  },
+  "magician": {
+    "build": "6965",
+    "new_codes": [],
+    "stops_with": null,
+    "expected": null
+  },
+  "paths": ["pak10_dir.vpk"],
+  "downloads": [
+    {
+      "file": "LashGreySweatpants_1.0.7/bytes-in-the-list/LashGreySweatpants_1.0.7.zip",
+      "bytes": 34951415,
+      "sha256": "1009dd109e6ef2b92573ebeed8da9437787c95c75130359e2a4525f39f42bf87"
+    }
+  ],
+  "members": ["LashGreySweatpants_1.0.7/CHANGELOG.md", "LashGreySweatpants_1.0.7/README.md", "LashGreySweatpants_1.0.7/README.txt", "LashGreySweatpants_1.0.7/pak10_dir.vpk", "LashGreySweatpants_1.0.7/previews/01-cover.jpg", "LashGreySweatpants_1.0.7/previews/02-standing.jpg", "LashGreySweatpants_1.0.7/previews/03-crouch.jpg", "LashGreySweatpants_1.0.7/previews/04-turned.jpg", "LashGreySweatpants_1.0.7/previews/05-glass-act.jpg", "LashGreySweatpants_1.0.7/previews/06-cold-shoulder.jpg", "LashGreySweatpants_1.0.7/previews/07-center-stage-studio.jpg", "LashGreySweatpants_1.0.7/previews/08-make-it-rain-studio.jpg", "LashGreySweatpants_1.0.7/previews/09-the-chair-studio.jpg", "LashGreySweatpants_1.0.7/previews/10-the-hold.jpg", "LashGreySweatpants_1.0.7/previews/11-the-hold-banner.jpg", "LashGreySweatpants_1.0.7/previews/12-center-stage-routine.jpg", "LashGreySweatpants_1.0.7/previews/13-make-it-rain-routine.jpg", "LashGreySweatpants_1.0.7/previews/14-the-chair-routine.jpg"]
+}

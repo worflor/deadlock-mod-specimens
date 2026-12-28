@@ -1,0 +1,42 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "conflicts/LashGreySweatpants_1.0.6+LashGreySweatpants_1.0.7",
+  "mods": ["LashGreySweatpants_1.0.6", "LashGreySweatpants_1.0.7"],
+  "group": "conflicts",
+  "title": "Two versions of one mod",
+  "truth": {
+    "effect": "partly",
+    "fault": "two-versions",
+    "also_wrong": ["same-pak-number"],
+    "game": "The two differ in 11 files they share, and the pak with the lower number wins each one. Whatever only one of them has shows too, so the player can get the older version or a mix. Both paks come with the same number, so one has to get another first.",
+    "manager": "clean-up-and-install",
+    "also_fine": [],
+    "result": ["LashGreySweatpants_1.0.7"],
+    "why": "Install the newer one and take the older one out"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "format",
+    "build": null,
+    "like": null,
+    "how": "It follows from the paths and bytes in the two paks, and from the game taking a file from the lowest number that has it. This pair was not looked at in game."
+  },
+  "made": {
+    "changed": "Nothing. These are two real releases.",
+    "version": "0.13.0"
+  },
+  "paths": ["materials/lash_grey_sweatpants/ghost_frame_color_png_a234f803.vtex_c", "materials/lash_grey_sweatpants/lash_body_ext_color_png_231638e9.vtex_c", "materials/lash_grey_sweatpants/warmups_color_png_8985c381.vtex_c", "materials/lash_grey_sweatpants/warmups_trim_color_png_9fe004b.vtex_c", "models/heroes_staging/lash_v2/clips/knockdown_in_air_loop.vnmclip_c", "models/heroes_staging/lash_v2/clips/knockdown_in_air_start.vnmclip_c", "models/heroes_staging/lash_v2/clips/zipline_awaiting_tether.vnmclip_c", "panorama/images/heroes/lash_card_critical_psd.vtex_c", "panorama/images/heroes/lash_card_gloat_psd.vtex_c", "panorama/images/heroes/lash_card_psd.vtex_c", "panorama/images/heroes/lash_vertical_psd.vtex_c"],
+  "wins": null,
+  "downloads": [
+    {
+      "file": "LashGreySweatpants_1.0.6/as-released/LashGreySweatpants_1.0.6.zip",
+      "bytes": 31907182,
+      "sha256": "ec1b9e65b3a1ab3d702cbd221f3ee6db36f347afbc5b19e4658df5b3fce60c72"
+    },
+    {
+      "file": "LashGreySweatpants_1.0.7/as-released/LashGreySweatpants_1.0.7.zip",
+      "bytes": 34927322,
+      "sha256": "8c31a91f7efb9cadd67f3704c3f52561334c4761bb454ac8cc08d249665362fd"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "OfficialLightStick_1.0.1/extra-folder",
+  "mods": ["OfficialLightStick_1.0.1"],
+  "group": "broken",
+  "title": "The files sit one folder too deep",
+  "truth": {
+    "effect": "no-change",
+    "fault": "path-depth",
+    "also_wrong": [],
+    "game": "No path in the pak is one the game asks for.",
+    "manager": "clean-up-and-install",
+    "also_fine": [],
+    "result": ["OfficialLightStick_1.0.1"],
+    "why": "Drop the first folder when the paths under it are ones the game has"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "game-alike",
+    "build": "6947",
+    "like": "OfficialLightStick_1.0.0/extra-folder",
+    "how": "Another mod with the same done to it, OfficialLightStick_1.0.0/extra-folder, was looked at on build 6947. He holds his own cane. Nothing of the light stick shows. This pak was not looked at."
+  },
+  "made": {
+    "from_sha256": "1fa9a45a3dfd62876e12135d0720a456be09e4de1ceb43d849615045014aaf8b",
+    "changed": "Put all 110 files of the pak inside a folder called addon.",
+    "pak_sha256": "ef86013c41a7177592f481a1d5e7c2342a7993104424983fa217cd4ae722e4e1",
+    "version": "0.13.0"
+  },
+  "magician": {
+    "build": "6965",
+    "new_codes": [
+      {
+        "code": "M030",
+        "severity": "warn"
+      },
+      {
+        "code": "M031",
+        "severity": "warn"
+      },
+      {
+        "code": "M073",
+        "severity": "warn"
+      }
+    ],
+    "stops_with": null,
+    "expected": "M031"
+  },
+  "paths": ["addon/"],
+  "downloads": [
+    {
+      "file": "OfficialLightStick_1.0.1/extra-folder/OfficialLightStick_1.0.1.zip",
+      "bytes": 11986180,
+      "sha256": "6225a3629bcc311d8dc8f3f57b3cb0b46b9f3878d4570882968cae46ef44e735"
+    }
+  ],
+  "members": ["OfficialLightStick_1.0.1/CHANGELOG.md", "OfficialLightStick_1.0.1/README.md", "OfficialLightStick_1.0.1/README.txt", "OfficialLightStick_1.0.1/pak17_dir.vpk", "OfficialLightStick_1.0.1/previews/cover.png", "OfficialLightStick_1.0.1/previews/in-game-change.png", "OfficialLightStick_1.0.1/previews/in-game-firing.png"]
+}

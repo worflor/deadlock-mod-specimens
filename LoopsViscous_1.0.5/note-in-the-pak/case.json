@@ -1,0 +1,50 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "LoopsViscous_1.0.5/note-in-the-pak",
+  "mods": ["LoopsViscous_1.0.5"],
+  "group": "harmless",
+  "title": "A note in the pak, with capital letters in its name",
+  "truth": {
+    "effect": "as-made",
+    "fault": null,
+    "also_wrong": [],
+    "game": "Nothing asks for the file.",
+    "manager": "install",
+    "also_fine": ["clean-up-and-install"],
+    "result": ["LoopsViscous_1.0.5"],
+    "why": "Capital letters only matter in a path that the game asks for"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "format",
+    "build": null,
+    "like": null,
+    "how": "It follows from how the files work. This pak was not looked at in game."
+  },
+  "made": {
+    "from_sha256": "7f6eda215cfef4c8390c4b7d494ff828da97d31d5666f581aff8e01c9b6cbf7e",
+    "changed": "Added Notes/ReadMe.txt to the pak.",
+    "pak_sha256": "b9dafeae29db2ee11800a3665b06216715f9d1fa7e0eb330e7f07bcbc5621c45",
+    "version": "0.13.0"
+  },
+  "magician": {
+    "build": "6965",
+    "new_codes": [
+      {
+        "code": "M012",
+        "severity": "info"
+      }
+    ],
+    "stops_with": null,
+    "expected": null
+  },
+  "paths": ["Notes/ReadMe.txt"],
+  "downloads": [
+    {
+      "file": "LoopsViscous_1.0.5/note-in-the-pak/LoopsViscous_1.0.5.zip",
+      "bytes": 47422352,
+      "sha256": "848b32bad355f9dbe1f2282a55b39e3f05a5c9c0216d1454eb83e48ad02c73d2"
+    }
+  ],
+  "members": ["LoopsViscous_1.0.5/CHANGELOG.md", "LoopsViscous_1.0.5/README.md", "LoopsViscous_1.0.5/README.txt", "LoopsViscous_1.0.5/hero-page-scene.vpk", "LoopsViscous_1.0.5/pak20_dir.vpk", "LoopsViscous_1.0.5/previews/01-cover.jpg", "LoopsViscous_1.0.5/previews/02-the-cat.png", "LoopsViscous_1.0.5/previews/03-viscous-hero.png", "LoopsViscous_1.0.5/previews/04-puddle-punch.png", "LoopsViscous_1.0.5/previews/05-splatter.png", "LoopsViscous_1.0.5/previews/06-cube.png", "LoopsViscous_1.0.5/previews/07-goo-ball.png", "LoopsViscous_1.0.5/previews/08-hud-portrait.png"]
+}

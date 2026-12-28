@@ -1,0 +1,50 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "LashGreySweatpants_1.0.7/texture-left-out",
+  "mods": ["LashGreySweatpants_1.0.7"],
+  "group": "broken",
+  "title": "A material whose colour texture was left out",
+  "truth": {
+    "effect": "looks-wrong",
+    "fault": "file-left-out",
+    "also_wrong": [],
+    "game": "The material loads and its texture does not. What it covers is drawn wrong or not at all.",
+    "manager": "install-with-warning",
+    "also_fine": ["refuse"],
+    "result": ["LashGreySweatpants_1.0.7/texture-left-out"],
+    "why": "The rest of the mod works, and only its maker has the missing piece. A strict tool can refuse it"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "game-alike",
+    "build": "6947",
+    "like": "OfficialLightStick_1.0.0/texture-left-out",
+    "how": "Another mod with the same done to it, OfficialLightStick_1.0.0/texture-left-out, was looked at on build 6947. Easy to miss: the piece it covers is the end of the handle, inside his fist, and a few bright pink pixels show between his fingers. The game's log says the file was not found. This pak was not looked at."
+  },
+  "made": {
+    "from_sha256": "8c31a91f7efb9cadd67f3704c3f52561334c4761bb454ac8cc08d249665362fd",
+    "changed": "Took out materials/lash_grey_sweatpants/lash_body_ext_color_png_231638e9.vtex_c, which materials/lash_grey_sweatpants/lash_body_ext.vmat_c asks for.",
+    "pak_sha256": "ebbdf8a56defa526464c89d204e468fadf08f1c34843db4e2a350c64d138c373",
+    "version": "0.13.0"
+  },
+  "magician": {
+    "build": "6965",
+    "new_codes": [
+      {
+        "code": "M030",
+        "severity": "error"
+      }
+    ],
+    "stops_with": null,
+    "expected": "M030"
+  },
+  "paths": ["materials/lash_grey_sweatpants/lash_body_ext_color_png_231638e9.vtex_c"],
+  "downloads": [
+    {
+      "file": "LashGreySweatpants_1.0.7/texture-left-out/LashGreySweatpants_1.0.7.zip",
+      "bytes": 29045029,
+      "sha256": "089ad1a5b9244412857801b93cb89c978eae8ba3e9d2f0e13e6087473d062ca2"
+    }
+  ],
+  "members": ["LashGreySweatpants_1.0.7/CHANGELOG.md", "LashGreySweatpants_1.0.7/README.md", "LashGreySweatpants_1.0.7/README.txt", "LashGreySweatpants_1.0.7/pak10_dir.vpk", "LashGreySweatpants_1.0.7/previews/01-cover.jpg", "LashGreySweatpants_1.0.7/previews/02-standing.jpg", "LashGreySweatpants_1.0.7/previews/03-crouch.jpg", "LashGreySweatpants_1.0.7/previews/04-turned.jpg", "LashGreySweatpants_1.0.7/previews/05-glass-act.jpg", "LashGreySweatpants_1.0.7/previews/06-cold-shoulder.jpg", "LashGreySweatpants_1.0.7/previews/07-center-stage-studio.jpg", "LashGreySweatpants_1.0.7/previews/08-make-it-rain-studio.jpg", "LashGreySweatpants_1.0.7/previews/09-the-chair-studio.jpg", "LashGreySweatpants_1.0.7/previews/10-the-hold.jpg", "LashGreySweatpants_1.0.7/previews/11-the-hold-banner.jpg", "LashGreySweatpants_1.0.7/previews/12-center-stage-routine.jpg", "LashGreySweatpants_1.0.7/previews/13-make-it-rain-routine.jpg", "LashGreySweatpants_1.0.7/previews/14-the-chair-routine.jpg"]
+}

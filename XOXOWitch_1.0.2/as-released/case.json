@@ -1,0 +1,50 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "XOXOWitch_1.0.2/as-released",
+  "mods": ["XOXOWitch_1.0.2"],
+  "group": "works",
+  "title": "The mod as it was released",
+  "truth": {
+    "effect": "as-made",
+    "fault": null,
+    "also_wrong": [],
+    "game": "It loads and shows as its maker meant.",
+    "manager": "install",
+    "also_fine": [],
+    "result": ["XOXOWitch_1.0.2"],
+    "why": "It is the working mod that the other cases here are made from"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "released",
+    "build": "6965",
+    "like": null,
+    "how": "Its own notes say that it was made for build 6965. Nothing in it is missing or out of date on this one. This pak was not looked at again."
+  },
+  "made": {
+    "from_sha256": "319d8c48d1cebd8070f342c428e14166cff5faed86e211d25ca45d1fa3099445",
+    "changed": "Nothing.",
+    "pak_sha256": "8f303be1b89469e2f808cb6158a3e4bcac81c955c3fe5d26c2cc57bcc4da4141",
+    "version": "0.13.0"
+  },
+  "magician": {
+    "build": "6965",
+    "new_codes": [
+      {
+        "code": "M060",
+        "severity": "info"
+      }
+    ],
+    "stops_with": null,
+    "expected": null
+  },
+  "paths": [],
+  "downloads": [
+    {
+      "file": "XOXOWitch_1.0.2/as-released/XOXOWitch_1.0.2.zip",
+      "bytes": 27958532,
+      "sha256": "319d8c48d1cebd8070f342c428e14166cff5faed86e211d25ca45d1fa3099445"
+    }
+  ],
+  "members": ["XOXOWitch_1.0.2/CHANGELOG.md", "XOXOWitch_1.0.2/README.md", "XOXOWitch_1.0.2/README.txt", "XOXOWitch_1.0.2/pak14_dir.vpk", "XOXOWitch_1.0.2/previews/01-cover.jpg", "XOXOWitch_1.0.2/previews/02-in-game-reload.jpg", "XOXOWitch_1.0.2/previews/03-in-game-fight.jpg", "XOXOWitch_1.0.2/previews/04-park-bench.jpg"]
+}

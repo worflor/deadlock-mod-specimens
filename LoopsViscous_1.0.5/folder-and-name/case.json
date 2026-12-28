@@ -1,0 +1,74 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "LoopsViscous_1.0.5/folder-and-name",
+  "mods": ["LoopsViscous_1.0.5"],
+  "group": "broken",
+  "title": "A folder too deep, in a pak with a name of its own",
+  "truth": {
+    "effect": "no-change",
+    "fault": "path-depth",
+    "also_wrong": ["pak-name"],
+    "game": "The game leaves the pak alone for its name. With a number, no path in it would be one the game asks for.",
+    "manager": "clean-up-and-install",
+    "also_fine": [],
+    "result": ["LoopsViscous_1.0.5"],
+    "why": "Two things are wrong, and putting one right shows nothing yet. Drop the first folder and give the pak a free number"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "format",
+    "build": null,
+    "like": null,
+    "how": "It follows from how the files work. This pak was not looked at in game."
+  },
+  "made": {
+    "from_sha256": "7f6eda215cfef4c8390c4b7d494ff828da97d31d5666f581aff8e01c9b6cbf7e",
+    "changed": "Put all 499 files of the pak inside a folder called addon, and renamed pak20_dir.vpk to loopsviscous_dir.vpk.",
+    "pak_sha256": "4b098633b6744b93553beb672f6681a31801c03cc2ca3eeb1575cf9f5a1eb84d",
+    "version": "0.13.0"
+  },
+  "magician": {
+    "build": "6965",
+    "new_codes": [
+      {
+        "code": "M030",
+        "severity": "warn"
+      },
+      {
+        "code": "M031",
+        "severity": "warn"
+      },
+      {
+        "code": "M050",
+        "severity": "warn"
+      },
+      {
+        "code": "M063",
+        "severity": "warn"
+      },
+      {
+        "code": "M073",
+        "severity": "warn"
+      },
+      {
+        "code": "M173",
+        "severity": "error"
+      },
+      {
+        "code": "M176",
+        "severity": "warn"
+      }
+    ],
+    "stops_with": null,
+    "expected": "M031"
+  },
+  "paths": ["addon/", "loopsviscous_dir.vpk"],
+  "downloads": [
+    {
+      "file": "LoopsViscous_1.0.5/folder-and-name/LoopsViscous_1.0.5.zip",
+      "bytes": 47422307,
+      "sha256": "35de9d6bc8661e0a44444b52bded9fd1b77755aad1578ac9f299f23f6c50d846"
+    }
+  ],
+  "members": ["LoopsViscous_1.0.5/CHANGELOG.md", "LoopsViscous_1.0.5/README.md", "LoopsViscous_1.0.5/README.txt", "LoopsViscous_1.0.5/hero-page-scene.vpk", "LoopsViscous_1.0.5/loopsviscous_dir.vpk", "LoopsViscous_1.0.5/previews/01-cover.jpg", "LoopsViscous_1.0.5/previews/02-the-cat.png", "LoopsViscous_1.0.5/previews/03-viscous-hero.png", "LoopsViscous_1.0.5/previews/04-puddle-punch.png", "LoopsViscous_1.0.5/previews/05-splatter.png", "LoopsViscous_1.0.5/previews/06-cube.png", "LoopsViscous_1.0.5/previews/07-goo-ball.png", "LoopsViscous_1.0.5/previews/08-hud-portrait.png"]
+}

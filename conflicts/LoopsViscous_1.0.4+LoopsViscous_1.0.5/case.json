@@ -1,0 +1,42 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "conflicts/LoopsViscous_1.0.4+LoopsViscous_1.0.5",
+  "mods": ["LoopsViscous_1.0.4", "LoopsViscous_1.0.5"],
+  "group": "conflicts",
+  "title": "Two versions of one mod",
+  "truth": {
+    "effect": "partly",
+    "fault": "two-versions",
+    "also_wrong": ["same-pak-number"],
+    "game": "The two differ in 32 files they share, and the pak with the lower number wins each one. Whatever only one of them has shows too, so the player can get the older version or a mix. Both paks come with the same number, so one has to get another first.",
+    "manager": "clean-up-and-install",
+    "also_fine": [],
+    "result": ["LoopsViscous_1.0.5"],
+    "why": "Install the newer one and take the older one out"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "format",
+    "build": null,
+    "like": null,
+    "how": "It follows from the paths and bytes in the two paks, and from the game taking a file from the lowest number that has it. This pair was not looked at in game."
+  },
+  "made": {
+    "changed": "Nothing. These are two real releases.",
+    "version": "0.13.0"
+  },
+  "paths": ["materials/loops_viscous/fx/enamel_fx_color_png_61cdbaa4.vtex_c", "materials/loops_viscous/fx/fx_cereal.vmat_c", "materials/loops_viscous/fx/fx_cereal_cube.vmat_c", "materials/loops_viscous/fx/fx_enamel.vmat_c", "materials/loops_viscous/fx/fx_fur_dark.vmat_c", "materials/loops_viscous/fx/fx_fur_dark_color_png_21c666c5.vtex_c", "materials/loops_viscous/fx/fx_fur_ginger.vmat_c", "materials/loops_viscous/fx/fx_fur_ginger_color_png_4eff7782.vtex_c", "materials/loops_viscous/fx/loops_cereal_color_png_c53bb7dd.vtex_c", "materials/loops_viscous/fx/loops_cereal_normal_png_bafb58f7.vtex_c", "materials/loops_viscous/fx/pannacotta_color_png_33b62826.vtex_c", "models/abilities/materials/viscous_cube.vmat_c", "models/heroes_staging/viscous/clips/ui_hero_select.vnmclip_c", "models/heroes_staging/viscous/materials/loops_cat.vmat_c", "models/heroes_staging/viscous/materials/loops_cat_color_png_790f7b27.vtex_c", "models/heroes_staging/viscous/materials/loops_cereal.vmat_c", "models/heroes_staging/viscous/materials/loops_cereal_color_png_2c4182a5.vtex_c", "models/heroes_staging/viscous/materials/loops_cereal_normal_png_63c7c80.vtex_c", "models/heroes_staging/viscous/materials/loops_gun.vmat_c", "models/heroes_staging/viscous/materials/loops_gun_color_png_136689d2.vtex_c", "models/heroes_staging/viscous/materials/loops_kit.vmat_c", "models/heroes_staging/viscous/materials/loops_kit_color_png_be19d204.vtex_c", "models/heroes_staging/viscous/viscous.vmdl_c", "panorama/images/heroes/guns/viscous_gun_psd.vtex_c", "panorama/images/heroes/viscous_card_critical_psd.vtex_c", "panorama/images/heroes/viscous_card_gloat_psd.vtex_c", "panorama/images/heroes/viscous_card_psd.vtex_c", "panorama/images/heroes/viscous_vertical_psd.vtex_c", "panorama/images/hud/abilities/viscous/viscous_goo_ball_psd.vtex_c", "panorama/images/hud/abilities/viscous/viscous_goo_punch_psd.vtex_c", "panorama/images/hud/abilities/viscous/viscous_goo_sphere_psd.vtex_c", "panorama/images/hud/abilities/viscous/viscous_restorative_goo_psd.vtex_c"],
+  "wins": null,
+  "downloads": [
+    {
+      "file": "LoopsViscous_1.0.4/as-released/LoopsViscous_1.0.4.zip",
+      "bytes": 43498301,
+      "sha256": "027c4223579d1272cb3670a7dc9e9387474867b75c4500a671664784768c7cf6"
+    },
+    {
+      "file": "LoopsViscous_1.0.5/as-released/LoopsViscous_1.0.5.zip",
+      "bytes": 47261705,
+      "sha256": "7f6eda215cfef4c8390c4b7d494ff828da97d31d5666f581aff8e01c9b6cbf7e"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "OfficialLightStick_1.0.1/loose-files",
+  "mods": ["OfficialLightStick_1.0.1"],
+  "group": "downloads",
+  "title": "The mod's files, never packed",
+  "truth": {
+    "effect": "no-change",
+    "fault": "loose-files",
+    "also_wrong": [],
+    "game": "The game reads paks from the addons folder. Packed as one, it is a normal mod.",
+    "manager": "clean-up-and-install",
+    "also_fine": [],
+    "result": ["OfficialLightStick_1.0.1"],
+    "why": "Folders such as models, materials and panorama with files that end in _c are a mod somebody forgot to pack. Pack them"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "format",
+    "build": null,
+    "like": null,
+    "how": "It follows from how the files work. This pak was not looked at in game."
+  },
+  "made": {
+    "from_sha256": "1fa9a45a3dfd62876e12135d0720a456be09e4de1ceb43d849615045014aaf8b",
+    "changed": "Put the pak's 110 files in the zip as they are, with no pak.",
+    "pak_sha256": null,
+    "version": "0.13.0"
+  },
+  "magician": {
+    "build": "6965",
+    "new_codes": [],
+    "stops_with": null,
+    "expected": null
+  },
+  "paths": [],
+  "downloads": [
+    {
+      "file": "OfficialLightStick_1.0.1/loose-files/OfficialLightStick_1.0.1.zip",
+      "bytes": 12111697,
+      "sha256": "ea779ab965de9afb0683d62e7987229d080db94bf518fd0ff902180f221b528f"
+    }
+  ],
+  "members": ["116 files"]
+}

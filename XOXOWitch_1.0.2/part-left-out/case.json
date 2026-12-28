@@ -1,0 +1,45 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "XOXOWitch_1.0.2/part-left-out",
+  "mods": ["XOXOWitch_1.0.2"],
+  "group": "broken",
+  "title": "Half of a pak in two files",
+  "truth": {
+    "effect": "no-change",
+    "fault": "part-left-out",
+    "also_wrong": [],
+    "game": "The pak's list points into a file that is not there, so the game can't read anything in it.",
+    "manager": "refuse",
+    "also_fine": [],
+    "result": null,
+    "why": "Half of the download is missing, and nothing here puts it back"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "format",
+    "build": null,
+    "like": null,
+    "how": "It follows from how the files work. This pak was not looked at in game."
+  },
+  "made": {
+    "from_sha256": "319d8c48d1cebd8070f342c428e14166cff5faed86e211d25ca45d1fa3099445",
+    "changed": "Split the pak into its list, pak14_dir.vpk, and its files, pak14_000.vpk. Left the second out.",
+    "pak_sha256": "999e142fd9adca2ce7961cebd2d06ea7360f30ee49c18bd893dc7d3d1dab6461",
+    "version": "0.13.0"
+  },
+  "magician": {
+    "build": "6965",
+    "new_codes": [],
+    "stops_with": "bad vpk: pak14_000.vpk is missing: this pak is only the list, and models/heroes_wip/baba/materials/hotline_chrome.vmat_c is in that part of it",
+    "expected": null
+  },
+  "paths": ["pak14_000.vpk"],
+  "downloads": [
+    {
+      "file": "XOXOWitch_1.0.2/part-left-out/XOXOWitch_1.0.2.zip",
+      "bytes": 1115531,
+      "sha256": "7460075f86d873112b744f746ebdf2756fb33f361c0d287cf3c99e4f8673ff95"
+    }
+  ],
+  "members": ["XOXOWitch_1.0.2/CHANGELOG.md", "XOXOWitch_1.0.2/README.md", "XOXOWitch_1.0.2/README.txt", "XOXOWitch_1.0.2/pak14_dir.vpk", "XOXOWitch_1.0.2/previews/01-cover.jpg", "XOXOWitch_1.0.2/previews/02-in-game-reload.jpg", "XOXOWitch_1.0.2/previews/03-in-game-fight.jpg", "XOXOWitch_1.0.2/previews/04-park-bench.jpg"]
+}

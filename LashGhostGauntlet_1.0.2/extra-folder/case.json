@@ -25,10 +25,10 @@
     "from_sha256": "106aaa7ca18601fd682e5dc3c23643cd417875d61dc294dd325d8297d35e4bf5",
     "changed": "Put all 7 files of the pak inside a folder called lashghostgauntlet.",
     "pak_sha256": "f7b22e01064de4340b0df41cca4f77b9e0bad6ee2349a7573aa70e76173651dc",
-    "version": "0.10.0"
+    "version": "0.13.0"
   },
   "magician": {
-    "build": "6950",
+    "build": "6965",
     "new_codes": [
       {
         "code": "M030",

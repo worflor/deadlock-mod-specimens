@@ -1,0 +1,42 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "conflicts/OfficialLightStick_1.0.1+VenatorGreySweatpants_1.0.2",
+  "mods": ["OfficialLightStick_1.0.1", "VenatorGreySweatpants_1.0.2"],
+  "group": "conflicts",
+  "title": "Two mods that have nothing to do with each other",
+  "truth": {
+    "effect": "as-made",
+    "fault": null,
+    "also_wrong": [],
+    "game": "Neither gets in the way of the other.",
+    "manager": "install",
+    "also_fine": [],
+    "result": ["OfficialLightStick_1.0.1", "VenatorGreySweatpants_1.0.2"],
+    "why": "No path is in both, and neither changes a file of the game's that the other uses"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "format",
+    "build": null,
+    "like": null,
+    "how": "It follows from the paths in the two paks and what their files ask for. This pair was not looked at in game."
+  },
+  "made": {
+    "changed": "Nothing. These are two real releases.",
+    "version": "0.13.0"
+  },
+  "paths": [],
+  "wins": null,
+  "downloads": [
+    {
+      "file": "OfficialLightStick_1.0.1/as-released/OfficialLightStick_1.0.1.zip",
+      "bytes": 11960484,
+      "sha256": "1fa9a45a3dfd62876e12135d0720a456be09e4de1ceb43d849615045014aaf8b"
+    },
+    {
+      "file": "VenatorGreySweatpants_1.0.2/as-released/VenatorGreySweatpants_1.0.2.zip",
+      "bytes": 78731570,
+      "sha256": "0d926199e5e0cb38b525d3b08157166a763034696fc2ef143d597dac07cc76c8"
+    }
+  ]
+}

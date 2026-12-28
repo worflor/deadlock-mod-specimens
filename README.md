@@ -15,9 +15,9 @@ It's for anyone who builds something that touches Deadlock mods: a mod manager, 
 
 Every case is a folder with a `README.md` to read and a `case.json` for programs:
 
-- [a model whose material was left out](https://github.com/worflor/deadlock-mod-specimens/tree/main/XOXOWitch_1.0.1/material-left-out)
+- [a model whose material was left out](https://github.com/worflor/deadlock-mod-specimens/tree/main/XOXOWitch_1.0.2/material-left-out)
 - [an old name that nobody misses](https://github.com/worflor/deadlock-mod-specimens/tree/main/LashGhostGauntlet_1.0.0/as-released)
-- [a mod that another one hides](https://github.com/worflor/deadlock-mod-specimens/tree/main/conflicts/LashGhostGauntlet_1.0.2%2BLashGreySweatpants_1.0.6)
+- [a mod that another one hides](https://github.com/worflor/deadlock-mod-specimens/tree/main/conflicts/LashGhostGauntlet_1.0.2%2BLashGreySweatpants_1.0.7)
 
 `index.json` has them all in one file, and [SCHEMA.md](SCHEMA.md) explains every field.
 

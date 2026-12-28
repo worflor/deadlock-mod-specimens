@@ -1,0 +1,54 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "XOXOWitch_1.0.2/sprite-left-out",
+  "mods": ["XOXOWitch_1.0.2"],
+  "group": "broken",
+  "title": "An effect whose picture was left out",
+  "truth": {
+    "effect": "looks-wrong",
+    "fault": "file-left-out",
+    "also_wrong": [],
+    "game": "The effect runs, and the picture it draws with does not load.",
+    "manager": "install-with-warning",
+    "also_fine": ["refuse"],
+    "result": ["XOXOWitch_1.0.2/sprite-left-out"],
+    "why": "The rest of the mod works, and only its maker has the missing piece. A strict tool can refuse it"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "game-alike",
+    "build": "6942",
+    "like": "OfficialLightStick_1.0.0/sprite-left-out",
+    "how": "Another mod with the same done to it, OfficialLightStick_1.0.0/sprite-left-out, was looked at on build 6942. The stick and its badge show. The handle stays one flat dark red and never lights in the badge's colour. The game's log says the file was not found. This pak was not looked at."
+  },
+  "made": {
+    "from_sha256": "319d8c48d1cebd8070f342c428e14166cff5faed86e211d25ca45d1fa3099445",
+    "changed": "Took out materials/particle/xoxo/xoxo_sparkle.vtex_c, which particles/weapon_fx/baba/baba_tracer_magic.vpcf_c and 3 more ask for.",
+    "pak_sha256": "5222aeff0075e7c1c797b722fb1c543556302e1a315280dcc6181dbe291e66d3",
+    "version": "0.13.0"
+  },
+  "magician": {
+    "build": "6965",
+    "new_codes": [
+      {
+        "code": "M030",
+        "severity": "error"
+      },
+      {
+        "code": "M144",
+        "severity": "warn"
+      }
+    ],
+    "stops_with": null,
+    "expected": "M030"
+  },
+  "paths": ["materials/particle/xoxo/xoxo_sparkle.vtex_c"],
+  "downloads": [
+    {
+      "file": "XOXOWitch_1.0.2/sprite-left-out/XOXOWitch_1.0.2.zip",
+      "bytes": 28214600,
+      "sha256": "73b660ac4d7fbc0f4143545c68150f6714e09e215ef14f0998ca63f5c12dfa40"
+    }
+  ],
+  "members": ["XOXOWitch_1.0.2/CHANGELOG.md", "XOXOWitch_1.0.2/README.md", "XOXOWitch_1.0.2/README.txt", "XOXOWitch_1.0.2/pak14_dir.vpk", "XOXOWitch_1.0.2/previews/01-cover.jpg", "XOXOWitch_1.0.2/previews/02-in-game-reload.jpg", "XOXOWitch_1.0.2/previews/03-in-game-fight.jpg", "XOXOWitch_1.0.2/previews/04-park-bench.jpg"]
+}

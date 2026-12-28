@@ -1,0 +1,45 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "LoopsViscous_1.0.5/zip-in-a-zip",
+  "mods": ["LoopsViscous_1.0.5"],
+  "group": "downloads",
+  "title": "The mod in a zip inside the zip",
+  "truth": {
+    "effect": "as-made",
+    "fault": "zip-in-a-zip",
+    "also_wrong": [],
+    "game": "The pak is a normal one.",
+    "manager": "clean-up-and-install",
+    "also_fine": ["install-with-warning"],
+    "result": ["LoopsViscous_1.0.5"],
+    "why": "Open one zip further and no more, with the same limits on size as the first"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "format",
+    "build": null,
+    "like": null,
+    "how": "It follows from how the files work. This pak was not looked at in game."
+  },
+  "made": {
+    "from_sha256": "7f6eda215cfef4c8390c4b7d494ff828da97d31d5666f581aff8e01c9b6cbf7e",
+    "changed": "Put the whole download in a second zip.",
+    "pak_sha256": "35b9cc2f2a4de33dd826a14103a176db4706c32cd4e840dd7624fd7bdf915bab",
+    "version": "0.13.0"
+  },
+  "magician": {
+    "build": "6965",
+    "new_codes": [],
+    "stops_with": null,
+    "expected": null
+  },
+  "paths": ["LoopsViscous_1.0.5.zip"],
+  "downloads": [
+    {
+      "file": "LoopsViscous_1.0.5/zip-in-a-zip/LoopsViscous_1.0.5.zip",
+      "bytes": 47422430,
+      "sha256": "ac3b987454ec1f21cafd01a5dd91983d5fb399887ac4f3cf5eea297eb39cab9b"
+    }
+  ],
+  "members": ["LoopsViscous_1.0.5.zip"]
+}

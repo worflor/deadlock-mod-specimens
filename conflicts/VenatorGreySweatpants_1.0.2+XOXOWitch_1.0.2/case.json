@@ -1,0 +1,42 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "conflicts/VenatorGreySweatpants_1.0.2+XOXOWitch_1.0.2",
+  "mods": ["VenatorGreySweatpants_1.0.2", "XOXOWitch_1.0.2"],
+  "group": "conflicts",
+  "title": "Two mods that have nothing to do with each other",
+  "truth": {
+    "effect": "as-made",
+    "fault": null,
+    "also_wrong": [],
+    "game": "Neither gets in the way of the other.",
+    "manager": "install",
+    "also_fine": [],
+    "result": ["VenatorGreySweatpants_1.0.2", "XOXOWitch_1.0.2"],
+    "why": "No path is in both, and neither changes a file of the game's that the other uses"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "format",
+    "build": null,
+    "like": null,
+    "how": "It follows from the paths in the two paks and what their files ask for. This pair was not looked at in game."
+  },
+  "made": {
+    "changed": "Nothing. These are two real releases.",
+    "version": "0.13.0"
+  },
+  "paths": [],
+  "wins": null,
+  "downloads": [
+    {
+      "file": "VenatorGreySweatpants_1.0.2/as-released/VenatorGreySweatpants_1.0.2.zip",
+      "bytes": 78731570,
+      "sha256": "0d926199e5e0cb38b525d3b08157166a763034696fc2ef143d597dac07cc76c8"
+    },
+    {
+      "file": "XOXOWitch_1.0.2/as-released/XOXOWitch_1.0.2.zip",
+      "bytes": 27958532,
+      "sha256": "319d8c48d1cebd8070f342c428e14166cff5faed86e211d25ca45d1fa3099445"
+    }
+  ]
+}

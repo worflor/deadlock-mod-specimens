@@ -1,0 +1,45 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "MaidLash_N7-Grand-Service_1.0.8/saved-again",
+  "mods": ["MaidLash_N7-Grand-Service_1.0.8"],
+  "group": "harmless",
+  "title": "Files saved again with nothing changed",
+  "truth": {
+    "effect": "as-made",
+    "fault": null,
+    "also_wrong": [],
+    "game": "The game reads the same values from them.",
+    "manager": "install",
+    "also_fine": [],
+    "result": ["MaidLash_N7-Grand-Service_1.0.8/saved-again"],
+    "why": "Other bytes are not another mod. Compare what is in a file before saying that it changed"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "game-alike",
+    "build": "6947",
+    "like": "XOXOWitch_1.0.1/saved-again",
+    "how": "Another mod with the same done to it, XOXOWitch_1.0.1/saved-again, was looked at on build 6947. The witch on her bench, from four sides. The same as the release. This pak was not looked at."
+  },
+  "made": {
+    "from_sha256": "e0770bf9da2be843d173d71eee6cae5c2694b8feb60d13ffd9ca515628f829d2",
+    "changed": "Saved materials/maid_lash/fx/cloche_flash.vmat_c, particles/abilities/lash/final_strike_impact.vpcf_c, soundevents/hero/lash.vsndevts_c again with the same values. The bytes differ and nothing else does.",
+    "pak_sha256": "5469529a71d89040f50e3c831d632206f5ad0d825701bee6dd598e0cda33460c",
+    "version": "0.13.0"
+  },
+  "magician": {
+    "build": "6965",
+    "new_codes": [],
+    "stops_with": null,
+    "expected": null
+  },
+  "paths": ["materials/maid_lash/fx/cloche_flash.vmat_c", "particles/abilities/lash/final_strike_impact.vpcf_c", "soundevents/hero/lash.vsndevts_c"],
+  "downloads": [
+    {
+      "file": "MaidLash_N7-Grand-Service_1.0.8/saved-again/MaidLash_N7-Grand-Service_1.0.8.zip",
+      "bytes": 57510242,
+      "sha256": "f37f94c94274125a3b0c27bcf91b6912d380c1f040d91a38497345e5043b89e7"
+    }
+  ],
+  "members": ["MaidLash_N7-Grand-Service_1.0.8/CHANGELOG.md", "MaidLash_N7-Grand-Service_1.0.8/README.md", "MaidLash_N7-Grand-Service_1.0.8/README.txt", "MaidLash_N7-Grand-Service_1.0.8/hero-page-scene.vpk", "MaidLash_N7-Grand-Service_1.0.8/pak10_dir.vpk", "MaidLash_N7-Grand-Service_1.0.8/previews/01-cover.jpg", "MaidLash_N7-Grand-Service_1.0.8/previews/02-hero-closeup.jpg", "MaidLash_N7-Grand-Service_1.0.8/previews/03-lash-front.png", "MaidLash_N7-Grand-Service_1.0.8/previews/04-lash-back.png", "MaidLash_N7-Grand-Service_1.0.8/previews/05-lash-side.png", "MaidLash_N7-Grand-Service_1.0.8/previews/06-lash-apron.png"]
+}

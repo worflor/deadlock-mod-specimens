@@ -25,10 +25,10 @@
     "from_sha256": "ec1b9e65b3a1ab3d702cbd221f3ee6db36f347afbc5b19e4658df5b3fce60c72",
     "changed": "Nothing.",
     "pak_sha256": "cba9ceebf5dcc9eaf335c649479c7b17a0816af63244c0978cd82dbf6d0ae14f",
-    "version": "0.10.0"
+    "version": "0.13.0"
   },
   "magician": {
-    "build": "6950",
+    "build": "6965",
     "new_codes": [
       {
         "code": "M060",
@@ -37,6 +37,10 @@
       {
         "code": "M090",
         "severity": "warn"
+      },
+      {
+        "code": "M181",
+        "severity": "error"
       }
     ],
     "stops_with": null,

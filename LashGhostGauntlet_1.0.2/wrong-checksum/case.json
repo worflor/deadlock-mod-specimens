@@ -25,14 +25,14 @@
     "from_sha256": "106aaa7ca18601fd682e5dc3c23643cd417875d61dc294dd325d8297d35e4bf5",
     "changed": "Changed the checksum that the pak's list gives for models/heroes_wip/lash/materials/lash_glove.vmat_c. The file is untouched.",
     "pak_sha256": "330a3541e025863ae15f77da4531cbc7f6f5698d10d3aa15feb8af7e7f94fd33",
-    "version": "0.10.0"
+    "version": "0.13.0"
   },
   "magician": {
-    "build": "6950",
+    "build": "6965",
     "new_codes": [
       {
         "code": "M020",
-        "severity": "warn"
+        "severity": "error"
       }
     ],
     "stops_with": null,

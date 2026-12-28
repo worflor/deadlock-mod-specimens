@@ -1,0 +1,42 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "conflicts/MaidLash_N7-Grand-Service_1.0.8+OfficialLightStick_1.0.1+same-number",
+  "mods": ["MaidLash_N7-Grand-Service_1.0.8", "OfficialLightStick_1.0.1"],
+  "group": "conflicts",
+  "title": "Two mods whose paks have the same number",
+  "truth": {
+    "effect": "partly",
+    "fault": "same-pak-number",
+    "also_wrong": [],
+    "game": "Copied as they are, OfficialLightStick_1.0.1 overwrites MaidLash_N7-Grand-Service_1.0.8 and only one shows. With a number each, both show as their maker meant.",
+    "manager": "clean-up-and-install",
+    "also_fine": [],
+    "result": ["MaidLash_N7-Grand-Service_1.0.8", "OfficialLightStick_1.0.1"],
+    "why": "No path is in both, so give one a free number and install the two"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "format",
+    "build": null,
+    "like": null,
+    "how": "Two files in one folder can't have the same name. This pair was not looked at in game."
+  },
+  "made": {
+    "changed": "Nothing to MaidLash_N7-Grand-Service_1.0.8. In the copy of OfficialLightStick_1.0.1 here, pak17_dir.vpk is called pak10_dir.vpk, and MaidLash_N7-Grand-Service_1.0.8 has pak10_dir.vpk.",
+    "version": "0.13.0"
+  },
+  "paths": [],
+  "wins": null,
+  "downloads": [
+    {
+      "file": "MaidLash_N7-Grand-Service_1.0.8/as-released/MaidLash_N7-Grand-Service_1.0.8.zip",
+      "bytes": 57309410,
+      "sha256": "e0770bf9da2be843d173d71eee6cae5c2694b8feb60d13ffd9ca515628f829d2"
+    },
+    {
+      "file": "conflicts/MaidLash_N7-Grand-Service_1.0.8+OfficialLightStick_1.0.1+same-number/OfficialLightStick_1.0.1.zip",
+      "bytes": 11986174,
+      "sha256": "b08652a839806d089b043d2793fcdc08022b1dc716ea4975359a437b7b8bc07d"
+    }
+  ]
+}

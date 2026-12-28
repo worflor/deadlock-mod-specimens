@@ -1,0 +1,50 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "MaidLash_N7-Grand-Service_1.0.8/note-in-the-pak",
+  "mods": ["MaidLash_N7-Grand-Service_1.0.8"],
+  "group": "harmless",
+  "title": "A note in the pak, with capital letters in its name",
+  "truth": {
+    "effect": "as-made",
+    "fault": null,
+    "also_wrong": [],
+    "game": "Nothing asks for the file.",
+    "manager": "install",
+    "also_fine": ["clean-up-and-install"],
+    "result": ["MaidLash_N7-Grand-Service_1.0.8"],
+    "why": "Capital letters only matter in a path that the game asks for"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "format",
+    "build": null,
+    "like": null,
+    "how": "It follows from how the files work. This pak was not looked at in game."
+  },
+  "made": {
+    "from_sha256": "e0770bf9da2be843d173d71eee6cae5c2694b8feb60d13ffd9ca515628f829d2",
+    "changed": "Added Notes/ReadMe.txt to the pak.",
+    "pak_sha256": "080f34db3a9f8b47ceef523ca910332c4fd08be1d4d0c5e50898bc404ebc1694",
+    "version": "0.13.0"
+  },
+  "magician": {
+    "build": "6965",
+    "new_codes": [
+      {
+        "code": "M012",
+        "severity": "info"
+      }
+    ],
+    "stops_with": null,
+    "expected": null
+  },
+  "paths": ["Notes/ReadMe.txt"],
+  "downloads": [
+    {
+      "file": "MaidLash_N7-Grand-Service_1.0.8/note-in-the-pak/MaidLash_N7-Grand-Service_1.0.8.zip",
+      "bytes": 57509365,
+      "sha256": "e042c5c049488a9b357d932631afeb4c893f6a505206543f54552516d48bd5b9"
+    }
+  ],
+  "members": ["MaidLash_N7-Grand-Service_1.0.8/CHANGELOG.md", "MaidLash_N7-Grand-Service_1.0.8/README.md", "MaidLash_N7-Grand-Service_1.0.8/README.txt", "MaidLash_N7-Grand-Service_1.0.8/hero-page-scene.vpk", "MaidLash_N7-Grand-Service_1.0.8/pak10_dir.vpk", "MaidLash_N7-Grand-Service_1.0.8/previews/01-cover.jpg", "MaidLash_N7-Grand-Service_1.0.8/previews/02-hero-closeup.jpg", "MaidLash_N7-Grand-Service_1.0.8/previews/03-lash-front.png", "MaidLash_N7-Grand-Service_1.0.8/previews/04-lash-back.png", "MaidLash_N7-Grand-Service_1.0.8/previews/05-lash-side.png", "MaidLash_N7-Grand-Service_1.0.8/previews/06-lash-apron.png"]
+}

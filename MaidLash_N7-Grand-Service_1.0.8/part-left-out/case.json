@@ -1,0 +1,45 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "MaidLash_N7-Grand-Service_1.0.8/part-left-out",
+  "mods": ["MaidLash_N7-Grand-Service_1.0.8"],
+  "group": "broken",
+  "title": "Half of a pak in two files",
+  "truth": {
+    "effect": "no-change",
+    "fault": "part-left-out",
+    "also_wrong": [],
+    "game": "The pak's list points into a file that is not there, so the game can't read anything in it.",
+    "manager": "refuse",
+    "also_fine": [],
+    "result": null,
+    "why": "Half of the download is missing, and nothing here puts it back"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "format",
+    "build": null,
+    "like": null,
+    "how": "It follows from how the files work. This pak was not looked at in game."
+  },
+  "made": {
+    "from_sha256": "e0770bf9da2be843d173d71eee6cae5c2694b8feb60d13ffd9ca515628f829d2",
+    "changed": "Split the pak into its list, pak10_dir.vpk, and its files, pak10_000.vpk. Left the second out.",
+    "pak_sha256": "532231a041cffa5e7cc935b4a117e39173a28332725c83308a67ed21a4999b8f",
+    "version": "0.13.0"
+  },
+  "magician": {
+    "build": "6965",
+    "new_codes": [],
+    "stops_with": "bad vpk: pak10_000.vpk is missing: this pak is only the list, and panorama/styles/ability_hud_elements/abilities_lash.vcss_c is in that part of it",
+    "expected": null
+  },
+  "paths": ["pak10_000.vpk"],
+  "downloads": [
+    {
+      "file": "MaidLash_N7-Grand-Service_1.0.8/part-left-out/MaidLash_N7-Grand-Service_1.0.8.zip",
+      "bytes": 9167219,
+      "sha256": "f7fc2a8a6aff8a450e6a3060e3600482990f008fc6dcbb208d5135a3782df924"
+    }
+  ],
+  "members": ["MaidLash_N7-Grand-Service_1.0.8/CHANGELOG.md", "MaidLash_N7-Grand-Service_1.0.8/README.md", "MaidLash_N7-Grand-Service_1.0.8/README.txt", "MaidLash_N7-Grand-Service_1.0.8/hero-page-scene.vpk", "MaidLash_N7-Grand-Service_1.0.8/pak10_dir.vpk", "MaidLash_N7-Grand-Service_1.0.8/previews/01-cover.jpg", "MaidLash_N7-Grand-Service_1.0.8/previews/02-hero-closeup.jpg", "MaidLash_N7-Grand-Service_1.0.8/previews/03-lash-front.png", "MaidLash_N7-Grand-Service_1.0.8/previews/04-lash-back.png", "MaidLash_N7-Grand-Service_1.0.8/previews/05-lash-side.png", "MaidLash_N7-Grand-Service_1.0.8/previews/06-lash-apron.png"]
+}

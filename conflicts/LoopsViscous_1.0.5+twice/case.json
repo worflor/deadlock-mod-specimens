@@ -1,0 +1,42 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "conflicts/LoopsViscous_1.0.5+twice",
+  "mods": ["LoopsViscous_1.0.5"],
+  "group": "conflicts",
+  "title": "The same mod downloaded twice",
+  "truth": {
+    "effect": "as-made",
+    "fault": null,
+    "also_wrong": [],
+    "game": "The two hold the same files, so it does not matter which one wins.",
+    "manager": "install",
+    "also_fine": ["refuse", "clean-up-and-install"],
+    "result": ["LoopsViscous_1.0.5"],
+    "why": "Every file they share has the same bytes, so there is nothing to warn about. One copy is enough"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "format",
+    "build": null,
+    "like": null,
+    "how": "It follows from the paths and bytes in the two paks, and from the game taking a file from the lowest number that has it. This pair was not looked at in game."
+  },
+  "made": {
+    "changed": "Nothing to the first. In the second, pak20_dir.vpk is called pak03_dir.vpk.",
+    "version": "0.13.0"
+  },
+  "paths": [],
+  "wins": null,
+  "downloads": [
+    {
+      "file": "LoopsViscous_1.0.5/as-released/LoopsViscous_1.0.5.zip",
+      "bytes": 47261705,
+      "sha256": "7f6eda215cfef4c8390c4b7d494ff828da97d31d5666f581aff8e01c9b6cbf7e"
+    },
+    {
+      "file": "LoopsViscous_1.0.5/another-number/LoopsViscous_1.0.5.zip",
+      "bytes": 47422288,
+      "sha256": "f91c8a11bfd4aa667012d1b2897ee4cc6aded246f4cb2088697ff9f1ed4304e2"
+    }
+  ]
+}

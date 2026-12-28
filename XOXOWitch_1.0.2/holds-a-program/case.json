@@ -1,0 +1,45 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "XOXOWitch_1.0.2/holds-a-program",
+  "mods": ["XOXOWitch_1.0.2"],
+  "group": "downloads",
+  "title": "A zip with a program beside the mod",
+  "truth": {
+    "effect": "as-made",
+    "fault": "holds-a-program",
+    "also_wrong": [],
+    "game": "The pak is a normal one.",
+    "manager": "install-with-warning",
+    "also_fine": ["refuse", "clean-up-and-install"],
+    "result": ["XOXOWitch_1.0.2"],
+    "why": "Take the pak, never run or unpack the program, and tell the player that it was there"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "format",
+    "build": null,
+    "like": null,
+    "how": "It follows from how the files work. This pak was not looked at in game."
+  },
+  "made": {
+    "from_sha256": "319d8c48d1cebd8070f342c428e14166cff5faed86e211d25ca45d1fa3099445",
+    "changed": "Added a program named XOXOWitch_1.0.2/setup.exe. It does nothing.",
+    "pak_sha256": "8f303be1b89469e2f808cb6158a3e4bcac81c955c3fe5d26c2cc57bcc4da4141",
+    "version": "0.13.0"
+  },
+  "magician": {
+    "build": "6965",
+    "new_codes": [],
+    "stops_with": null,
+    "expected": null
+  },
+  "paths": ["XOXOWitch_1.0.2/setup.exe"],
+  "downloads": [
+    {
+      "file": "XOXOWitch_1.0.2/holds-a-program/XOXOWitch_1.0.2.zip",
+      "bytes": 28240560,
+      "sha256": "f41e200b9f804970c95515afc672f2f01da140be0ee85ed6e93b2bd83b3ca8e6"
+    }
+  ],
+  "members": ["XOXOWitch_1.0.2/CHANGELOG.md", "XOXOWitch_1.0.2/README.md", "XOXOWitch_1.0.2/README.txt", "XOXOWitch_1.0.2/pak14_dir.vpk", "XOXOWitch_1.0.2/previews/01-cover.jpg", "XOXOWitch_1.0.2/previews/02-in-game-reload.jpg", "XOXOWitch_1.0.2/previews/03-in-game-fight.jpg", "XOXOWitch_1.0.2/previews/04-park-bench.jpg", "XOXOWitch_1.0.2/setup.exe"]
+}

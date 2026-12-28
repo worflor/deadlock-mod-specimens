@@ -1,0 +1,50 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "OfficialLightStick_1.0.1/texture-left-out",
+  "mods": ["OfficialLightStick_1.0.1"],
+  "group": "broken",
+  "title": "A material whose colour texture was left out",
+  "truth": {
+    "effect": "looks-wrong",
+    "fault": "file-left-out",
+    "also_wrong": [],
+    "game": "The material loads and its texture does not. What it covers is drawn wrong or not at all.",
+    "manager": "install-with-warning",
+    "also_fine": ["refuse"],
+    "result": ["OfficialLightStick_1.0.1/texture-left-out"],
+    "why": "The rest of the mod works, and only its maker has the missing piece. A strict tool can refuse it"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "game-alike",
+    "build": "6947",
+    "like": "OfficialLightStick_1.0.0/texture-left-out",
+    "how": "Another mod with the same done to it, OfficialLightStick_1.0.0/texture-left-out, was looked at on build 6947. Easy to miss: the piece it covers is the end of the handle, inside his fist, and a few bright pink pixels show between his fingers. The game's log says the file was not found. This pak was not looked at."
+  },
+  "made": {
+    "from_sha256": "1fa9a45a3dfd62876e12135d0720a456be09e4de1ceb43d849615045014aaf8b",
+    "changed": "Took out materials/fazclair/baton/shell_color_png_dee8ee36.vtex_c, which materials/fazclair/baton/fz_baton_shell.vmat_c asks for.",
+    "pak_sha256": "df23c0d4440ade24cec12e4bd1ee4d99761186732f949302a5f0e90c7f41ccd2",
+    "version": "0.13.0"
+  },
+  "magician": {
+    "build": "6965",
+    "new_codes": [
+      {
+        "code": "M030",
+        "severity": "error"
+      }
+    ],
+    "stops_with": null,
+    "expected": "M030"
+  },
+  "paths": ["materials/fazclair/baton/shell_color_png_dee8ee36.vtex_c"],
+  "downloads": [
+    {
+      "file": "OfficialLightStick_1.0.1/texture-left-out/OfficialLightStick_1.0.1.zip",
+      "bytes": 11183949,
+      "sha256": "0833ea69db79d5a87b6ef965e41c119377961fe6de8306164b0cf543c137b830"
+    }
+  ],
+  "members": ["OfficialLightStick_1.0.1/CHANGELOG.md", "OfficialLightStick_1.0.1/README.md", "OfficialLightStick_1.0.1/README.txt", "OfficialLightStick_1.0.1/pak17_dir.vpk", "OfficialLightStick_1.0.1/previews/cover.png", "OfficialLightStick_1.0.1/previews/in-game-change.png", "OfficialLightStick_1.0.1/previews/in-game-firing.png"]
+}

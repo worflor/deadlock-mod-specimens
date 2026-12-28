@@ -25,10 +25,10 @@
     "from_sha256": "feea88a21de7c09e1dd6ee7c7be2ffee60d0e0de1537317e2622a4404d6f6372",
     "changed": "Nothing.",
     "pak_sha256": "06efeb1c0f3b52aec88511a58e33bc4c5de1298b599358e270b8c39046ac695c",
-    "version": "0.10.0"
+    "version": "0.13.0"
   },
   "magician": {
-    "build": "6950",
+    "build": "6965",
     "new_codes": [
       {
         "code": "M031",
@@ -52,6 +52,10 @@
       },
       {
         "code": "M172",
+        "severity": "warn"
+      },
+      {
+        "code": "M184",
         "severity": "warn"
       }
     ],

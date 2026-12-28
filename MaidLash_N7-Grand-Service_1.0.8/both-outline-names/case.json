@@ -1,0 +1,50 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "MaidLash_N7-Grand-Service_1.0.8/both-outline-names",
+  "mods": ["MaidLash_N7-Grand-Service_1.0.8"],
+  "group": "harmless",
+  "title": "An old name that something newer stands in for",
+  "truth": {
+    "effect": "as-made",
+    "fault": null,
+    "also_wrong": [],
+    "game": "The game reads the new name and ignores the old one.",
+    "manager": "install",
+    "also_fine": [],
+    "result": ["MaidLash_N7-Grand-Service_1.0.8/both-outline-names"],
+    "why": "An old name is only a fault when the new one is missing. Makers leave both in so that a mod works on two builds"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "game-alike",
+    "build": "6947",
+    "like": "XOXOWitch_1.0.1/both-outline-names",
+    "how": "Another mod with the same done to it, XOXOWitch_1.0.1/both-outline-names, was looked at on build 6947. The witch on her bench, from four sides, with the hearts when she fires. The same as the release. This pak was not looked at."
+  },
+  "made": {
+    "from_sha256": "e0770bf9da2be843d173d71eee6cae5c2694b8feb60d13ffd9ca515628f829d2",
+    "changed": "In 30 materials, materials/maid_lash/fx/nuit_rouge_lining.vmat_c the first, added the outline's colour a second time under the name it had before build 6909, g_vSolidOutlineTint, beside g_vSolidOutlineTint1.",
+    "pak_sha256": "977d17ea09523989650fd01e5b5d6923b38d84c6b8950971bfca5085b5e1dbf0",
+    "version": "0.13.0"
+  },
+  "magician": {
+    "build": "6965",
+    "new_codes": [
+      {
+        "code": "M150",
+        "severity": "warn"
+      }
+    ],
+    "stops_with": null,
+    "expected": null
+  },
+  "paths": ["materials/maid_lash/fx/nuit_rouge_lining.vmat_c", "materials/maid_lash/fx/porcelain_shard.vmat_c", "materials/maid_lash/fx/spent_case_brass.vmat_c", "materials/maid_lash/fx/spent_case_soot.vmat_c", "materials/maid_lash/outfit/lash_body_ext.vmat_c", "materials/maid_lash/outfit/maid_boot_leather_black.vmat_c", "materials/maid_lash/outfit/maid_cloth.vmat_c", "materials/maid_lash/outfit/maid_cloth_2s.vmat_c", "materials/maid_lash/outfit/maid_gauntlet_rouge.vmat_c", "materials/maid_lash/outfit/maid_lace.vmat_c", "materials/maid_lash/outfit/maid_organdie_white.vmat_c", "materials/maid_lash/outfit/maid_organdie_white_2s.vmat_c", "materials/maid_lash/outfit/maid_satin_blueblack.vmat_c", "materials/maid_lash/outfit/maid_satin_blueblack_2s.vmat_c", "materials/maid_lash/outfit/maid_satin_rouge.vmat_c", "materials/maid_lash/outfit/maid_satin_rouge_2s.vmat_c", "materials/maid_lash/outfit/maid_satin_rouge_hero.vmat_c", "materials/maid_lash/outfit/maid_satin_rouge_hero_2s.vmat_c", "materials/maid_lash/outfit/maid_satin_sky.vmat_c", "materials/maid_lash/outfit/maid_satin_sky_2s.vmat_c", "materials/maid_lash/outfit/maid_satin_white.vmat_c", "materials/maid_lash/outfit/maid_satin_white_2s.vmat_c", "materials/maid_lash/outfit/maid_spool_brass.vmat_c", "materials/maid_lash/outfit/maid_spool_ribbon.vmat_c", "materials/maid_lash/outfit/maid_stocking_ink_2s.vmat_c", "materials/maid_lash/outfit/maid_tailcoat_satin.vmat_c", "materials/maid_lash/outfit/maid_tailcoat_satin__back.vmat_c", "materials/maid_lash/outfit/maid_tulle_white_2s.vmat_c", "materials/maid_lash/outfit/maid_velvet_black.vmat_c", "materials/maid_lash/outfit/maid_velvet_black_2s.vmat_c"],
+  "downloads": [
+    {
+      "file": "MaidLash_N7-Grand-Service_1.0.8/both-outline-names/MaidLash_N7-Grand-Service_1.0.8.zip",
+      "bytes": 57510908,
+      "sha256": "27f3f7f405a864946526da4425108723f309d2ca7be48c13ae35befe68ec0fea"
+    }
+  ],
+  "members": ["MaidLash_N7-Grand-Service_1.0.8/CHANGELOG.md", "MaidLash_N7-Grand-Service_1.0.8/README.md", "MaidLash_N7-Grand-Service_1.0.8/README.txt", "MaidLash_N7-Grand-Service_1.0.8/hero-page-scene.vpk", "MaidLash_N7-Grand-Service_1.0.8/pak10_dir.vpk", "MaidLash_N7-Grand-Service_1.0.8/previews/01-cover.jpg", "MaidLash_N7-Grand-Service_1.0.8/previews/02-hero-closeup.jpg", "MaidLash_N7-Grand-Service_1.0.8/previews/03-lash-front.png", "MaidLash_N7-Grand-Service_1.0.8/previews/04-lash-back.png", "MaidLash_N7-Grand-Service_1.0.8/previews/05-lash-side.png", "MaidLash_N7-Grand-Service_1.0.8/previews/06-lash-apron.png"]
+}

@@ -25,10 +25,10 @@
     "from_sha256": "106aaa7ca18601fd682e5dc3c23643cd417875d61dc294dd325d8297d35e4bf5",
     "changed": "Wrote the pak again with the first 1,000 bytes of each file in the list, where the VPK format has a place for them.",
     "pak_sha256": "5ecb09cc061ea2c3fe07d24cba4af1375b3927f1ec1972d8ae13da930557b207",
-    "version": "0.10.0"
+    "version": "0.13.0"
   },
   "magician": {
-    "build": "6950",
+    "build": "6965",
     "new_codes": [],
     "stops_with": null,
     "expected": null

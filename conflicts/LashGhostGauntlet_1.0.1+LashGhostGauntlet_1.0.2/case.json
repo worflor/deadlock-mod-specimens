@@ -23,7 +23,7 @@
   },
   "made": {
     "changed": "Nothing. These are two real releases.",
-    "version": "0.10.0"
+    "version": "0.13.0"
   },
   "paths": ["materials/lash_ghost_gauntlet/ghost_glove_color_png_50c75f96.vtex_c", "materials/lash_ghost_gauntlet/ghost_glove_glow_png_c376c2a3.vtex_c", "models/heroes_wip/lash/materials/lash_glove.vmat_c"],
   "wins": null,

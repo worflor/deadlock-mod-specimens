@@ -1,0 +1,50 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "XOXOWitch_1.0.2/wrong-checksum",
+  "mods": ["XOXOWitch_1.0.2"],
+  "group": "harmless",
+  "title": "A checksum that does not match",
+  "truth": {
+    "effect": "as-made",
+    "fault": "checksum",
+    "also_wrong": [],
+    "game": "The game does not check it.",
+    "manager": "install-with-warning",
+    "also_fine": ["install"],
+    "result": ["XOXOWitch_1.0.2"],
+    "why": "It works as it is. A checksum that is off can also mean a damaged download, so compare it with the source when you can"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "game-alike",
+    "build": "6942",
+    "like": "LoopsViscous_1.0.3/wrong-checksum",
+    "how": "Another mod with the same done to it, LoopsViscous_1.0.3/wrong-checksum, was looked at on build 6942. The skin shows and plays exactly as the released one does. This pak was not looked at."
+  },
+  "made": {
+    "from_sha256": "319d8c48d1cebd8070f342c428e14166cff5faed86e211d25ca45d1fa3099445",
+    "changed": "Changed the checksum that the pak's list gives for models/heroes_wip/baba/baba.vmdl_c. The file is untouched.",
+    "pak_sha256": "c0c68bc2cb9f348e1fadb4d30587cbd69211a04095b2a26b71d1f23cf04c0336",
+    "version": "0.13.0"
+  },
+  "magician": {
+    "build": "6965",
+    "new_codes": [
+      {
+        "code": "M020",
+        "severity": "error"
+      }
+    ],
+    "stops_with": null,
+    "expected": "M020"
+  },
+  "paths": ["models/heroes_wip/baba/baba.vmdl_c"],
+  "downloads": [
+    {
+      "file": "XOXOWitch_1.0.2/wrong-checksum/XOXOWitch_1.0.2.zip",
+      "bytes": 28240338,
+      "sha256": "82f22d7a9a4149d5f2d67e6b696121d8861263d182f749797b0b46b415b423b7"
+    }
+  ],
+  "members": ["XOXOWitch_1.0.2/CHANGELOG.md", "XOXOWitch_1.0.2/README.md", "XOXOWitch_1.0.2/README.txt", "XOXOWitch_1.0.2/pak14_dir.vpk", "XOXOWitch_1.0.2/previews/01-cover.jpg", "XOXOWitch_1.0.2/previews/02-in-game-reload.jpg", "XOXOWitch_1.0.2/previews/03-in-game-fight.jpg", "XOXOWitch_1.0.2/previews/04-park-bench.jpg"]
+}

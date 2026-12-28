@@ -1,0 +1,50 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "LashGreySweatpants_1.0.7/old-outline-name",
+  "mods": ["LashGreySweatpants_1.0.7"],
+  "group": "broken",
+  "title": "A mod that nobody updated for build 6909",
+  "truth": {
+    "effect": "looks-wrong",
+    "fault": "outdated-material",
+    "also_wrong": [],
+    "game": "The game no longer reads the old name, and draws the outlines in its own near-black. The rest of the mod works.",
+    "manager": "install-with-warning",
+    "also_fine": [],
+    "result": ["LashGreySweatpants_1.0.7/old-outline-name"],
+    "why": "It is still worth wearing. Say that a game update broke part of its look, and look for a newer version"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "game-alike",
+    "build": "6947",
+    "like": "VenatorGreySweatpants_1.0.0/old-outline-name",
+    "how": "Another mod with the same done to it, VenatorGreySweatpants_1.0.0/old-outline-name, was looked at on build 6947. The skin shows, and at a glance nothing is different. Up close, thin lines on his skin that are dark red in the release, such as the one at his elbow, are near-black. This pak was not looked at."
+  },
+  "made": {
+    "from_sha256": "8c31a91f7efb9cadd67f3704c3f52561334c4761bb454ac8cc08d249665362fd",
+    "changed": "In 5 materials, materials/lash_grey_sweatpants/ghost_frame.vmat_c the first, gave the outline's colour the name it had before build 6909: g_vSolidOutlineTint, now g_vSolidOutlineTint1.",
+    "pak_sha256": "7235e02a857a41fb90d70abbfd49ff2c066ccf36bad59daec8fd5cb865cbf6ec",
+    "version": "0.13.0"
+  },
+  "magician": {
+    "build": "6965",
+    "new_codes": [
+      {
+        "code": "M150",
+        "severity": "warn"
+      }
+    ],
+    "stops_with": null,
+    "expected": "M150"
+  },
+  "paths": ["materials/lash_grey_sweatpants/ghost_frame.vmat_c", "materials/lash_grey_sweatpants/ghost_glass.vmat_c", "materials/lash_grey_sweatpants/lash_body_ext.vmat_c", "materials/lash_grey_sweatpants/warmups.vmat_c", "materials/lash_grey_sweatpants/warmups_trim.vmat_c"],
+  "downloads": [
+    {
+      "file": "LashGreySweatpants_1.0.7/old-outline-name/LashGreySweatpants_1.0.7.zip",
+      "bytes": 34975335,
+      "sha256": "6a8ddedc62ff775d3d899650b1b281ab840c1e330a6399eea1d00781283b6f18"
+    }
+  ],
+  "members": ["LashGreySweatpants_1.0.7/CHANGELOG.md", "LashGreySweatpants_1.0.7/README.md", "LashGreySweatpants_1.0.7/README.txt", "LashGreySweatpants_1.0.7/pak10_dir.vpk", "LashGreySweatpants_1.0.7/previews/01-cover.jpg", "LashGreySweatpants_1.0.7/previews/02-standing.jpg", "LashGreySweatpants_1.0.7/previews/03-crouch.jpg", "LashGreySweatpants_1.0.7/previews/04-turned.jpg", "LashGreySweatpants_1.0.7/previews/05-glass-act.jpg", "LashGreySweatpants_1.0.7/previews/06-cold-shoulder.jpg", "LashGreySweatpants_1.0.7/previews/07-center-stage-studio.jpg", "LashGreySweatpants_1.0.7/previews/08-make-it-rain-studio.jpg", "LashGreySweatpants_1.0.7/previews/09-the-chair-studio.jpg", "LashGreySweatpants_1.0.7/previews/10-the-hold.jpg", "LashGreySweatpants_1.0.7/previews/11-the-hold-banner.jpg", "LashGreySweatpants_1.0.7/previews/12-center-stage-routine.jpg", "LashGreySweatpants_1.0.7/previews/13-make-it-rain-routine.jpg", "LashGreySweatpants_1.0.7/previews/14-the-chair-routine.jpg"]
+}

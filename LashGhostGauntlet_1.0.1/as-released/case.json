@@ -25,10 +25,10 @@
     "from_sha256": "f20b77ecd8b7953a004bd398ca76e8712e84d410c48c59ca092ec750f371d6e8",
     "changed": "Nothing.",
     "pak_sha256": "b206c81f0be6a1aaae6bd4d4aa60f8e5393800798728d0cdc0cb89e9802cab24",
-    "version": "0.10.0"
+    "version": "0.13.0"
   },
   "magician": {
-    "build": "6950",
+    "build": "6965",
     "new_codes": [],
     "stops_with": null,
     "expected": null

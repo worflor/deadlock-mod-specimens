@@ -1,0 +1,54 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "OfficialLightStick_1.0.1/capital-letters",
+  "mods": ["OfficialLightStick_1.0.1"],
+  "group": "broken",
+  "title": "Capital letters in a path",
+  "truth": {
+    "effect": "partly",
+    "fault": "path-case",
+    "also_wrong": [],
+    "game": "The game looks paths up in lowercase and never finds this one. It shows its own file there, and the rest of the mod works.",
+    "manager": "clean-up-and-install",
+    "also_fine": ["install-with-warning"],
+    "result": ["OfficialLightStick_1.0.1"],
+    "why": "Lowercase every path in the pak and it works"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "game-alike",
+    "build": "6947",
+    "like": "VenatorGreySweatpants_1.0.0/capital-letters",
+    "how": "Another mod with the same done to it, VenatorGreySweatpants_1.0.0/capital-letters, was looked at on build 6947. Venator is in his own clothes with his own guns. This pak was not looked at."
+  },
+  "made": {
+    "from_sha256": "1fa9a45a3dfd62876e12135d0720a456be09e4de1ceb43d849615045014aaf8b",
+    "changed": "Renamed models/heroes_staging/magician_v2/magician.vmdl_c to models/heroes_staging/Magician_v2/magician.vmdl_c.",
+    "pak_sha256": "7747b1d4c04892db30e480aba18c58a9140a87ca9bc821ee309d990e06e27933",
+    "version": "0.13.0"
+  },
+  "magician": {
+    "build": "6965",
+    "new_codes": [
+      {
+        "code": "M001",
+        "severity": "error"
+      },
+      {
+        "code": "M031",
+        "severity": "warn"
+      }
+    ],
+    "stops_with": null,
+    "expected": "M001"
+  },
+  "paths": ["models/heroes_staging/Magician_v2/magician.vmdl_c"],
+  "downloads": [
+    {
+      "file": "OfficialLightStick_1.0.1/capital-letters/OfficialLightStick_1.0.1.zip",
+      "bytes": 11986177,
+      "sha256": "3a0cf44affb5649eeb7a28b3dbf1d2ddaaec30be807b1728c93d97d7b39f7de6"
+    }
+  ],
+  "members": ["OfficialLightStick_1.0.1/CHANGELOG.md", "OfficialLightStick_1.0.1/README.md", "OfficialLightStick_1.0.1/README.txt", "OfficialLightStick_1.0.1/pak17_dir.vpk", "OfficialLightStick_1.0.1/previews/cover.png", "OfficialLightStick_1.0.1/previews/in-game-change.png", "OfficialLightStick_1.0.1/previews/in-game-firing.png"]
+}

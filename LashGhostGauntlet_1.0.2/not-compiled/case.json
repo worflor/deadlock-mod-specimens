@@ -25,10 +25,10 @@
     "from_sha256": "106aaa7ca18601fd682e5dc3c23643cd417875d61dc294dd325d8297d35e4bf5",
     "changed": "Renamed models/heroes_wip/lash/materials/lash_glove.vmat_c to models/heroes_wip/lash/materials/lash_glove.vmat.",
     "pak_sha256": "c4842d34c16656194bb0ae3da12132099d1da08f592a32776e4f21b1827e615c",
-    "version": "0.10.0"
+    "version": "0.13.0"
   },
   "magician": {
-    "build": "6950",
+    "build": "6965",
     "new_codes": [
       {
         "code": "M010",

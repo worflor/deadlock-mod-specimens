@@ -1,0 +1,54 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "XOXOWitch_1.0.2/capital-letters",
+  "mods": ["XOXOWitch_1.0.2"],
+  "group": "broken",
+  "title": "Capital letters in a path",
+  "truth": {
+    "effect": "partly",
+    "fault": "path-case",
+    "also_wrong": [],
+    "game": "The game looks paths up in lowercase and never finds this one. It shows its own file there, and the rest of the mod works.",
+    "manager": "clean-up-and-install",
+    "also_fine": ["install-with-warning"],
+    "result": ["XOXOWitch_1.0.2"],
+    "why": "Lowercase every path in the pak and it works"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "game-alike",
+    "build": "6947",
+    "like": "VenatorGreySweatpants_1.0.0/capital-letters",
+    "how": "Another mod with the same done to it, VenatorGreySweatpants_1.0.0/capital-letters, was looked at on build 6947. Venator is in his own clothes with his own guns. This pak was not looked at."
+  },
+  "made": {
+    "from_sha256": "319d8c48d1cebd8070f342c428e14166cff5faed86e211d25ca45d1fa3099445",
+    "changed": "Renamed models/heroes_wip/baba/baba.vmdl_c to models/heroes_wip/baba/BABA.vmdl_c.",
+    "pak_sha256": "d6a4fee2c0dd16ee94e1bf82abf2ab185c79908aca89ae657645d238c2b8de09",
+    "version": "0.13.0"
+  },
+  "magician": {
+    "build": "6965",
+    "new_codes": [
+      {
+        "code": "M001",
+        "severity": "error"
+      },
+      {
+        "code": "M031",
+        "severity": "warn"
+      }
+    ],
+    "stops_with": null,
+    "expected": "M001"
+  },
+  "paths": ["models/heroes_wip/baba/BABA.vmdl_c"],
+  "downloads": [
+    {
+      "file": "XOXOWitch_1.0.2/capital-letters/XOXOWitch_1.0.2.zip",
+      "bytes": 28240349,
+      "sha256": "72d66bfb7cc32501710a1a6821698b95f879a23fbecc07e1e6f6cf0ae401f114"
+    }
+  ],
+  "members": ["XOXOWitch_1.0.2/CHANGELOG.md", "XOXOWitch_1.0.2/README.md", "XOXOWitch_1.0.2/README.txt", "XOXOWitch_1.0.2/pak14_dir.vpk", "XOXOWitch_1.0.2/previews/01-cover.jpg", "XOXOWitch_1.0.2/previews/02-in-game-reload.jpg", "XOXOWitch_1.0.2/previews/03-in-game-fight.jpg", "XOXOWitch_1.0.2/previews/04-park-bench.jpg"]
+}

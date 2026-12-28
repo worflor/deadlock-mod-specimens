@@ -25,10 +25,10 @@
     "from_sha256": "ac1ca0f825d29aee9ec1f904810a492d55fbf18b01e72de6b6dcca7ade813bdf",
     "changed": "Nothing. This is a real release. 1 of its materials set g_vSolidOutlineTint (now g_vSolidOutlineTint1).",
     "pak_sha256": "9ec5d2babdb7c1d4ea005b6e09aa6caa79ccb43cdfbb15a5d36a4abb05819681",
-    "version": "0.10.0"
+    "version": "0.13.0"
   },
   "magician": {
-    "build": "6950",
+    "build": "6965",
     "new_codes": [
       {
         "code": "M150",

@@ -1,0 +1,50 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "XOXOWitch_1.0.2/in-two-files",
+  "mods": ["XOXOWitch_1.0.2"],
+  "group": "harmless",
+  "title": "A pak in two files",
+  "truth": {
+    "effect": "as-made",
+    "fault": null,
+    "also_wrong": [],
+    "game": "The game reads the list and finds the files in the numbered part beside it. Its own paks are made this way.",
+    "manager": "install",
+    "also_fine": [],
+    "result": ["XOXOWitch_1.0.2"],
+    "why": "Install both files, and give both the same new number if you change it"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "format",
+    "build": null,
+    "like": null,
+    "how": "It follows from how the files work. This pak was not looked at in game."
+  },
+  "made": {
+    "from_sha256": "319d8c48d1cebd8070f342c428e14166cff5faed86e211d25ca45d1fa3099445",
+    "changed": "Split the pak into its list, pak14_dir.vpk, and its files, pak14_000.vpk.",
+    "pak_sha256": "999e142fd9adca2ce7961cebd2d06ea7360f30ee49c18bd893dc7d3d1dab6461",
+    "version": "0.13.0"
+  },
+  "magician": {
+    "build": "6965",
+    "new_codes": [
+      {
+        "code": "M051",
+        "severity": "info"
+      }
+    ],
+    "stops_with": null,
+    "expected": null
+  },
+  "paths": ["pak14_dir.vpk", "pak14_000.vpk"],
+  "downloads": [
+    {
+      "file": "XOXOWitch_1.0.2/in-two-files/XOXOWitch_1.0.2.zip",
+      "bytes": 28239608,
+      "sha256": "a1ca841fe22fdea94b811f80ad975a4d46f8ff299a6d9b8d92fd9d87091fccb2"
+    }
+  ],
+  "members": ["XOXOWitch_1.0.2/CHANGELOG.md", "XOXOWitch_1.0.2/README.md", "XOXOWitch_1.0.2/README.txt", "XOXOWitch_1.0.2/pak14_dir.vpk", "XOXOWitch_1.0.2/pak14_000.vpk", "XOXOWitch_1.0.2/previews/01-cover.jpg", "XOXOWitch_1.0.2/previews/02-in-game-reload.jpg", "XOXOWitch_1.0.2/previews/03-in-game-fight.jpg", "XOXOWitch_1.0.2/previews/04-park-bench.jpg"]
+}

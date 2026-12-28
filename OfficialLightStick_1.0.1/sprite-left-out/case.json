@@ -1,0 +1,50 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "OfficialLightStick_1.0.1/sprite-left-out",
+  "mods": ["OfficialLightStick_1.0.1"],
+  "group": "broken",
+  "title": "An effect whose picture was left out",
+  "truth": {
+    "effect": "looks-wrong",
+    "fault": "file-left-out",
+    "also_wrong": [],
+    "game": "The effect runs, and the picture it draws with does not load.",
+    "manager": "install-with-warning",
+    "also_fine": ["refuse"],
+    "result": ["OfficialLightStick_1.0.1/sprite-left-out"],
+    "why": "The rest of the mod works, and only its maker has the missing piece. A strict tool can refuse it"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "game-alike",
+    "build": "6942",
+    "like": "OfficialLightStick_1.0.0/sprite-left-out",
+    "how": "Another mod with the same done to it, OfficialLightStick_1.0.0/sprite-left-out, was looked at on build 6942. The stick and its badge show. The handle stays one flat dark red and never lights in the badge's colour. The game's log says the file was not found. This pak was not looked at."
+  },
+  "made": {
+    "from_sha256": "1fa9a45a3dfd62876e12135d0720a456be09e4de1ceb43d849615045014aaf8b",
+    "changed": "Took out materials/fazclair/fx/stick_tube.vtex_c, which particles/fazclair/muzzle_seg_0.vpcf_c and 30 more ask for.",
+    "pak_sha256": "13569e18067181328ad59d65044607a6553efa223d3129b32ae142466c9ff2c6",
+    "version": "0.13.0"
+  },
+  "magician": {
+    "build": "6965",
+    "new_codes": [
+      {
+        "code": "M030",
+        "severity": "error"
+      }
+    ],
+    "stops_with": null,
+    "expected": "M030"
+  },
+  "paths": ["materials/fazclair/fx/stick_tube.vtex_c"],
+  "downloads": [
+    {
+      "file": "OfficialLightStick_1.0.1/sprite-left-out/OfficialLightStick_1.0.1.zip",
+      "bytes": 11985248,
+      "sha256": "7302637bbb5b5b3ae57e677b13137b9e7055c65fd88ca2a4d5dc7515d7ad4285"
+    }
+  ],
+  "members": ["OfficialLightStick_1.0.1/CHANGELOG.md", "OfficialLightStick_1.0.1/README.md", "OfficialLightStick_1.0.1/README.txt", "OfficialLightStick_1.0.1/pak17_dir.vpk", "OfficialLightStick_1.0.1/previews/cover.png", "OfficialLightStick_1.0.1/previews/in-game-change.png", "OfficialLightStick_1.0.1/previews/in-game-firing.png"]
+}

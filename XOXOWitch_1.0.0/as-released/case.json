@@ -25,21 +25,21 @@
     "from_sha256": "be27decc8bbb20316ffae628b8bbd9309e9ecfba02a4d3c48e4068f20aae4288",
     "changed": "Nothing. This is a real release. 7 of its materials set g_bApplyTintToVertexColors (now g_bApplyTintToVertexColors1), g_bUseSecondaryUvForAmbientOcclusion (now g_bUseSecondaryUvForAmbientOcclusion1), g_fSolidOutlineVertexColorTint (now g_fSolidOutlineVertexColorTint1), g_vSolidOutlineTint (now g_vSolidOutlineTint1).",
     "pak_sha256": "e631f7fff977c6bc89916be2e1c119c7d786810d2c35f50c6e8b224b0ddd6806",
-    "version": "0.10.0"
+    "version": "0.13.0"
   },
   "magician": {
-    "build": "6950",
+    "build": "6965",
     "new_codes": [
       {
         "code": "M060",
         "severity": "info"
       },
       {
-        "code": "M062",
+        "code": "M150",
         "severity": "warn"
       },
       {
-        "code": "M150",
+        "code": "M184",
         "severity": "warn"
       }
     ],

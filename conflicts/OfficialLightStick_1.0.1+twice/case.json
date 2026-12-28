@@ -1,0 +1,42 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "conflicts/OfficialLightStick_1.0.1+twice",
+  "mods": ["OfficialLightStick_1.0.1"],
+  "group": "conflicts",
+  "title": "The same mod downloaded twice",
+  "truth": {
+    "effect": "as-made",
+    "fault": null,
+    "also_wrong": [],
+    "game": "The two hold the same files, so it does not matter which one wins.",
+    "manager": "install",
+    "also_fine": ["refuse", "clean-up-and-install"],
+    "result": ["OfficialLightStick_1.0.1"],
+    "why": "Every file they share has the same bytes, so there is nothing to warn about. One copy is enough"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "format",
+    "build": null,
+    "like": null,
+    "how": "It follows from the paths and bytes in the two paks, and from the game taking a file from the lowest number that has it. This pair was not looked at in game."
+  },
+  "made": {
+    "changed": "Nothing to the first. In the second, pak17_dir.vpk is called pak58_dir.vpk.",
+    "version": "0.13.0"
+  },
+  "paths": [],
+  "wins": null,
+  "downloads": [
+    {
+      "file": "OfficialLightStick_1.0.1/as-released/OfficialLightStick_1.0.1.zip",
+      "bytes": 11960484,
+      "sha256": "1fa9a45a3dfd62876e12135d0720a456be09e4de1ceb43d849615045014aaf8b"
+    },
+    {
+      "file": "OfficialLightStick_1.0.1/another-number/OfficialLightStick_1.0.1.zip",
+      "bytes": 11986174,
+      "sha256": "3ca6121fe14c339e41f216684260fe055051e311ad6736dd82fd0288076cb71d"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "schema": "deadlock-mod-specimens.case/2",
+  "id": "conflicts/OfficialLightStick_1.0.0+OfficialLightStick_1.0.1",
+  "mods": ["OfficialLightStick_1.0.0", "OfficialLightStick_1.0.1"],
+  "group": "conflicts",
+  "title": "Two versions of one mod",
+  "truth": {
+    "effect": "partly",
+    "fault": "two-versions",
+    "also_wrong": ["same-pak-number"],
+    "game": "The two differ in 6 files they share, and the pak with the lower number wins each one. Whatever only one of them has shows too, so the player can get the older version or a mix. Both paks come with the same number, so one has to get another first.",
+    "manager": "clean-up-and-install",
+    "also_fine": [],
+    "result": ["OfficialLightStick_1.0.1"],
+    "why": "Install the newer one and take the older one out"
+  },
+  "hazard": null,
+  "evidence": {
+    "kind": "format",
+    "build": null,
+    "like": null,
+    "how": "It follows from the paths and bytes in the two paks, and from the game taking a file from the lowest number that has it. This pair was not looked at in game."
+  },
+  "made": {
+    "changed": "Nothing. These are two real releases.",
+    "version": "0.13.0"
+  },
+  "paths": ["materials/fazclair/baton/shell_color_png_dee8ee36.vtex_c", "materials/fazclair/baton/trim_color_png_7841f0b5.vtex_c", "materials/fazclair/fx/cap_bloom.vtex_c", "materials/fazclair/fx/hardware_steel_color_png_3246cae9.vtex_c", "materials/fazclair/fx/stick_head.vtex_c", "materials/fazclair/shared/palette_color_png_4af0595d.vtex_c"],
+  "wins": null,
+  "downloads": [
+    {
+      "file": "OfficialLightStick_1.0.0/as-released/OfficialLightStick_1.0.0.zip",
+      "bytes": 11240759,
+      "sha256": "2187b600d7dc13fa6a69efbbe1af8af11676414c0151a059d2a7186c547c0bd8"
+    },
+    {
+      "file": "OfficialLightStick_1.0.1/as-released/OfficialLightStick_1.0.1.zip",
+      "bytes": 11960484,
+      "sha256": "1fa9a45a3dfd62876e12135d0720a456be09e4de1ceb43d849615045014aaf8b"
+    }
+  ]
+}
