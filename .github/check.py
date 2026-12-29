@@ -73,5 +73,7 @@ with tempfile.TemporaryDirectory() as tmp:
     answers.write_text(json.dumps({c["id"]: {"manager": c["manager"], "fault": c.get("fault")} for c in index["cases"]}))
     if subprocess.run([sys.executable, str(ROOT / "score.py"), str(answers)], stdout=subprocess.DEVNULL).returncode:
         wrong.append("score.py: the labels' own answers do not get full marks")
+if subprocess.run([sys.executable, str(ROOT / ".github" / "test_update.py")]).returncode:
+    wrong.append("update.py: the links in README.md would not follow a new release")
 print("\n".join(wrong) or "%d cases, and every one is what the index says" % len(ids))
 sys.exit(bool(wrong))

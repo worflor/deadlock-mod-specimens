@@ -23,6 +23,7 @@ import urllib.error
 import urllib.request
 import zipfile
 from concurrent.futures import ThreadPoolExecutor
+from urllib.parse import quote, unquote
 
 ROOT = pathlib.Path(__file__).resolve().parent
 CACHE = ROOT / ".cache"
@@ -141,6 +142,41 @@ def forget_looks():
     seen.write_bytes(b"".join(kept))
 
 
+def named(mod):
+    """A release's name without its number, and the number: "XOXOWitch", (1, 0, 2)."""
+    name, _, version = mod.rpartition("_")
+    return name, tuple(int(n) for n in re.findall(r"\d+", version))
+
+
+def follow(text, ids):
+    """The page with its links to cases that are gone pointed at the same case of the newest release that has it.
+
+    Only the newest release of a skin has its broken cases, and pairs are made of the newest ones, so a release moves
+    them. A link to a skin as it was released is about that one release, and stays."""
+    there = set(ids)
+
+    def kin(case):
+        top, _, name = case.rpartition("/")
+        return ("conflicts", tuple(named(m)[0] for m in name.split("+"))) if top == "conflicts" else (named(top)[0], name)
+
+    def age(case):
+        top, _, name = case.rpartition("/")
+        return [named(m)[1] for m in (name.split("+") if top == "conflicts" else [top])]
+
+    def point(link):
+        case = unquote(link[2]).rstrip("/")
+        if case in there or case.count("/") != 1 or case.endswith("/as-released"):
+            return link[0]
+        same = [c for c in there if kin(c) == kin(case)]
+        if not same:
+            return link[0]
+        now = max(same, key=age)
+        print("README.md: the link to %s goes to %s now" % (case, now))
+        return link[1] + quote(now)
+
+    return re.sub(r"(https://github\.com/worflor/deadlock-mod-specimens/tree/main/)([^)#\s]+)", point, text)
+
+
 def labels(magician, paths, scratch):
     with tempfile.TemporaryDirectory(dir=scratch) as tmp:
         new = pathlib.Path(tmp) / "set"
@@ -153,6 +189,9 @@ def labels(magician, paths, scratch):
         for made in new.iterdir():
             shutil.move(str(made), str(ROOT / made.name))
     forget_looks()
+    page = ROOT / "README.md"
+    text = page.read_bytes().decode("utf-8")
+    page.write_bytes(follow(text, [c["id"] for c in index()["cases"]]).encode("utf-8"))
     return subprocess.run([sys.executable, str(ROOT / ".github" / "check.py")]).returncode
 
 
